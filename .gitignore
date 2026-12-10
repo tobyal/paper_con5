@@ -1,0 +1,27 @@
+# Model & feature caches
+.hf_cache/
+cache/
+
+# Third-party repos, raw datasets, and seed paper binaries
+seed_paper/
+data/
+
+# Large binary dumps & checkpoints inside experiments/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.h5
+*.parquet
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.log

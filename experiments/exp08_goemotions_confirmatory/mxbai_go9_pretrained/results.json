@@ -1,0 +1,162 @@
+{
+  "args": {
+    "model_name": "mixedbread-ai/mxbai-embed-large-v1",
+    "objective": "pretrained",
+    "head_type": "none",
+    "alpha": 0.0,
+    "angle_scheme": "ecm",
+    "epochs": 12,
+    "seed": 42,
+    "out_dir": "/mnt/sda/ubuntu/lkx/papers/paper_con5/experiments/exp08_goemotions_confirmatory/mxbai_go9_pretrained"
+  },
+  "losses": [],
+  "go9_metrics": {
+    "v_measure": 0.3135114588066378,
+    "cd_r_off": 0.8166453965002677,
+    "cd_r_all": 0.8333297227596193,
+    "cd_rho_off": 0.8511471273870607,
+    "centroid_cd_r": 0.8172443875506997,
+    "angle_r_off": 0.6432424251993969,
+    "valence_r_off": 0.846776681716591,
+    "within_pol_angle_r": 0.26322972720098464,
+    "vad_r_off": 0.7261663314043006,
+    "intra_cos": 0.4867428763716713,
+    "inter_cos": 0.4206739814920652,
+    "adj_cos": 0.4408640440158123,
+    "opp_cos": 0.4047868175547999,
+    "pr_all": 74.18896035967073,
+    "pr_centroids": 4.200871143837155,
+    "pca2_var": 0.0998736563207519,
+    "pca3_var": 0.13088378032865064,
+    "centroid_pca2_var": 0.608319321660301,
+    "procrustes_r2": 0.7592834082917629,
+    "cyclic_kendall_tau": 0.8333333333333334,
+    "circ_alignment": 0.8898779566837907,
+    "nc_acc": 0.6335766423357664,
+    "nc_f1": 0.5999115555179655,
+    "lp_acc": 0.6598540145985401,
+    "lp_f1": 0.6202424232749485,
+    "conf_cd_r": 0.8237153575263358,
+    "conf_angle_r": 0.7138013292393945,
+    "conf_within_pol_r": 0.2462253800848288,
+    "conf_cd_rho": 0.8353539791678634,
+    "err_mean_angle": 69.01287553648069,
+    "err_adj30_rate": 0.41630901287553645,
+    "err_opp150_rate": 0.1072961373390558
+  },
+  "go9_pca_curve": {
+    "2": 0.24962841387331758,
+    "4": 0.2560746870698647,
+    "8": 0.29040061581139276,
+    "16": 0.28503032940628265,
+    "32": 0.2899212227853956,
+    "full": 0.3135114588066378
+  },
+  "emolit12_transfer": {
+    "all12_vm": 0.6279675479388931,
+    "all12_cd_r": 0.7349275346536114,
+    "all12_ang_r": 0.6919523246665047,
+    "seen9_vm": 0.6176851170994042,
+    "seen9_lp_acc": 0.6288888888888889,
+    "seen9_nc_acc": 0.6744444444444444,
+    "unseen3_vm": 0.8980325298755893
+  },
+  "mixed_emotions": {
+    "adjacent_30_60": {
+      "n": 318,
+      "both_in_top2": 0.5408805031446541,
+      "both_in_top3": 0.7578616352201258,
+      "spurious_top1_rate": 0.18553459119496854,
+      "min_pair_cos": 0.6724334680621729,
+      "dual_margin": -0.0018991506512060106,
+      "both_positive_rate": 1.0,
+      "sup_cos": 0.6954885035190942,
+      "top_spurious_emotions": [
+        [
+          "joy",
+          10
+        ],
+        [
+          "love",
+          10
+        ],
+        [
+          "excitement",
+          8
+        ],
+        [
+          "relief",
+          7
+        ],
+        [
+          "disgust",
+          7
+        ]
+      ]
+    },
+    "orthogonal_90_120": {
+      "n": 60,
+      "both_in_top2": 0.23333333333333334,
+      "both_in_top3": 0.45,
+      "spurious_top1_rate": 0.3,
+      "min_pair_cos": 0.651023210088412,
+      "dual_margin": -0.026406707366307576,
+      "both_positive_rate": 1.0,
+      "sup_cos": 0.6911563436190288,
+      "top_spurious_emotions": [
+        [
+          "disgust",
+          9
+        ],
+        [
+          "joy",
+          2
+        ],
+        [
+          "excitement",
+          2
+        ],
+        [
+          "surprise",
+          1
+        ],
+        [
+          "sadness",
+          1
+        ]
+      ]
+    },
+    "opposite_150_180": {
+      "n": 42,
+      "both_in_top2": 0.2857142857142857,
+      "both_in_top3": 0.5,
+      "spurious_top1_rate": 0.2619047619047619,
+      "min_pair_cos": 0.6450446375778743,
+      "dual_margin": -0.022731518461590723,
+      "both_positive_rate": 1.0,
+      "sup_cos": 0.6915287006469,
+      "top_spurious_emotions": [
+        [
+          "relief",
+          5
+        ],
+        [
+          "surprise",
+          1
+        ],
+        [
+          "love",
+          1
+        ],
+        [
+          "anger",
+          1
+        ],
+        [
+          "disgust",
+          1
+        ]
+      ]
+    }
+  }
+}

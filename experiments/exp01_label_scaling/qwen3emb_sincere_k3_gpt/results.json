@@ -1,0 +1,119 @@
+{
+  "args": {
+    "model_name": "Qwen/Qwen3-Embedding-4B",
+    "pool_type": "last",
+    "freeze_backbone": true,
+    "head_type": "gpt",
+    "objective": "sincere",
+    "alpha": 0.25,
+    "tau": 0.05,
+    "margin": 0.0,
+    "angle_scheme": "ecm",
+    "label_subset": 3,
+    "samples_per_class": 500,
+    "epochs": 15,
+    "batch_size": 128,
+    "lr": 5e-05,
+    "max_len": 128,
+    "seed": 42,
+    "cache_dir": "/mnt/sda/ubuntu/lkx/papers/paper_con5/cache",
+    "out_dir": "/mnt/sda/ubuntu/lkx/papers/paper_con5/experiments/exp01_label_scaling/qwen3emb_sincere_k3_gpt",
+    "eval_goemotions": false,
+    "save_intermediates": false
+  },
+  "elapsed_sec": 24.41583514213562,
+  "train_losses": [
+    2.063213422894478,
+    0.3056488273044427,
+    0.02941283197045171,
+    0.00675578526230917,
+    0.00214155961778791,
+    0.0017381913276039995,
+    0.0015904523061180953,
+    0.0016176240945545335,
+    0.0017526944654188508,
+    0.0011546873132222875,
+    0.0013074108055661782,
+    0.0010005872973124497,
+    0.0010051835185246698,
+    0.0009913590405024781,
+    0.0009043648624356138
+  ],
+  "metrics": {
+    "v_measure": 0.9660168044526177,
+    "cd_r_off": -0.9928530186844162,
+    "cd_r_all": 0.9704331168495078,
+    "cd_rho_off": -0.8660254037844387,
+    "centroid_cd_r": -0.9997487005682781,
+    "angle_r_off": NaN,
+    "valence_r_off": -0.9928530186844162,
+    "within_pol_angle_r": NaN,
+    "vad_r_off": -0.4870610403978397,
+    "intra_cos": 0.6402351544366042,
+    "inter_cos": -0.26912778206509996,
+    "adj_cos": NaN,
+    "opp_cos": NaN,
+    "pr_all": 4.4405124018561475,
+    "pr_centroids": 1.9967122882458417,
+    "pca2_var": 0.6682965748064373,
+    "pca3_var": 0.677757827471092,
+    "centroid_pca2_var": 1.0,
+    "procrustes_r2": 0.9995881897651636,
+    "cyclic_kendall_tau": 1.0,
+    "circ_alignment": 0.9998961398097315,
+    "nc_acc": 0.9933333333333333,
+    "nc_f1": 0.9933333333333333,
+    "lp_acc": 0.9933333333333333,
+    "lp_f1": 0.9933333333333333,
+    "conf_cd_r": 0.6426893989115925,
+    "conf_angle_r": NaN,
+    "conf_within_pol_r": NaN,
+    "conf_cd_rho": 0.8660254037844387,
+    "err_mean_angle": 120.0,
+    "err_adj30_rate": 0.0,
+    "err_opp150_rate": 0.0
+  },
+  "pca_curve": {
+    "2": 0.982992973307664,
+    "4": 0.982992973307664,
+    "8": 0.982992973307664,
+    "16": 0.982992973307664,
+    "32": 0.982992973307664,
+    "64": 0.982992973307664,
+    "full": 0.9660168044526177
+  },
+  "subspace_summary": {
+    "top2_v_measure": 0.982992973307664,
+    "top2_cd_r_off": 0.4961679275014155,
+    "top2_angle_r_off": NaN,
+    "top2_lp_acc": 0.9933333333333333,
+    "res_v_measure": 0.025248678665303777,
+    "res_cd_r_off": 0.3288492221387782,
+    "res_angle_r_off": NaN,
+    "res_lp_acc": 0.3333333333333333
+  },
+  "goemotions": {},
+  "intermediates": {},
+  "label_order": [
+    "surprise",
+    "sadness",
+    "trust"
+  ],
+  "sim_matrix": [
+    [
+      0.6265986598806653,
+      -0.2939252137973639,
+      -0.2853790041282569
+    ],
+    [
+      -0.2939252137973639,
+      0.6623749088250341,
+      -0.2280791282696791
+    ],
+    [
+      -0.2853790041282569,
+      -0.2280791282696791,
+      0.631731894604113
+    ]
+  ]
+}
