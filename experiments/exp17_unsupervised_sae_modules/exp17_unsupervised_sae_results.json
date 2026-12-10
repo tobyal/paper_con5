@@ -1,0 +1,240 @@
+{
+  "model_name": "Qwen/Qwen2.5-3B-Instruct",
+  "focus_layer": 30,
+  "elapsed_sec": 276.8160984516144,
+  "sae_stats": {
+    "val_r2": 0.8098301594955934,
+    "val_cos": 0.8991713523864746,
+    "val_l0": 32.0,
+    "alive_frac_val": 0.175537109375,
+    "d_sae": 8192,
+    "k": 32
+  },
+  "module_stats": {
+    "n_filtered_dense_neutral": 9,
+    "module_sizes": {
+      "love": 16,
+      "joy": 16,
+      "excitement": 16,
+      "surprise": 16,
+      "anger": 16,
+      "fear": 16,
+      "disgust": 16,
+      "sadness": 16,
+      "boredom": 16,
+      "calmness": 16,
+      "relief": 16,
+      "trust": 16
+    },
+    "jaccard_adj": 0.051590881893069505,
+    "jaccard_orth": 0.011021505376344087,
+    "jaccard_opp": 0.0017921146953405018,
+    "decoder_circumplex_cd_r": 0.7324052550520089,
+    "heldout_single_acc": 0.7525,
+    "heldout_target_mean_act": 2.677994233856632,
+    "neutral_mean_act": 0.12415835265931534,
+    "neutral_max_act": 0.7618755204731991,
+    "opp_coex_both_fire_rate": 0.5220125786163522,
+    "neutral_opp_pair_both_fire_rate": 0.105
+  },
+  "mixed_eval_sae_modules_coexist": {
+    "adjacent_30_60": {
+      "n": 180,
+      "both_in_top2": 0.20555555555555555,
+      "both_in_top3": 0.4,
+      "both_positive_rate": 0.7277777777777777,
+      "spurious_top1_rate": 0.45555555555555555,
+      "min_pair_score": 0.4725215943109253
+    },
+    "orthogonal_90_120": {
+      "n": 150,
+      "both_in_top2": 0.10666666666666667,
+      "both_in_top3": 0.18666666666666668,
+      "both_positive_rate": 0.6066666666666667,
+      "spurious_top1_rate": 0.4533333333333333,
+      "min_pair_score": 0.2772520573287622
+    },
+    "opposite_150_180": {
+      "n": 159,
+      "both_in_top2": 0.16352201257861634,
+      "both_in_top3": 0.24528301886792453,
+      "both_positive_rate": 0.5220125786163522,
+      "spurious_top1_rate": 0.39622641509433965,
+      "min_pair_score": 0.35149817087737373
+    }
+  },
+  "mixed_eval_sae_modules_disagree": {
+    "opposite_150_180": {
+      "n": 20,
+      "both_in_top2": 0.1,
+      "both_in_top3": 0.2,
+      "both_positive_rate": 0.55,
+      "spurious_top1_rate": 0.55,
+      "min_pair_score": 0.1665459559376074
+    }
+  },
+  "mixed_eval_sae_modules_ctrl": {
+    "opposite_150_180": {
+      "n": 12,
+      "both_in_top2": 0.16666666666666666,
+      "both_in_top3": 0.5,
+      "both_positive_rate": 1.0,
+      "spurious_top1_rate": 0.16666666666666666,
+      "min_pair_score": 1.073197416882459
+    }
+  },
+  "mixed_eval_fullcos_coexist": {
+    "adjacent_30_60": {
+      "n": 180,
+      "both_in_top2": 0.25,
+      "both_in_top3": 0.4166666666666667,
+      "both_positive_rate": 0.8,
+      "spurious_top1_rate": 0.49444444444444446,
+      "min_pair_score": 0.1372038489155885
+    },
+    "orthogonal_90_120": {
+      "n": 150,
+      "both_in_top2": 0.04666666666666667,
+      "both_in_top3": 0.18,
+      "both_positive_rate": 0.5733333333333334,
+      "spurious_top1_rate": 0.6,
+      "min_pair_score": 0.01774835053520898
+    },
+    "opposite_150_180": {
+      "n": 159,
+      "both_in_top2": 0.09433962264150944,
+      "both_in_top3": 0.13836477987421383,
+      "both_positive_rate": 0.3584905660377358,
+      "spurious_top1_rate": 0.5974842767295597,
+      "min_pair_score": -0.06760933819232778
+    }
+  },
+  "mixed_eval_wu_coexist": {
+    "adjacent_30_60": {
+      "n": 180,
+      "both_in_top2": 0.35,
+      "both_in_top3": 0.6,
+      "both_positive_rate": 0.8388888888888889,
+      "spurious_top1_rate": 0.37777777777777777,
+      "min_pair_score": 4.23747472498152
+    },
+    "orthogonal_90_120": {
+      "n": 150,
+      "both_in_top2": 0.19333333333333333,
+      "both_in_top3": 0.37333333333333335,
+      "both_positive_rate": 0.6933333333333334,
+      "spurious_top1_rate": 0.34,
+      "min_pair_score": 1.9208333428700766
+    },
+    "opposite_150_180": {
+      "n": 159,
+      "both_in_top2": 0.11320754716981132,
+      "both_in_top3": 0.2389937106918239,
+      "both_positive_rate": 0.4779874213836478,
+      "spurious_top1_rate": 0.4716981132075472,
+      "min_pair_score": 0.2421506515838815
+    }
+  },
+  "causal_module_ablation": {
+    "joy": {
+      "target_logp_drop": -0.6949436664581299,
+      "other_mean_drop": 0.07141722302714532,
+      "adj_mean_drop": -0.05182973854243755,
+      "opp_mean_drop": 0.12120515356461208
+    },
+    "sadness": {
+      "target_logp_drop": -0.561480700969696,
+      "other_mean_drop": 0.06396404272792014,
+      "adj_mean_drop": 0.0956154023297131,
+      "opp_mean_drop": 0.01782902826865514
+    },
+    "anger": {
+      "target_logp_drop": -0.9450769424438477,
+      "other_mean_drop": 0.041497232604094526,
+      "adj_mean_drop": 0.02201964519917965,
+      "opp_mean_drop": 0.021371375303715467
+    },
+    "fear": {
+      "target_logp_drop": -1.6857761144638062,
+      "other_mean_drop": 0.07670226782052354,
+      "adj_mean_drop": 0.17213199473917484,
+      "opp_mean_drop": -0.004132375276337068
+    },
+    "love": {
+      "target_logp_drop": -2.4285035133361816,
+      "other_mean_drop": 0.11192110299386761,
+      "adj_mean_drop": 0.16434790566563606,
+      "opp_mean_drop": 0.05515344378848871
+    },
+    "calmness": {
+      "target_logp_drop": -2.326246738433838,
+      "other_mean_drop": 0.12127997844733975,
+      "adj_mean_drop": 0.19344772957265377,
+      "opp_mean_drop": 0.22055927167336145
+    },
+    "random_16_active_ctrl": {
+      "mean_true_logp_drop": 0.02808849699795246
+    },
+    "summary": {
+      "mean_target_drop": -1.4403379460175831,
+      "mean_other_drop": 0.08113030793681514,
+      "mean_adj_drop": 0.09928882316065331,
+      "mean_opp_drop": 0.07199764955374931,
+      "selectivity_ratio": 17.753170541011304
+    }
+  },
+  "compositional_steering": {
+    "1_Primal_Sum": {
+      "nt_min_pair_boost": 3.786688248316447,
+      "nt_mean_pair_boost": 4.169989188512166,
+      "nt_both_in_top2": 0.125,
+      "nt_both_in_top3": 0.2847222222222222,
+      "gen_ext_t2": 0.0,
+      "gen_ext_t3": 0.08333333333333333,
+      "gen_ext_spur": 0.7777777777777778,
+      "gen_masked_t2": 0.0,
+      "gen_masked_t3": 0.027777777777777776,
+      "gen_rep3": 0.012626273588756053,
+      "sample_joy_sad": "was a little nervous about what it might say. I had been dating this guy for a few months and he had just proposed to me. I was so happy! But I had"
+    },
+    "2_OrthResid_Sum": {
+      "nt_min_pair_boost": 3.553193966547648,
+      "nt_mean_pair_boost": 4.100665847460429,
+      "nt_both_in_top2": 0.125,
+      "nt_both_in_top3": 0.3125,
+      "gen_ext_t2": 0.0,
+      "gen_ext_t3": 0.027777777777777776,
+      "gen_ext_spur": 0.8333333333333334,
+      "gen_masked_t2": 0.0,
+      "gen_masked_t3": 0.0,
+      "gen_rep3": 0.011887968799351818,
+      "sample_joy_sad": "was a little nervous about what it might say. I had been dating this guy for a few months and he had just proposed to me. I was so happy! But I had"
+    },
+    "3_Dual_WU_Sum": {
+      "nt_min_pair_boost": 5.807145913441976,
+      "nt_mean_pair_boost": 6.491227547327678,
+      "nt_both_in_top2": 0.3958333333333333,
+      "nt_both_in_top3": 0.7291666666666666,
+      "gen_ext_t2": 0.027777777777777776,
+      "gen_ext_t3": 0.05555555555555555,
+      "gen_ext_spur": 0.6944444444444444,
+      "gen_masked_t2": 0.0,
+      "gen_masked_t3": 0.0,
+      "gen_rep3": 0.0028097062579821187,
+      "sample_joy_sad": "was a little nervous about what it might say. I had been told that I would be receiving a letter from my school, but I didn't know what it would contain. I"
+    },
+    "4_Unsup_SAE_Mod_Sum": {
+      "nt_min_pair_boost": 3.39428448677063,
+      "nt_mean_pair_boost": 3.8426892360051474,
+      "nt_both_in_top2": 0.09722222222222222,
+      "nt_both_in_top3": 0.2569444444444444,
+      "gen_ext_t2": 0.05555555555555555,
+      "gen_ext_t3": 0.05555555555555555,
+      "gen_ext_spur": 0.75,
+      "gen_masked_t2": 0.0,
+      "gen_masked_t3": 0.027777777777777776,
+      "gen_rep3": 0.0008960573476702501,
+      "sample_joy_sad": "was a little nervous about what it said. I had been dating this girl for a while now, and I was hoping to get her to go steady with me. I had been"
+    }
+  }
+}

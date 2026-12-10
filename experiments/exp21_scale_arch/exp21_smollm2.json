@@ -1,0 +1,116 @@
+{
+  "models": {
+    "smollm2": {
+      "model_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "arch": "transformer",
+      "focus_layer": 22,
+      "elapsed_sec": 94.65602397918701,
+      "norms_rel": {
+        "single_2d": 1.0,
+        "neutral_2d": 0.6201661825180054,
+        "coex_opp_2d": 0.5960718393325806,
+        "dis_opp_2d": 0.6344892978668213,
+        "neutral_orth": 0.9634873270988464,
+        "coex_opp_orth": 0.9148287177085876
+      },
+      "aucs": {
+        "opp_vs_neu_2d": 0.5945620519713262,
+        "opp_vs_neu_orth": 0.9409386200716845,
+        "coex_vs_dis_2d": 0.4351814516129032,
+        "coex_vs_dis_orth": 0.6871471774193548
+      },
+      "passive_opp_coex": {
+        "full_cos": {
+          "n": 159,
+          "both_in_top2": 0.050314465408805034,
+          "both_in_top3": 0.16981132075471697,
+          "both_positive_rate": 0.3333333333333333,
+          "spurious_top1_rate": 0.6477987421383647,
+          "min_pair_score": -0.04949591943478716
+        },
+        "leace_2d_cos": {
+          "n": 159,
+          "both_in_top2": 0.12578616352201258,
+          "both_in_top3": 0.24528301886792453,
+          "both_positive_rate": 0.4528301886792453,
+          "spurious_top1_rate": 0.6289308176100629,
+          "min_pair_score": -0.004770505011579426
+        },
+        "native_wu": {
+          "n": 159,
+          "both_in_top2": 0.14465408805031446,
+          "both_in_top3": 0.22012578616352202,
+          "both_positive_rate": 0.6477987421383647,
+          "spurious_top1_rate": 0.4591194968553459,
+          "min_pair_score": 0.7296089211349968
+        }
+      },
+      "triplets_additive_r2": {
+        "same_person_simul": 0.5465440130551108,
+        "two_person_opp": 0.35506011705947854,
+        "temporal_shift": 0.3593521303523481
+      },
+      "causal_leace": {
+        "intact": {
+          "single_zs_acc": 0.5194444444444445,
+          "single_err_opp_rate": 0.08670520231213873,
+          "go_coex_opp_t2": 0.14465408805031446,
+          "go_coex_opp_t3": 0.22012578616352202,
+          "ctrl_simul_opp_t2": 0.8333333333333334,
+          "ctrl_simul_opp_t3": 0.8333333333333334
+        },
+        "causal_LEACE_1D_valence": {
+          "single_zs_acc": 0.4777777777777778,
+          "single_err_opp_rate": 0.2765957446808511,
+          "go_coex_opp_t2": 0.14465408805031446,
+          "go_coex_opp_t3": 0.2138364779874214,
+          "ctrl_simul_opp_t2": 0.8333333333333334,
+          "ctrl_simul_opp_t3": 0.9166666666666666
+        },
+        "causal_LEACE_2D_circumplex": {
+          "single_zs_acc": 0.4111111111111111,
+          "single_err_opp_rate": 0.35377358490566035,
+          "go_coex_opp_t2": 0.12578616352201258,
+          "go_coex_opp_t3": 0.1761006289308176,
+          "ctrl_simul_opp_t2": 0.6666666666666666,
+          "ctrl_simul_opp_t3": 0.8333333333333334
+        },
+        "causal_RAND_2D_ctrl": {
+          "single_zs_acc": 0.5194444444444445,
+          "single_err_opp_rate": 0.08670520231213873,
+          "go_coex_opp_t2": 0.13836477987421383,
+          "go_coex_opp_t3": 0.22641509433962265,
+          "ctrl_simul_opp_t2": 0.8333333333333334,
+          "ctrl_simul_opp_t3": 0.8333333333333334
+        }
+      },
+      "unsupervised_sae": {
+        "sae_stats": {
+          "val_r2": 0.8184186887500816,
+          "val_cos": 0.9008726477622986,
+          "val_l0": 32.0,
+          "alive_frac_val": 0.210693359375,
+          "d_sae": 8192,
+          "k": 32
+        },
+        "n_filtered_dense": 7,
+        "jaccard_adj": 0.027823887890628715,
+        "jaccard_orth": 0.0013440860215053762,
+        "jaccard_opp": 0.005376344086021505,
+        "decoder_cd_r": 0.47929534676312646,
+        "heldout_single_acc": 0.77,
+        "opp_coex_both_fire": 0.4779874213836478,
+        "neutral_opp_both_fire": 0.1787037037037037,
+        "both_fire_ratio": 2.6747332973180233,
+        "opp_coex_t2": 0.06918238993710692,
+        "opp_coex_t3": 0.1949685534591195,
+        "opp_coex_spur": 0.5283018867924528,
+        "dis_opp_t2": 0.05,
+        "causal_target_drop": -1.5083577235539753,
+        "causal_other_drop": 0.020747333124745637,
+        "causal_rand16_drop": -0.009074940346181393,
+        "causal_selectivity_ratio": 72.35255054103612
+      }
+    }
+  }
+}

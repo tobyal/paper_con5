@@ -1,0 +1,116 @@
+{
+  "models": {
+    "mamba14": {
+      "model_id": "state-spaces/mamba-1.4b-hf",
+      "arch": "mamba",
+      "focus_layer": 39,
+      "elapsed_sec": 382.91153025627136,
+      "norms_rel": {
+        "single_2d": 1.0,
+        "neutral_2d": 0.7452994585037231,
+        "coex_opp_2d": 0.7749559283256531,
+        "dis_opp_2d": 0.8588176965713501,
+        "neutral_orth": 1.005368709564209,
+        "coex_opp_orth": 1.0233790874481201
+      },
+      "aucs": {
+        "opp_vs_neu_2d": 0.6476254480286737,
+        "opp_vs_neu_orth": 0.9340893817204302,
+        "coex_vs_dis_2d": 0.4527217741935484,
+        "coex_vs_dis_orth": 0.5439516129032258
+      },
+      "passive_opp_coex": {
+        "full_cos": {
+          "n": 159,
+          "both_in_top2": 0.025157232704402517,
+          "both_in_top3": 0.0880503144654088,
+          "both_positive_rate": 0.2641509433962264,
+          "spurious_top1_rate": 0.7924528301886793,
+          "min_pair_score": -0.07791579540367911
+        },
+        "leace_2d_cos": {
+          "n": 159,
+          "both_in_top2": 0.05660377358490566,
+          "both_in_top3": 0.09433962264150944,
+          "both_positive_rate": 0.36477987421383645,
+          "spurious_top1_rate": 0.7924528301886793,
+          "min_pair_score": -0.05280965591560061
+        },
+        "native_wu": {
+          "n": 159,
+          "both_in_top2": 0.11320754716981132,
+          "both_in_top3": 0.23270440251572327,
+          "both_positive_rate": 0.7232704402515723,
+          "spurious_top1_rate": 0.44654088050314467,
+          "min_pair_score": 0.5852987271434856
+        }
+      },
+      "triplets_additive_r2": {
+        "same_person_simul": 0.7887237827657426,
+        "two_person_opp": 0.6319143671363843,
+        "temporal_shift": 0.6004058656124293
+      },
+      "causal_leace": {
+        "intact": {
+          "single_zs_acc": 0.43333333333333335,
+          "single_err_opp_rate": 0.14215686274509803,
+          "go_coex_opp_t2": 0.11320754716981132,
+          "go_coex_opp_t3": 0.23270440251572327,
+          "ctrl_simul_opp_t2": 0.5833333333333334,
+          "ctrl_simul_opp_t3": 0.5833333333333334
+        },
+        "causal_LEACE_1D_valence": {
+          "single_zs_acc": 0.35555555555555557,
+          "single_err_opp_rate": 0.25862068965517243,
+          "go_coex_opp_t2": 0.0880503144654088,
+          "go_coex_opp_t3": 0.18238993710691823,
+          "ctrl_simul_opp_t2": 0.4166666666666667,
+          "ctrl_simul_opp_t3": 0.6666666666666666
+        },
+        "causal_LEACE_2D_circumplex": {
+          "single_zs_acc": 0.2611111111111111,
+          "single_err_opp_rate": 0.36466165413533835,
+          "go_coex_opp_t2": 0.0440251572327044,
+          "go_coex_opp_t3": 0.0880503144654088,
+          "ctrl_simul_opp_t2": 0.16666666666666666,
+          "ctrl_simul_opp_t3": 0.25
+        },
+        "causal_RAND_2D_ctrl": {
+          "single_zs_acc": 0.4361111111111111,
+          "single_err_opp_rate": 0.15270935960591134,
+          "go_coex_opp_t2": 0.1069182389937107,
+          "go_coex_opp_t3": 0.23270440251572327,
+          "ctrl_simul_opp_t2": 0.5833333333333334,
+          "ctrl_simul_opp_t3": 0.5833333333333334
+        }
+      },
+      "unsupervised_sae": {
+        "sae_stats": {
+          "val_r2": 0.7227994392483734,
+          "val_cos": 0.8538716435432434,
+          "val_l0": 32.0,
+          "alive_frac_val": 0.3140869140625,
+          "d_sae": 8192,
+          "k": 32
+        },
+        "n_filtered_dense": 4,
+        "jaccard_adj": 0.041742833993482865,
+        "jaccard_orth": 0.004121863799283154,
+        "jaccard_opp": 0.0017921146953405018,
+        "decoder_cd_r": 0.6331131754869677,
+        "heldout_single_acc": 0.7208333333333333,
+        "opp_coex_both_fire": 0.31446540880503143,
+        "neutral_opp_both_fire": 0.04259259259259259,
+        "both_fire_ratio": 7.382927564079668,
+        "opp_coex_t2": 0.10062893081761007,
+        "opp_coex_t3": 0.2389937106918239,
+        "opp_coex_spur": 0.4276729559748428,
+        "dis_opp_t2": 0.1,
+        "causal_target_drop": -0.48386440860728425,
+        "causal_other_drop": 0.020833206130191684,
+        "causal_rand16_drop": -0.011275055818259716,
+        "causal_selectivity_ratio": 23.11468227073984
+      }
+    }
+  }
+}

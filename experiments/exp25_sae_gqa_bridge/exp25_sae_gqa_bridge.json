@@ -1,0 +1,240 @@
+{
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "focus_layer": 30,
+  "elapsed_sec": 140.1283082962036,
+  "sae_stats": {
+    "val_r2": 0.7947270701164103,
+    "val_cos": 0.8908500075340271,
+    "val_l0": 32.0,
+    "alive_frac_val": 0.2171630859375,
+    "d_sae": 8192,
+    "k": 32
+  },
+  "part1_ablation_to_sae": {
+    "1_intact": {
+      "resid_proc_r2": 0.85657045811106,
+      "resid_vm": 0.633413241684665,
+      "zs_acc": 0.6966666666666667,
+      "sae_single_acc": 0.7633333333333333,
+      "sae_target_act": 1.8254002332687378,
+      "sae_offtarget_act": 0.26257625222206116,
+      "sae_snr": 6.951859758685417,
+      "sae_top32_jaccard_vs_intact": 1.0,
+      "sae_opp_both_fire": 0.4276729559748428,
+      "sae_opp_t2": 0.12578616352201258,
+      "sae_opp_t3": 0.18867924528301888
+    },
+    "2_energy_matched_16h": {
+      "resid_proc_r2": 0.8445186678661012,
+      "resid_vm": 0.692601063992962,
+      "zs_acc": 0.71,
+      "sae_single_acc": 0.7766666666666666,
+      "sae_target_act": 1.618346095085144,
+      "sae_offtarget_act": 0.2574689984321594,
+      "sae_snr": 6.2855715420822555,
+      "sae_top32_jaccard_vs_intact": 0.47763123493553544,
+      "sae_opp_both_fire": 0.46540880503144655,
+      "sae_opp_t2": 0.1069182389937107,
+      "sae_opp_t3": 0.16981132075471697
+    },
+    "3_GQA_L26_KV0_8h": {
+      "resid_proc_r2": 0.8556191275370351,
+      "resid_vm": 0.6523128093108188,
+      "zs_acc": 0.6833333333333333,
+      "sae_single_acc": 0.7566666666666667,
+      "sae_target_act": 1.7688016891479492,
+      "sae_offtarget_act": 0.2504481077194214,
+      "sae_snr": 7.062519428615977,
+      "sae_top32_jaccard_vs_intact": 0.6777199228145319,
+      "sae_opp_both_fire": 0.44654088050314467,
+      "sae_opp_t2": 0.12578616352201258,
+      "sae_opp_t3": 0.1949685534591195
+    },
+    "4_GQA_L27_KV0_8h": {
+      "resid_proc_r2": 0.8394048645701132,
+      "resid_vm": 0.6499294860466698,
+      "zs_acc": 0.7,
+      "sae_single_acc": 0.78,
+      "sae_target_act": 1.8695001602172852,
+      "sae_offtarget_act": 0.25601720809936523,
+      "sae_snr": 7.302215627927913,
+      "sae_top32_jaccard_vs_intact": 0.5575202590320644,
+      "sae_opp_both_fire": 0.4276729559748428,
+      "sae_opp_t2": 0.09433962264150944,
+      "sae_opp_t3": 0.2138364779874214
+    },
+    "5_GQA_L28_KV0_8h": {
+      "resid_proc_r2": 0.8536419512451903,
+      "resid_vm": 0.6250766156612979,
+      "zs_acc": 0.6933333333333334,
+      "sae_single_acc": 0.76,
+      "sae_target_act": 1.8793127536773682,
+      "sae_offtarget_act": 0.2763183116912842,
+      "sae_snr": 6.8012356507930845,
+      "sae_top32_jaccard_vs_intact": 0.7584271628587872,
+      "sae_opp_both_fire": 0.4025157232704403,
+      "sae_opp_t2": 0.13836477987421383,
+      "sae_opp_t3": 0.18867924528301888
+    },
+    "6_GQA_L28_KV1_8h": {
+      "resid_proc_r2": 0.33192534980836386,
+      "resid_vm": 0.35969184112689295,
+      "zs_acc": 0.5666666666666667,
+      "sae_single_acc": 0.48,
+      "sae_target_act": 0.7321137189865112,
+      "sae_offtarget_act": 0.2457737922668457,
+      "sae_snr": 2.978799055159536,
+      "sae_top32_jaccard_vs_intact": 0.2505609720812985,
+      "sae_opp_both_fire": 0.4528301886792453,
+      "sae_opp_t2": 0.03773584905660377,
+      "sae_opp_t3": 0.11949685534591195
+    },
+    "7_top16_normfree_shared": {
+      "resid_proc_r2": 0.3287703503636499,
+      "resid_vm": 0.40151236023392844,
+      "zs_acc": 0.5866666666666667,
+      "sae_single_acc": 0.5933333333333334,
+      "sae_target_act": 0.6977811455726624,
+      "sae_offtarget_act": 0.17591091990470886,
+      "sae_snr": 3.9666507303805734,
+      "sae_top32_jaccard_vs_intact": 0.2876401421196087,
+      "sae_opp_both_fire": 0.4528301886792453,
+      "sae_opp_t2": 0.08176100628930817,
+      "sae_opp_t3": 0.16981132075471697
+    },
+    "8_top16_shared_splitA": {
+      "resid_proc_r2": 0.20929055652242567,
+      "resid_vm": 0.24362467766957074,
+      "zs_acc": 0.21,
+      "sae_single_acc": 0.2633333333333333,
+      "sae_target_act": 0.3601815402507782,
+      "sae_offtarget_act": 0.18252401053905487,
+      "sae_snr": 1.9733270480962946,
+      "sae_top32_jaccard_vs_intact": 0.1184592172491359,
+      "sae_opp_both_fire": 0.24528301886792453,
+      "sae_opp_t2": 0.031446540880503145,
+      "sae_opp_t3": 0.05660377358490566
+    }
+  },
+  "part2_l26_binding_to_sae": {
+    "1_Clean_Q1_Alice": {
+      "e1_mod_act": 0.7276852130889893,
+      "e2_mod_act": 0.09840415418148041,
+      "e1_fire_rate": 1.0,
+      "e2_fire_rate": 0.4722222222222222,
+      "both_fire_rate": 0.4722222222222222,
+      "sae_e2_gt_e1": 0.1527777777777778,
+      "logit_e2_gt_e1": 0.0
+    },
+    "2_Patch_L26_KV1_Ctrl": {
+      "e1_mod_act": 0.7311694622039795,
+      "e2_mod_act": 0.10227341204881668,
+      "e1_fire_rate": 1.0,
+      "e2_fire_rate": 0.4305555555555556,
+      "both_fire_rate": 0.4305555555555556,
+      "sae_e2_gt_e1": 0.16666666666666666,
+      "logit_e2_gt_e1": 0.0
+    },
+    "3_Patch_L26_KV0_8h": {
+      "e1_mod_act": 0.28074178099632263,
+      "e2_mod_act": 0.40688323974609375,
+      "e1_fire_rate": 0.7083333333333334,
+      "e2_fire_rate": 0.7638888888888888,
+      "both_fire_rate": 0.4722222222222222,
+      "sae_e2_gt_e1": 0.5833333333333334,
+      "logit_e2_gt_e1": 0.875
+    },
+    "4_Patch_L28_KV1_8h": {
+      "e1_mod_act": 0.4105323255062103,
+      "e2_mod_act": 0.1776515245437622,
+      "e1_fire_rate": 0.9444444444444444,
+      "e2_fire_rate": 0.6666666666666666,
+      "both_fire_rate": 0.6111111111111112,
+      "sae_e2_gt_e1": 0.3194444444444444,
+      "logit_e2_gt_e1": 0.0
+    },
+    "5_Patch_L26KV0+L28KV1": {
+      "e1_mod_act": 0.21862445771694183,
+      "e2_mod_act": 0.41068559885025024,
+      "e1_fire_rate": 0.6805555555555556,
+      "e2_fire_rate": 0.7638888888888888,
+      "both_fire_rate": 0.4444444444444444,
+      "sae_e2_gt_e1": 0.5833333333333334,
+      "logit_e2_gt_e1": 0.9722222222222222
+    },
+    "6_Clean_Q2_Bob": {
+      "e1_mod_act": 0.15118426084518433,
+      "e2_mod_act": 0.5622522830963135,
+      "e1_fire_rate": 0.5416666666666666,
+      "e2_fire_rate": 0.8611111111111112,
+      "both_fire_rate": 0.4027777777777778,
+      "sae_e2_gt_e1": 0.625,
+      "logit_e2_gt_e1": 1.0
+    }
+  },
+  "part3_task_rotation_to_sae": {
+    "task_single_emo": {
+      "sae_recon_r2": 0.80416974699142,
+      "sae_mod_acc": 0.7633333333333333,
+      "sae_target_act": 1.8254002332687378,
+      "sae_offtarget_act": 0.26257625222206116,
+      "sae_snr": 6.951859758685417,
+      "top32_jaccard_vs_single": 1.0,
+      "emo_module_l1_energy_frac": 0.5366696715354919
+    },
+    "task_multi_emo": {
+      "sae_recon_r2": 0.33422022035305,
+      "sae_mod_acc": 0.20666666666666667,
+      "sae_target_act": 0.47932830452919006,
+      "sae_offtarget_act": 0.22290347516536713,
+      "sae_snr": 2.150375420563399,
+      "top32_jaccard_vs_single": 0.07484779450202812,
+      "emo_module_l1_energy_frac": 0.2566395401954651
+    },
+    "task_valence": {
+      "sae_recon_r2": 0.4466016074815934,
+      "sae_mod_acc": 0.21333333333333335,
+      "sae_target_act": 0.7002246379852295,
+      "sae_offtarget_act": 0.4077278673648834,
+      "sae_snr": 1.7173781255929244,
+      "top32_jaccard_vs_single": 0.06716759325395008,
+      "emo_module_l1_energy_frac": 0.410926878452301
+    },
+    "task_arousal": {
+      "sae_recon_r2": 0.40468035515540457,
+      "sae_mod_acc": 0.14666666666666667,
+      "sae_target_act": 0.713350236415863,
+      "sae_offtarget_act": 0.5456266403198242,
+      "sae_snr": 1.3073938776227076,
+      "top32_jaccard_vs_single": 0.05765090863055946,
+      "emo_module_l1_energy_frac": 0.41212865710258484
+    },
+    "persp_experience": {
+      "sae_recon_r2": 0.4064195453362003,
+      "sae_mod_acc": 0.14,
+      "sae_target_act": 0.5080173015594482,
+      "sae_offtarget_act": 0.3728477954864502,
+      "sae_snr": 1.3625290136626182,
+      "top32_jaccard_vs_single": 0.05469646675826654,
+      "emo_module_l1_energy_frac": 0.3459548056125641
+    },
+    "persp_expression": {
+      "sae_recon_r2": 0.5527149778412044,
+      "sae_mod_acc": 0.6866666666666666,
+      "sae_target_act": 1.40941321849823,
+      "sae_offtarget_act": 0.3093046247959137,
+      "sae_snr": 4.556700898757306,
+      "top32_jaccard_vs_single": 0.31082981837756,
+      "emo_module_l1_energy_frac": 0.4631373882293701
+    },
+    "ctrl_syntax": {
+      "sae_recon_r2": 0.26877848447520325,
+      "sae_mod_acc": 0.11666666666666667,
+      "sae_target_act": 0.7446494698524475,
+      "sae_offtarget_act": 0.5396727919578552,
+      "sae_snr": 1.3798140301587953,
+      "top32_jaccard_vs_single": 0.06832129336107348,
+      "emo_module_l1_energy_frac": 0.3942312002182007
+    }
+  }
+}

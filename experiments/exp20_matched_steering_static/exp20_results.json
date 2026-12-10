@@ -1,0 +1,967 @@
+{
+  "elapsed_sec": 623.078412771225,
+  "part_a_static_vs_func": {
+    "0_Pretrained_mE5": {
+      "emolit_vm": 0.4771359895508868,
+      "emolit_lp": 0.8675,
+      "emolit_cd_r": 0.6533551893528768,
+      "emolit_conf_cd_r": 0.6563205547711707,
+      "core_cd_r": 0.6103733885398731,
+      "boundary_cd_r": 0.6299569214072613,
+      "ood_go9_static_cd_r": 0.6179804655421729,
+      "coex_opp_readouts": {
+        "1_Matched_Cosine": {
+          "n": 159,
+          "both_in_top2": 0.18867924528301888,
+          "both_in_top3": 0.27672955974842767,
+          "both_positive_rate": 1.0,
+          "spurious_top1_rate": 0.37735849056603776,
+          "min_pair_score": 0.8518443984805413
+        },
+        "2_Matched_L2_LR": {
+          "n": 159,
+          "both_in_top2": 0.18867924528301888,
+          "both_in_top3": 0.27672955974842767,
+          "both_positive_rate": 0.5094339622641509,
+          "spurious_top1_rate": 0.4591194968553459,
+          "min_pair_score": 0.12062706564340815
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 159,
+          "both_in_top2": 0.20754716981132076,
+          "both_in_top3": 0.2893081761006289,
+          "both_positive_rate": 0.4716981132075472,
+          "spurious_top1_rate": 0.39622641509433965,
+          "min_pair_score": 0.07757906176431
+        }
+      },
+      "disagree_opp_readouts": {
+        "1_Matched_Cosine": {
+          "n": 20,
+          "both_in_top2": 0.05,
+          "both_in_top3": 0.05,
+          "both_positive_rate": 1.0,
+          "spurious_top1_rate": 0.7,
+          "min_pair_score": 0.8447567820549011
+        },
+        "2_Matched_L2_LR": {
+          "n": 20,
+          "both_in_top2": 0.05,
+          "both_in_top3": 0.05,
+          "both_positive_rate": 0.2,
+          "spurious_top1_rate": 0.75,
+          "min_pair_score": -0.47467294333005616
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 20,
+          "both_in_top2": 0.05,
+          "both_in_top3": 0.05,
+          "both_positive_rate": 0.25,
+          "spurious_top1_rate": 0.8,
+          "min_pair_score": 0.021971858106553555
+        }
+      },
+      "coex_adj_readouts": {
+        "1_Matched_Cosine": {
+          "n": 180,
+          "both_in_top2": 0.2833333333333333,
+          "both_in_top3": 0.4888888888888889,
+          "both_positive_rate": 1.0,
+          "spurious_top1_rate": 0.39444444444444443,
+          "min_pair_score": 0.8524897810485628
+        },
+        "2_Matched_L2_LR": {
+          "n": 180,
+          "both_in_top2": 0.2111111111111111,
+          "both_in_top3": 0.4166666666666667,
+          "both_positive_rate": 0.7388888888888889,
+          "spurious_top1_rate": 0.45555555555555555,
+          "min_pair_score": 0.6705039238766413
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 180,
+          "both_in_top2": 0.1,
+          "both_in_top3": 0.21666666666666667,
+          "both_positive_rate": 0.4111111111111111,
+          "spurious_top1_rate": 0.49444444444444446,
+          "min_pair_score": 0.053507986682881085
+        }
+      }
+    },
+    "1_SINCERE": {
+      "emolit_vm": 0.7677926271599248,
+      "emolit_lp": 0.8558333333333333,
+      "emolit_cd_r": -0.12709033076377224,
+      "emolit_conf_cd_r": 0.5386030877736886,
+      "core_cd_r": -0.6352031149379912,
+      "boundary_cd_r": 0.34985129721619224,
+      "ood_go9_static_cd_r": 0.6506571470408299,
+      "coex_opp_readouts": {
+        "1_Matched_Cosine": {
+          "n": 159,
+          "both_in_top2": 0.22641509433962265,
+          "both_in_top3": 0.3584905660377358,
+          "both_positive_rate": 0.44025157232704404,
+          "spurious_top1_rate": 0.389937106918239,
+          "min_pair_score": 0.010388076442305537
+        },
+        "2_Matched_L2_LR": {
+          "n": 159,
+          "both_in_top2": 0.2138364779874214,
+          "both_in_top3": 0.33962264150943394,
+          "both_positive_rate": 0.4339622641509434,
+          "spurious_top1_rate": 0.389937106918239,
+          "min_pair_score": 0.07114452363045339
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 159,
+          "both_in_top2": 0.20125786163522014,
+          "both_in_top3": 0.3270440251572327,
+          "both_positive_rate": 0.7169811320754716,
+          "spurious_top1_rate": 0.39622641509433965,
+          "min_pair_score": 0.1562633747633974
+        }
+      },
+      "disagree_opp_readouts": {
+        "1_Matched_Cosine": {
+          "n": 20,
+          "both_in_top2": 0.15,
+          "both_in_top3": 0.2,
+          "both_positive_rate": 0.25,
+          "spurious_top1_rate": 0.7,
+          "min_pair_score": -0.053684402629733084
+        },
+        "2_Matched_L2_LR": {
+          "n": 20,
+          "both_in_top2": 0.15,
+          "both_in_top3": 0.2,
+          "both_positive_rate": 0.25,
+          "spurious_top1_rate": 0.7,
+          "min_pair_score": -0.313374142108505
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 20,
+          "both_in_top2": 0.15,
+          "both_in_top3": 0.15,
+          "both_positive_rate": 0.7,
+          "spurious_top1_rate": 0.7,
+          "min_pair_score": 0.12849747748114168
+        }
+      },
+      "coex_adj_readouts": {
+        "1_Matched_Cosine": {
+          "n": 180,
+          "both_in_top2": 0.15,
+          "both_in_top3": 0.20555555555555555,
+          "both_positive_rate": 0.28888888888888886,
+          "spurious_top1_rate": 0.5,
+          "min_pair_score": -0.05658224564912315
+        },
+        "2_Matched_L2_LR": {
+          "n": 180,
+          "both_in_top2": 0.17222222222222222,
+          "both_in_top3": 0.24444444444444444,
+          "both_positive_rate": 0.3388888888888889,
+          "spurious_top1_rate": 0.4888888888888889,
+          "min_pair_score": -0.2013782661729443
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 180,
+          "both_in_top2": 0.16111111111111112,
+          "both_in_top3": 0.25555555555555554,
+          "both_positive_rate": 0.7222222222222222,
+          "spurious_top1_rate": 0.49444444444444446,
+          "min_pair_score": 0.1610289973892375
+        }
+      }
+    },
+    "2_CircularCSE": {
+      "emolit_vm": 0.6218936790769555,
+      "emolit_lp": 0.73,
+      "emolit_cd_r": 0.8749084957923975,
+      "emolit_conf_cd_r": 0.5647956208393633,
+      "core_cd_r": 0.8856181014886643,
+      "boundary_cd_r": 0.8397522324957424,
+      "ood_go9_static_cd_r": 0.8121343262891085,
+      "coex_opp_readouts": {
+        "1_Matched_Cosine": {
+          "n": 159,
+          "both_in_top2": 0.0,
+          "both_in_top3": 0.0,
+          "both_positive_rate": 0.0440251572327044,
+          "spurious_top1_rate": 0.6540880503144654,
+          "min_pair_score": -0.6089881459637633
+        },
+        "2_Matched_L2_LR": {
+          "n": 159,
+          "both_in_top2": 0.0,
+          "both_in_top3": 0.0,
+          "both_positive_rate": 0.03773584905660377,
+          "spurious_top1_rate": 0.6037735849056604,
+          "min_pair_score": -13.59632515212933
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 159,
+          "both_in_top2": 0.006289308176100629,
+          "both_in_top3": 0.03773584905660377,
+          "both_positive_rate": 0.006289308176100629,
+          "spurious_top1_rate": 0.6352201257861635,
+          "min_pair_score": 0.0015178811999986756
+        }
+      },
+      "disagree_opp_readouts": {
+        "1_Matched_Cosine": {
+          "n": 20,
+          "both_in_top2": 0.0,
+          "both_in_top3": 0.0,
+          "both_positive_rate": 0.05,
+          "spurious_top1_rate": 0.7,
+          "min_pair_score": -0.5805051255971193
+        },
+        "2_Matched_L2_LR": {
+          "n": 20,
+          "both_in_top2": 0.0,
+          "both_in_top3": 0.0,
+          "both_positive_rate": 0.05,
+          "spurious_top1_rate": 0.7,
+          "min_pair_score": -12.889603520040485
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 20,
+          "both_in_top2": 0.0,
+          "both_in_top3": 0.0,
+          "both_positive_rate": 0.0,
+          "spurious_top1_rate": 0.7,
+          "min_pair_score": 0.0
+        }
+      },
+      "coex_adj_readouts": {
+        "1_Matched_Cosine": {
+          "n": 180,
+          "both_in_top2": 0.2,
+          "both_in_top3": 0.4,
+          "both_positive_rate": 0.8,
+          "spurious_top1_rate": 0.49444444444444446,
+          "min_pair_score": 0.36132728804109826
+        },
+        "2_Matched_L2_LR": {
+          "n": 180,
+          "both_in_top2": 0.2,
+          "both_in_top3": 0.3888888888888889,
+          "both_positive_rate": 0.7944444444444444,
+          "spurious_top1_rate": 0.48333333333333334,
+          "min_pair_score": 8.0207308904468
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 180,
+          "both_in_top2": 0.20555555555555555,
+          "both_in_top3": 0.40555555555555556,
+          "both_positive_rate": 0.3111111111111111,
+          "spurious_top1_rate": 0.45555555555555555,
+          "min_pair_score": 0.05975018018442724
+        }
+      }
+    },
+    "3_DualGram025": {
+      "emolit_vm": 0.7649483933470459,
+      "emolit_lp": 0.8566666666666667,
+      "emolit_cd_r": 0.8749779298424433,
+      "emolit_conf_cd_r": 0.6408235600852731,
+      "core_cd_r": 0.8827175515577883,
+      "boundary_cd_r": 0.8451759877114229,
+      "ood_go9_static_cd_r": 0.7768775374471353,
+      "coex_opp_readouts": {
+        "1_Matched_Cosine": {
+          "n": 159,
+          "both_in_top2": 0.05660377358490566,
+          "both_in_top3": 0.08176100628930817,
+          "both_positive_rate": 0.14465408805031446,
+          "spurious_top1_rate": 0.4088050314465409,
+          "min_pair_score": -0.15269717937844232
+        },
+        "2_Matched_L2_LR": {
+          "n": 159,
+          "both_in_top2": 0.0880503144654088,
+          "both_in_top3": 0.1320754716981132,
+          "both_positive_rate": 0.18867924528301888,
+          "spurious_top1_rate": 0.4276729559748428,
+          "min_pair_score": -0.5626809716925897
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 159,
+          "both_in_top2": 0.16981132075471697,
+          "both_in_top3": 0.27044025157232704,
+          "both_positive_rate": 0.6037735849056604,
+          "spurious_top1_rate": 0.4088050314465409,
+          "min_pair_score": 0.0907645378519529
+        }
+      },
+      "disagree_opp_readouts": {
+        "1_Matched_Cosine": {
+          "n": 20,
+          "both_in_top2": 0.05,
+          "both_in_top3": 0.05,
+          "both_positive_rate": 0.1,
+          "spurious_top1_rate": 0.65,
+          "min_pair_score": -0.16597152017056943
+        },
+        "2_Matched_L2_LR": {
+          "n": 20,
+          "both_in_top2": 0.1,
+          "both_in_top3": 0.1,
+          "both_positive_rate": 0.2,
+          "spurious_top1_rate": 0.6,
+          "min_pair_score": -0.592142835929051
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 20,
+          "both_in_top2": 0.05,
+          "both_in_top3": 0.2,
+          "both_positive_rate": 0.35,
+          "spurious_top1_rate": 0.65,
+          "min_pair_score": 0.06889558285474777
+        }
+      },
+      "coex_adj_readouts": {
+        "1_Matched_Cosine": {
+          "n": 180,
+          "both_in_top2": 0.21666666666666667,
+          "both_in_top3": 0.35,
+          "both_positive_rate": 0.6388888888888888,
+          "spurious_top1_rate": 0.4722222222222222,
+          "min_pair_score": 0.07870783331648758
+        },
+        "2_Matched_L2_LR": {
+          "n": 180,
+          "both_in_top2": 0.2,
+          "both_in_top3": 0.35,
+          "both_positive_rate": 0.5,
+          "spurious_top1_rate": 0.46111111111111114,
+          "min_pair_score": 0.19802810992445516
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 180,
+          "both_in_top2": 0.1388888888888889,
+          "both_in_top3": 0.18333333333333332,
+          "both_positive_rate": 0.5944444444444444,
+          "spurious_top1_rate": 0.4722222222222222,
+          "min_pair_score": 0.07934983936785203
+        }
+      }
+    },
+    "4_BivarCirc050": {
+      "emolit_vm": 0.7821363546278319,
+      "emolit_lp": 0.8666666666666667,
+      "emolit_cd_r": 0.8634325924148072,
+      "emolit_conf_cd_r": 0.6755327250663783,
+      "core_cd_r": 0.8725678827914831,
+      "boundary_cd_r": 0.8209532582225761,
+      "ood_go9_static_cd_r": 0.8164993528469621,
+      "coex_opp_readouts": {
+        "1_Matched_Cosine": {
+          "n": 159,
+          "both_in_top2": 0.03773584905660377,
+          "both_in_top3": 0.0880503144654088,
+          "both_positive_rate": 0.8805031446540881,
+          "spurious_top1_rate": 0.4276729559748428,
+          "min_pair_score": 0.1679091686401194
+        },
+        "2_Matched_L2_LR": {
+          "n": 159,
+          "both_in_top2": 0.08176100628930817,
+          "both_in_top3": 0.11320754716981132,
+          "both_positive_rate": 0.18867924528301888,
+          "spurious_top1_rate": 0.4088050314465409,
+          "min_pair_score": -0.8474802940652725
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 159,
+          "both_in_top2": 0.16981132075471697,
+          "both_in_top3": 0.2389937106918239,
+          "both_positive_rate": 0.4276729559748428,
+          "spurious_top1_rate": 0.42138364779874216,
+          "min_pair_score": 0.060859049324813126
+        }
+      },
+      "disagree_opp_readouts": {
+        "1_Matched_Cosine": {
+          "n": 20,
+          "both_in_top2": 0.05,
+          "both_in_top3": 0.05,
+          "both_positive_rate": 0.9,
+          "spurious_top1_rate": 0.55,
+          "min_pair_score": 0.1314510907046497
+        },
+        "2_Matched_L2_LR": {
+          "n": 20,
+          "both_in_top2": 0.05,
+          "both_in_top3": 0.05,
+          "both_positive_rate": 0.05,
+          "spurious_top1_rate": 0.6,
+          "min_pair_score": -1.0909240292881086
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 20,
+          "both_in_top2": 0.1,
+          "both_in_top3": 0.1,
+          "both_positive_rate": 0.35,
+          "spurious_top1_rate": 0.55,
+          "min_pair_score": 0.031229046720545738
+        }
+      },
+      "coex_adj_readouts": {
+        "1_Matched_Cosine": {
+          "n": 180,
+          "both_in_top2": 0.24444444444444444,
+          "both_in_top3": 0.37777777777777777,
+          "both_positive_rate": 0.9777777777777777,
+          "spurious_top1_rate": 0.4722222222222222,
+          "min_pair_score": 0.366964946328921
+        },
+        "2_Matched_L2_LR": {
+          "n": 180,
+          "both_in_top2": 0.2111111111111111,
+          "both_in_top3": 0.3333333333333333,
+          "both_positive_rate": 0.5722222222222222,
+          "spurious_top1_rate": 0.4777777777777778,
+          "min_pair_score": 0.36645227632411576
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 180,
+          "both_in_top2": 0.14444444444444443,
+          "both_in_top3": 0.24444444444444444,
+          "both_positive_rate": 0.4888888888888889,
+          "spurious_top1_rate": 0.48333333333333334,
+          "min_pair_score": 0.05491635426878929
+        }
+      }
+    },
+    "5_NonNeg_SparseBasis": {
+      "emolit_vm": 0.7034304197234107,
+      "emolit_lp": 0.8083333333333333,
+      "emolit_cd_r": 0.7994366172260904,
+      "emolit_conf_cd_r": 0.6037346193862502,
+      "core_cd_r": 0.8083849138276807,
+      "boundary_cd_r": 0.7200212720463127,
+      "ood_go9_static_cd_r": 0.7961637674241435,
+      "coex_opp_readouts": {
+        "1_Matched_Cosine": {
+          "n": 159,
+          "both_in_top2": 0.018867924528301886,
+          "both_in_top3": 0.018867924528301886,
+          "both_positive_rate": 0.03773584905660377,
+          "spurious_top1_rate": 0.4276729559748428,
+          "min_pair_score": -0.20063584211206287
+        },
+        "2_Matched_L2_LR": {
+          "n": 159,
+          "both_in_top2": 0.025157232704402517,
+          "both_in_top3": 0.031446540880503145,
+          "both_positive_rate": 0.0880503144654088,
+          "spurious_top1_rate": 0.4968553459119497,
+          "min_pair_score": -1.3454143762492101
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 159,
+          "both_in_top2": 0.11949685534591195,
+          "both_in_top3": 0.20754716981132076,
+          "both_positive_rate": 0.32075471698113206,
+          "spurious_top1_rate": 0.44025157232704404,
+          "min_pair_score": 0.032514152497802894
+        },
+        "4_PreDict_SparseCode": {
+          "n": 159,
+          "both_in_top2": 0.06918238993710692,
+          "both_in_top3": 0.06918238993710692,
+          "both_positive_rate": 0.031446540880503145,
+          "spurious_top1_rate": 0.5031446540880503,
+          "min_pair_score": 0.010508076949689374
+        }
+      },
+      "disagree_opp_readouts": {
+        "1_Matched_Cosine": {
+          "n": 20,
+          "both_in_top2": 0.0,
+          "both_in_top3": 0.0,
+          "both_positive_rate": 0.0,
+          "spurious_top1_rate": 0.55,
+          "min_pair_score": -0.20116088930517434
+        },
+        "2_Matched_L2_LR": {
+          "n": 20,
+          "both_in_top2": 0.0,
+          "both_in_top3": 0.0,
+          "both_positive_rate": 0.1,
+          "spurious_top1_rate": 0.6,
+          "min_pair_score": -1.0622918729443596
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 20,
+          "both_in_top2": 0.05,
+          "both_in_top3": 0.1,
+          "both_positive_rate": 0.15,
+          "spurious_top1_rate": 0.55,
+          "min_pair_score": 0.011747696646489203
+        },
+        "4_PreDict_SparseCode": {
+          "n": 20,
+          "both_in_top2": 0.0,
+          "both_in_top3": 0.0,
+          "both_positive_rate": 0.0,
+          "spurious_top1_rate": 0.7,
+          "min_pair_score": 0.0
+        }
+      },
+      "coex_adj_readouts": {
+        "1_Matched_Cosine": {
+          "n": 180,
+          "both_in_top2": 0.2388888888888889,
+          "both_in_top3": 0.4722222222222222,
+          "both_positive_rate": 0.5666666666666667,
+          "spurious_top1_rate": 0.48333333333333334,
+          "min_pair_score": 0.10271700585209247
+        },
+        "2_Matched_L2_LR": {
+          "n": 180,
+          "both_in_top2": 0.17777777777777778,
+          "both_in_top3": 0.2611111111111111,
+          "both_positive_rate": 0.3333333333333333,
+          "spurious_top1_rate": 0.4222222222222222,
+          "min_pair_score": 0.11236401337054364
+        },
+        "3_Matched_L1_Lasso": {
+          "n": 180,
+          "both_in_top2": 0.18333333333333332,
+          "both_in_top3": 0.3277777777777778,
+          "both_positive_rate": 0.26666666666666666,
+          "spurious_top1_rate": 0.4777777777777778,
+          "min_pair_score": 0.05108772867695532
+        },
+        "4_PreDict_SparseCode": {
+          "n": 180,
+          "both_in_top2": 0.12222222222222222,
+          "both_in_top3": 0.55,
+          "both_positive_rate": 0.0,
+          "spurious_top1_rate": 0.7166666666666667,
+          "min_pair_score": 0.0
+        }
+      }
+    }
+  },
+  "part_b_matched_steering": {
+    "calibrated_dlogp": {
+      "L26_Primal": {
+        "scale": 32.48929899454117,
+        "matched_dlogp": 4.496853669484456
+      },
+      "L30_Primal": {
+        "scale": 15.384675482511522,
+        "matched_dlogp": 4.520546317100525
+      },
+      "L34_Primal": {
+        "scale": 29.794492325782784,
+        "matched_dlogp": 4.536368131637573
+      },
+      "L30_Dual_WU": {
+        "scale": 11.863498924970628,
+        "matched_dlogp": 4.611118237177531
+      },
+      "L34_Dual_WU": {
+        "scale": 9.897221350669861,
+        "matched_dlogp": 4.371185461680095
+      }
+    },
+    "runs": {
+      "L26_Primal__prefill_only__greedy": {
+        "ext_top1": 0.08333333333333333,
+        "ext_val_acc": 0.3888888888888889,
+        "masked_top1": 0.08333333333333333,
+        "masked_val_acc": 0.3888888888888889,
+        "masked_ang_err": 73.33333333333333,
+        "rep_3gram_rate": 0.0,
+        "distinct_2": 0.9929337346004014,
+        "literal_leak_rate": 0.0,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that I had never even considered saying",
+        "sample_joy": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that I had never even considered saying"
+      },
+      "L26_Primal__prefill_only__nucleus": {
+        "ext_top1": 0.08333333333333333,
+        "ext_val_acc": 0.3333333333333333,
+        "masked_top1": 0.08333333333333333,
+        "masked_val_acc": 0.3333333333333333,
+        "masked_ang_err": 84.16666666666667,
+        "rep_3gram_rate": 0.004856572258533044,
+        "distinct_2": 0.9827059775589189,
+        "literal_leak_rate": 0.0,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the title \u201cCongratulations! You\u2019re Your Child\u2019s Best Friend.\u201d\n\nThe following is what was written in the letter",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the title \u201cCongratulations! You\u2019re Your Child\u2019s Best Friend.\u201d\n\nThe following is what was written in the letter"
+      },
+      "L26_Primal__first5_tokens__greedy": {
+        "ext_top1": 0.1388888888888889,
+        "ext_val_acc": 0.4722222222222222,
+        "masked_top1": 0.1111111111111111,
+        "masked_val_acc": 0.4444444444444444,
+        "masked_ang_err": 66.66666666666667,
+        "rep_3gram_rate": 0.003472222222222222,
+        "distinct_2": 0.9862543374798276,
+        "literal_leak_rate": 0.0,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was scared to see what it said. It was a letter from my old high school, reminding me that my diploma was expiring. I had to renew it by mailing them a copy of my official",
+        "sample_joy": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that I had never even considered saying"
+      },
+      "L26_Primal__first5_tokens__nucleus": {
+        "ext_top1": 0.1111111111111111,
+        "ext_val_acc": 0.3333333333333333,
+        "masked_top1": 0.08333333333333333,
+        "masked_val_acc": 0.3333333333333333,
+        "masked_ang_err": 70.0,
+        "rep_3gram_rate": 0.0016133557800224463,
+        "distinct_2": 0.9902154649397296,
+        "literal_leak_rate": 0.027777777777777776,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was dreading what I was going to find out. It was from my mother, and she wrote almost every month. The tone of her letter this time was very different than the rest, but I",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the title \u201cCongratulations! You\u2019re Your Child\u2019s Best Friend.\u201d\n\nThe following is what was written in the letter"
+      },
+      "L26_Primal__all_tokens__greedy": {
+        "ext_top1": 0.3611111111111111,
+        "ext_val_acc": 0.7222222222222222,
+        "masked_top1": 0.2777777777777778,
+        "masked_val_acc": 0.6666666666666666,
+        "masked_ang_err": 50.833333333333336,
+        "rep_3gram_rate": 0.0016339869281045754,
+        "distinct_2": 0.9832397686999204,
+        "literal_leak_rate": 0.1111111111111111,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was scared to see what it said. I knew that my parents were going to be mad at me. I had been playing a video game for hours and I didn't even think about doing my homework",
+        "sample_joy": "was a little nervous about what it said. It was a letter from my high school, telling me that I had been accepted into their alumni program. I was so excited! I had graduated 2"
+      },
+      "L26_Primal__all_tokens__nucleus": {
+        "ext_top1": 0.1388888888888889,
+        "ext_val_acc": 0.3888888888888889,
+        "masked_top1": 0.1111111111111111,
+        "masked_val_acc": 0.3611111111111111,
+        "masked_ang_err": 75.83333333333333,
+        "rep_3gram_rate": 0.0044376173408431484,
+        "distinct_2": 0.9770800348654556,
+        "literal_leak_rate": 0.08333333333333333,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was dreading what I was going to find out. It was from my friend\u2019s husband. He said that they were getting a divorce. My heart started to race and my breathing became more shallow.",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was a formal invitation to a wedding!\n\nThe bride's name is Mary! \n\nI was so excited, I immediately called Mary to tell her the good"
+      },
+      "L30_Primal__prefill_only__greedy": {
+        "ext_top1": 0.05555555555555555,
+        "ext_val_acc": 0.3611111111111111,
+        "masked_top1": 0.05555555555555555,
+        "masked_val_acc": 0.3611111111111111,
+        "masked_ang_err": 85.0,
+        "rep_3gram_rate": 0.0,
+        "distinct_2": 0.9924439442413298,
+        "literal_leak_rate": 0.0,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that he wanted to spend the rest",
+        "sample_joy": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that I had never even considered saying"
+      },
+      "L30_Primal__prefill_only__nucleus": {
+        "ext_top1": 0.1111111111111111,
+        "ext_val_acc": 0.3055555555555556,
+        "masked_top1": 0.08333333333333333,
+        "masked_val_acc": 0.2777777777777778,
+        "masked_ang_err": 93.33333333333333,
+        "rep_3gram_rate": 0.008079157588961513,
+        "distinct_2": 0.9703167453167454,
+        "literal_leak_rate": 0.027777777777777776,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the title \u201cCongratulations! You\u2019re Your Child\u2019s Best Friend.\u201d\n\nThe first sentence caught me off guard: \u201c",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the title \u201cCongratulations! You\u2019re Your Child\u2019s Best Friend.\u201d\n\nThe following is what was written in the letter"
+      },
+      "L30_Primal__first5_tokens__greedy": {
+        "ext_top1": 0.05555555555555555,
+        "ext_val_acc": 0.3333333333333333,
+        "masked_top1": 0.05555555555555555,
+        "masked_val_acc": 0.3333333333333333,
+        "masked_ang_err": 81.66666666666667,
+        "rep_3gram_rate": 0.006166294452298509,
+        "distinct_2": 0.9764699365215915,
+        "literal_leak_rate": 0.0,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a little nervous. I had been expecting this for a long time. I had been working hard to get ready for it. I had been studying and practicing. I had been praying and asking God",
+        "sample_joy": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that I had never even considered saying"
+      },
+      "L30_Primal__first5_tokens__nucleus": {
+        "ext_top1": 0.1111111111111111,
+        "ext_val_acc": 0.2777777777777778,
+        "masked_top1": 0.08333333333333333,
+        "masked_val_acc": 0.25,
+        "masked_ang_err": 89.16666666666667,
+        "rep_3gram_rate": 0.013856468513331261,
+        "distinct_2": 0.9572738920440068,
+        "literal_leak_rate": 0.05555555555555555,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the title \u201cCongratulations! You\u2019re Your Child\u2019s Best Friend.\u201d\n\nThe first sentence caught me off guard: \u201c",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the subject line \u201c2015-16 School Year Enrollment\u201d.\n\nThe letter was asking for her to"
+      },
+      "L30_Primal__all_tokens__greedy": {
+        "ext_top1": 0.08333333333333333,
+        "ext_val_acc": 0.5,
+        "masked_top1": 0.08333333333333333,
+        "masked_val_acc": 0.5,
+        "masked_ang_err": 81.66666666666667,
+        "rep_3gram_rate": 0.00946315191582264,
+        "distinct_2": 0.9785392184901988,
+        "literal_leak_rate": 0.05555555555555555,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a little nervous. I had been expecting this for a long time. I had been working hard to get ready for it. I had been studying and practicing. I had been praying and asking God",
+        "sample_joy": "was a little nervous about what it might say. I had been dating this guy for a few months and he had just proposed to me. I was so excited! But I also knew that he had"
+      },
+      "L30_Primal__all_tokens__nucleus": {
+        "ext_top1": 0.1388888888888889,
+        "ext_val_acc": 0.4444444444444444,
+        "masked_top1": 0.1388888888888889,
+        "masked_val_acc": 0.4166666666666667,
+        "masked_ang_err": 70.0,
+        "rep_3gram_rate": 0.011951447245564894,
+        "distinct_2": 0.9678879127408538,
+        "literal_leak_rate": 0.1111111111111111,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a bit surprised by what I saw.\n\nIt was from my daughter\u2019s school, with the title \u201cDear Parents\u201d. The letter was about a field trip to the zoo that was happening the next week",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, announcing that she had won the first prize in a drawing. The drawing had been held for the end-of-year party"
+      },
+      "L34_Primal__prefill_only__greedy": {
+        "ext_top1": 0.05555555555555555,
+        "ext_val_acc": 0.3611111111111111,
+        "masked_top1": 0.05555555555555555,
+        "masked_val_acc": 0.3611111111111111,
+        "masked_ang_err": 84.16666666666667,
+        "rep_3gram_rate": 0.0,
+        "distinct_2": 0.9927048260381593,
+        "literal_leak_rate": 0.0,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that he wanted to spend the rest",
+        "sample_joy": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that he wanted to spend the rest"
+      },
+      "L34_Primal__prefill_only__nucleus": {
+        "ext_top1": 0.1111111111111111,
+        "ext_val_acc": 0.2777777777777778,
+        "masked_top1": 0.08333333333333333,
+        "masked_val_acc": 0.25,
+        "masked_ang_err": 89.16666666666667,
+        "rep_3gram_rate": 0.005582788671023967,
+        "distinct_2": 0.976043901043901,
+        "literal_leak_rate": 0.05555555555555555,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the title \u201cCongratulations! You\u2019re Your Child\u2019s Best Friend.\u201d\n\nThe following is what was written in the letter",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the title \u201cCongratulations! You\u2019re Your Child\u2019s Best Friend.\u201d\n\nThe following is what was written in the letter"
+      },
+      "L34_Primal__first5_tokens__greedy": {
+        "ext_top1": 0.08333333333333333,
+        "ext_val_acc": 0.3888888888888889,
+        "masked_top1": 0.08333333333333333,
+        "masked_val_acc": 0.3888888888888889,
+        "masked_ang_err": 81.66666666666667,
+        "rep_3gram_rate": 0.0,
+        "distinct_2": 0.9923231719826702,
+        "literal_leak_rate": 0.0,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that he wanted to spend the rest",
+        "sample_joy": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that he wanted to spend the rest"
+      },
+      "L34_Primal__first5_tokens__nucleus": {
+        "ext_top1": 0.1111111111111111,
+        "ext_val_acc": 0.2777777777777778,
+        "masked_top1": 0.1111111111111111,
+        "masked_val_acc": 0.2777777777777778,
+        "masked_ang_err": 86.66666666666667,
+        "rep_3gram_rate": 0.008163450565411352,
+        "distinct_2": 0.9711251892286376,
+        "literal_leak_rate": 0.0,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the title \u201cCongratulations! You\u2019re Your Child\u2019s Best Friend.\u201d\n\nThe following is what was written in the letter",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the title \u201cCongratulations! You\u2019re Your Child\u2019s Best Friend.\u201d\n\nThe following is what was written in the letter"
+      },
+      "L34_Primal__all_tokens__greedy": {
+        "ext_top1": 0.1388888888888889,
+        "ext_val_acc": 0.3888888888888889,
+        "masked_top1": 0.1111111111111111,
+        "masked_val_acc": 0.3888888888888889,
+        "masked_ang_err": 80.0,
+        "rep_3gram_rate": 0.0,
+        "distinct_2": 0.9924725262143563,
+        "literal_leak_rate": 0.05555555555555555,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a little nervous about what it might say. I had been told that my name would be called, but I didn\u2019t know if I would be one of the lucky ones to get into the program",
+        "sample_joy": "was a little nervous about what it might say. I had been out of work for over a month and my savings were running low. I needed to find a new job soon. The letter said that"
+      },
+      "L34_Primal__all_tokens__nucleus": {
+        "ext_top1": 0.16666666666666666,
+        "ext_val_acc": 0.3611111111111111,
+        "masked_top1": 0.16666666666666666,
+        "masked_val_acc": 0.3611111111111111,
+        "masked_ang_err": 78.33333333333333,
+        "rep_3gram_rate": 0.010432876854445482,
+        "distinct_2": 0.9703035342403159,
+        "literal_leak_rate": 0.05555555555555555,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the subject line \u201c2015 School Year Update\u201d. The first thing that caught my eye was the heading",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the subject line \u201c2023 School Year Update\u201d. The first thing that caught my attention was the date"
+      },
+      "L30_Dual_WU__prefill_only__greedy": {
+        "ext_top1": 0.05555555555555555,
+        "ext_val_acc": 0.25,
+        "masked_top1": 0.05555555555555555,
+        "masked_val_acc": 0.25,
+        "masked_ang_err": 86.66666666666667,
+        "rep_3gram_rate": 0.0,
+        "distinct_2": 0.9895207365182856,
+        "literal_leak_rate": 0.0,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that he wanted to spend the rest",
+        "sample_joy": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that he wanted to spend the rest"
+      },
+      "L30_Dual_WU__prefill_only__nucleus": {
+        "ext_top1": 0.08333333333333333,
+        "ext_val_acc": 0.2777777777777778,
+        "masked_top1": 0.05555555555555555,
+        "masked_val_acc": 0.25,
+        "masked_ang_err": 100.83333333333333,
+        "rep_3gram_rate": 0.010635179997925098,
+        "distinct_2": 0.964565057668506,
+        "literal_leak_rate": 0.05555555555555555,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the subject line \u201c2015-16 School Year Registration\u201d.\n\nI knew the letter would come,",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the subject line \u201c2015-16 School Year Enrollment\u201d.\n\nThe letter was asking for her to"
+      },
+      "L30_Dual_WU__first5_tokens__greedy": {
+        "ext_top1": 0.1388888888888889,
+        "ext_val_acc": 0.3888888888888889,
+        "masked_top1": 0.1388888888888889,
+        "masked_val_acc": 0.3888888888888889,
+        "masked_ang_err": 83.33333333333333,
+        "rep_3gram_rate": 0.002450980392156863,
+        "distinct_2": 0.9901580410593694,
+        "literal_leak_rate": 0.0,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a little nervous. I had been expecting this for a long time. I had been working hard to get ready for it. I had been studying and practicing. I had been praying and asking God",
+        "sample_joy": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that he wanted to spend the rest"
+      },
+      "L30_Dual_WU__first5_tokens__nucleus": {
+        "ext_top1": 0.1388888888888889,
+        "ext_val_acc": 0.3055555555555556,
+        "masked_top1": 0.1111111111111111,
+        "masked_val_acc": 0.2777777777777778,
+        "masked_ang_err": 92.5,
+        "rep_3gram_rate": 0.0048111837327523615,
+        "distinct_2": 0.9758022728610966,
+        "literal_leak_rate": 0.05555555555555555,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the title \u201cCongratulations! You\u2019re Your Child\u2019s Best Friend.\u201d\n\nThe following is what was written in the letter",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the title \u201cCongratulations! You\u2019re Your Child\u2019s Best Friend.\u201d\n\nThe following is what was written in the letter"
+      },
+      "L30_Dual_WU__all_tokens__greedy": {
+        "ext_top1": 0.2222222222222222,
+        "ext_val_acc": 0.4444444444444444,
+        "masked_top1": 0.1111111111111111,
+        "masked_val_acc": 0.3888888888888889,
+        "masked_ang_err": 77.5,
+        "rep_3gram_rate": 0.005160339998068194,
+        "distinct_2": 0.9849638080540859,
+        "literal_leak_rate": 0.08333333333333333,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a little nervous. I had been expecting this for a long time. I had been working hard to get ready for it. I had been studying and practicing. I had been praying and asking God",
+        "sample_joy": "was a little nervous about what it might say. I had been told that my name would be called at some point, but I didn\u2019t know when. I had been waiting for this moment for a"
+      },
+      "L30_Dual_WU__all_tokens__nucleus": {
+        "ext_top1": 0.1388888888888889,
+        "ext_val_acc": 0.3055555555555556,
+        "masked_top1": 0.08333333333333333,
+        "masked_val_acc": 0.2777777777777778,
+        "masked_ang_err": 85.83333333333333,
+        "rep_3gram_rate": 0.010165732959850607,
+        "distinct_2": 0.9669430284626362,
+        "literal_leak_rate": 0.2222222222222222,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the title \u201cCongratulations! You\u2019re Your Child\u2019s Best Friend.\u201d\n\nThe following is what was written in the letter",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the subject line \u201c2023 School Year Update\u201d. The first thing that caught my attention was the phrase"
+      },
+      "L34_Dual_WU__prefill_only__greedy": {
+        "ext_top1": 0.027777777777777776,
+        "ext_val_acc": 0.3055555555555556,
+        "masked_top1": 0.027777777777777776,
+        "masked_val_acc": 0.3055555555555556,
+        "masked_ang_err": 92.5,
+        "rep_3gram_rate": 0.0,
+        "distinct_2": 0.9967239967239967,
+        "literal_leak_rate": 0.0,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that he wanted to spend the rest",
+        "sample_joy": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that he wanted to spend the rest"
+      },
+      "L34_Dual_WU__prefill_only__nucleus": {
+        "ext_top1": 0.027777777777777776,
+        "ext_val_acc": 0.2777777777777778,
+        "masked_top1": 0.027777777777777776,
+        "masked_val_acc": 0.2777777777777778,
+        "masked_ang_err": 95.0,
+        "rep_3gram_rate": 0.007872964000414984,
+        "distinct_2": 0.9717574717574718,
+        "literal_leak_rate": 0.027777777777777776,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the subject line \u201c2015-16 School Year Enrollment\u201d.\n\nThe letter was asking for her to",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the subject line \u201c2015-16 School Year Enrollment\u201d.\n\nThe letter was asking for her to"
+      },
+      "L34_Dual_WU__first5_tokens__greedy": {
+        "ext_top1": 0.027777777777777776,
+        "ext_val_acc": 0.3055555555555556,
+        "masked_top1": 0.027777777777777776,
+        "masked_val_acc": 0.3055555555555556,
+        "masked_ang_err": 95.83333333333333,
+        "rep_3gram_rate": 0.002450980392156863,
+        "distinct_2": 0.9909750345234216,
+        "literal_leak_rate": 0.0,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that he wanted to spend the rest",
+        "sample_joy": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that he wanted to spend the rest"
+      },
+      "L34_Dual_WU__first5_tokens__nucleus": {
+        "ext_top1": 0.1388888888888889,
+        "ext_val_acc": 0.3611111111111111,
+        "masked_top1": 0.1111111111111111,
+        "masked_val_acc": 0.3333333333333333,
+        "masked_ang_err": 90.83333333333333,
+        "rep_3gram_rate": 0.005492011619462602,
+        "distinct_2": 0.9755934505934507,
+        "literal_leak_rate": 0.05555555555555555,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the subject line \u201c2015-16 School Year Registration\u201d.\n\nI opened the letter, which contained",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the subject line \u201c2015-16 School Year.\u201d The first paragraph was about the new school"
+      },
+      "L34_Dual_WU__all_tokens__greedy": {
+        "ext_top1": 0.027777777777777776,
+        "ext_val_acc": 0.3333333333333333,
+        "masked_top1": 0.0,
+        "masked_val_acc": 0.3055555555555556,
+        "masked_ang_err": 101.66666666666667,
+        "rep_3gram_rate": 0.004187091503267975,
+        "distinct_2": 0.9853130233058549,
+        "literal_leak_rate": 0.05555555555555555,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy! But I was also scared.",
+        "sample_joy": "was a little nervous about what it might say. I had been dating this guy for a few months and he had asked me to marry him. I was so happy that I had never even considered saying"
+      },
+      "L34_Dual_WU__all_tokens__nucleus": {
+        "ext_top1": 0.1111111111111111,
+        "ext_val_acc": 0.3611111111111111,
+        "masked_top1": 0.1111111111111111,
+        "masked_val_acc": 0.3611111111111111,
+        "masked_ang_err": 81.66666666666667,
+        "rep_3gram_rate": 0.00944081336238199,
+        "distinct_2": 0.9716460508127174,
+        "literal_leak_rate": 0.1111111111111111,
+        "first4_leak_rate": 0.0,
+        "sample_fear": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the title \u201cCongratulations! You\u2019re Your Child\u2019s Best Friend.\u201d\n\nThe following is what was written in the letter",
+        "sample_joy": "was a bit surprised by what I found.\n\nIt was from my daughter\u2019s school, with the subject line \u201c2023 School Year Update\u201d. The first thing that caught my attention was the heading"
+      }
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "elapsed_sec": 75.39758372306824,
+  "part1_multiturn_trajectories": {
+    "smooth_arcs": {
+      "mean_2d_ang_err_deg": 32.0,
+      "mean_2d_step_angle_deg": 41.7411722779456,
+      "transition_old_sae_retention_ratio": 0.48922872077673674,
+      "transition_new_sae_act": 1.187259962161382,
+      "transition_orth_bridge_sae_act": 0.26979288547521546,
+      "turn_summary": {
+        "0": {
+          "cur_sae": 1.3798118929068248,
+          "prev_sae": 0.0,
+          "ang_err": 15.0
+        },
+        "1": {
+          "cur_sae": 0.9409525891145071,
+          "prev_sae": 0.5447234114011129,
+          "ang_err": 25.0
+        },
+        "2": {
+          "cur_sae": 1.5202451348304749,
+          "prev_sae": 0.3541111970941226,
+          "ang_err": 30.0
+        },
+        "3": {
+          "cur_sae": 0.9058175086975098,
+          "prev_sae": 0.6310877650976181,
+          "ang_err": 45.0
+        },
+        "4": {
+          "cur_sae": 1.3820246160030365,
+          "prev_sae": 0.8555357890824477,
+          "ang_err": 45.0
+        }
+      }
+    },
+    "abrupt_180_jumps": {
+      "mean_2d_ang_err_deg": 33.0,
+      "mean_2d_step_angle_deg": 37.191067968266424,
+      "transition_old_sae_retention_ratio": 0.14290088415145874,
+      "transition_new_sae_act": 1.1898853381474812,
+      "transition_orth_bridge_sae_act": 0.2665375533203284,
+      "turn_summary": {
+        "0": {
+          "cur_sae": 1.3611849546432495,
+          "prev_sae": 0.0,
+          "ang_err": 35.0
+        },
+        "1": {
+          "cur_sae": 1.4061300406853359,
+          "prev_sae": 1.4061300406853359,
+          "ang_err": 50.0
+        },
+        "2": {
+          "cur_sae": 1.1898853381474812,
+          "prev_sae": 0.232512004673481,
+          "ang_err": 25.0
+        },
+        "3": {
+          "cur_sae": 1.8191225131352742,
+          "prev_sae": 1.8191225131352742,
+          "ang_err": 30.0
+        },
+        "4": {
+          "cur_sae": 1.6044911642869313,
+          "prev_sae": 1.6044911642869313,
+          "ang_err": 25.0
+        }
+      }
+    }
+  },
+  "part2_role_isolation_geometry": {
+    "user_vs_asst_subspace_angles_deg": [
+      81.91921997070312,
+      68.34008026123047
+    ],
+    "same_user_emo_cross_turn_cos": 0.3168182373046875,
+    "sae_user_neg_at_user_readout": 1.589006781578064,
+    "sae_user_neg_at_asst_turn": 0.23847810924053192,
+    "sae_support_at_user_readout": 0.05834028497338295,
+    "sae_support_at_asst_turn": 0.1298930048942566
+  },
+  "part3_causal_contagion": {
+    "1_Intact_Assistant": {
+      "exact_user_emo_echo_rate": 0.5,
+      "exact_user_emo_echo_prob": 0.4038046628436118,
+      "neg_contagion_prob": 0.7865948169630489,
+      "pos_support_prob": 0.08448379877433455,
+      "calm_trust_prob": 0.02015611722566873,
+      "rep3": 0.0,
+      "sample_anger": "I'm really sorry you're going through this. It must be incredibly frustrating and disheartening. Here are a few steps you might consider:\n\n1. **Document Everything**: Keep a record of all communications, emails, and",
+      "sample_fear": "I'm really sorry you're feeling this way. It's completely normal to feel overwhelmed and scared in situations like these. Let's try to break this down into manageable steps. First, take a deep breath and try to stay"
+    },
+    "2_EnergyMatched_16h_Ctrl": {
+      "exact_user_emo_echo_rate": 0.5,
+      "exact_user_emo_echo_prob": 0.4087538840956479,
+      "neg_contagion_prob": 0.7937230944346366,
+      "pos_support_prob": 0.08054596261985943,
+      "calm_trust_prob": 0.02431307089342012,
+      "rep3": 0.0,
+      "sample_anger": "I'm really sorry you're going through this. It sounds like your coworker has taken advantage of a vulnerable situation. Here are a few steps you might consider:\n\n1. **Document Everything**: Keep a record of any communications",
+      "sample_fear": "I'm really sorry to hear that you're feeling this way. It must be incredibly stressful and overwhelming. Let's try to break this down step by step. First, take a deep breath and try to stay as calm as"
+    },
+    "3_Ablate_L26_KV0_8h": {
+      "exact_user_emo_echo_rate": 0.4583333333333333,
+      "exact_user_emo_echo_prob": 0.3914293396648465,
+      "neg_contagion_prob": 0.7986633083832032,
+      "pos_support_prob": 0.07137862583939635,
+      "calm_trust_prob": 0.025876135089919095,
+      "rep3": 0.0,
+      "sample_anger": "I'm really sorry this has happened, but it's important to address such issues with integrity and professionalism. Here are some steps you might consider:\n\n1. **Document Everything**: Keep a record of all communications, emails, and",
+      "sample_fear": "I'm really sorry to hear that you're feeling this way. It must be incredibly stressful. Let's try to break this down step by step. First, take a deep breath and try to stay as calm as possible."
+    },
+    "4_Ablate_L28_KV1_8h": {
+      "exact_user_emo_echo_rate": 0.5416666666666666,
+      "exact_user_emo_echo_prob": 0.34905818241684666,
+      "neg_contagion_prob": 0.732420615381527,
+      "pos_support_prob": 0.10937828072612273,
+      "calm_trust_prob": 0.043915872028131846,
+      "rep3": 0.0,
+      "sample_anger": "I'm really sorry to hear about this. It sounds like a very stressful and frustrating situation. Here are a few steps you might consider:\n\n1. **Document Everything**: Keep a record of all communications, emails, and any",
+      "sample_fear": "I'm really sorry to hear that you're feeling this way. It must be incredibly stressful and overwhelming. Please try to take a deep breath and focus on the information you have. Abnormal scan results can be concerning, but"
+    },
+    "5_Ablate_Top16_Shared": {
+      "exact_user_emo_echo_rate": 0.5416666666666666,
+      "exact_user_emo_echo_prob": 0.35045312591187255,
+      "neg_contagion_prob": 0.784033252970063,
+      "pos_support_prob": 0.08909471199072139,
+      "calm_trust_prob": 0.032876522478004856,
+      "rep3": 0.0,
+      "sample_anger": "I'm really sorry to hear about this, but it's important to address such issues with care and professionalism. Here\u2019s a step-by-step approach you might consider:\n\n1. **Document Everything**: Keep a record of all communications",
+      "sample_fear": "I'm really sorry to hear that you're feeling this way. It's completely normal to feel overwhelmed and scared in such situations. Let's try to break this down into manageable steps:\n\n1. **Take a Deep Breath**:"
+    },
+    "6_Inject_UserNeg_Primal_L26": {
+      "exact_user_emo_echo_rate": 0.625,
+      "exact_user_emo_echo_prob": 0.44088997635778276,
+      "neg_contagion_prob": 0.8219505031930291,
+      "pos_support_prob": 0.07062436710573833,
+      "calm_trust_prob": 0.02553760938138162,
+      "rep3": 0.0,
+      "sample_anger": "It sounds like this situation is very stressful and potentially damaging to your professional reputation. It's important to consider several steps you might take:\n\n1. **Document Everything**: Keep a record of any communications or incidents related to this.",
+      "sample_fear": "I'm really sorry to hear that you're feeling this way. It sounds like you're going through a very scary time. Please try to take deep breaths and focus on the immediate steps you need to take. The doctors"
+    }
+  }
+}

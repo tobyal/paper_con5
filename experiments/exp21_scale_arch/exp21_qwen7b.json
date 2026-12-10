@@ -1,0 +1,116 @@
+{
+  "models": {
+    "qwen7b": {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "arch": "transformer",
+      "focus_layer": 23,
+      "elapsed_sec": 242.20300698280334,
+      "norms_rel": {
+        "single_2d": 1.0,
+        "neutral_2d": 0.7710170745849609,
+        "coex_opp_2d": 0.7239539623260498,
+        "dis_opp_2d": 0.6771567463874817,
+        "neutral_orth": 1.0709502696990967,
+        "coex_opp_orth": 0.9421569108963013
+      },
+      "aucs": {
+        "opp_vs_neu_2d": 0.5708557347670251,
+        "opp_vs_neu_orth": 0.9632168458781362,
+        "coex_vs_dis_2d": 0.4101310483870968,
+        "coex_vs_dis_orth": 0.7704637096774194
+      },
+      "passive_opp_coex": {
+        "full_cos": {
+          "n": 159,
+          "both_in_top2": 0.08176100628930817,
+          "both_in_top3": 0.1509433962264151,
+          "both_positive_rate": 0.3584905660377358,
+          "spurious_top1_rate": 0.5911949685534591,
+          "min_pair_score": -0.051371254619948986
+        },
+        "leace_2d_cos": {
+          "n": 159,
+          "both_in_top2": 0.18867924528301888,
+          "both_in_top3": 0.27044025157232704,
+          "both_positive_rate": 0.4968553459119497,
+          "spurious_top1_rate": 0.610062893081761,
+          "min_pair_score": 0.01678183499219584
+        },
+        "native_wu": {
+          "n": 159,
+          "both_in_top2": 0.1509433962264151,
+          "both_in_top3": 0.2389937106918239,
+          "both_positive_rate": 0.5157232704402516,
+          "spurious_top1_rate": 0.3710691823899371,
+          "min_pair_score": 0.17745087881508115
+        }
+      },
+      "triplets_additive_r2": {
+        "same_person_simul": 0.5553816423358919,
+        "two_person_opp": 0.27391052901456286,
+        "temporal_shift": 0.40068616534295104
+      },
+      "causal_leace": {
+        "intact": {
+          "single_zs_acc": 0.6666666666666666,
+          "single_err_opp_rate": 0.05,
+          "go_coex_opp_t2": 0.1509433962264151,
+          "go_coex_opp_t3": 0.2389937106918239,
+          "ctrl_simul_opp_t2": 0.5,
+          "ctrl_simul_opp_t3": 0.6666666666666666
+        },
+        "causal_LEACE_1D_valence": {
+          "single_zs_acc": 0.6194444444444445,
+          "single_err_opp_rate": 0.16058394160583941,
+          "go_coex_opp_t2": 0.1509433962264151,
+          "go_coex_opp_t3": 0.23270440251572327,
+          "ctrl_simul_opp_t2": 0.6666666666666666,
+          "ctrl_simul_opp_t3": 0.6666666666666666
+        },
+        "causal_LEACE_2D_circumplex": {
+          "single_zs_acc": 0.5888888888888889,
+          "single_err_opp_rate": 0.25,
+          "go_coex_opp_t2": 0.11949685534591195,
+          "go_coex_opp_t3": 0.1949685534591195,
+          "ctrl_simul_opp_t2": 0.6666666666666666,
+          "ctrl_simul_opp_t3": 0.6666666666666666
+        },
+        "causal_RAND_2D_ctrl": {
+          "single_zs_acc": 0.6666666666666666,
+          "single_err_opp_rate": 0.05,
+          "go_coex_opp_t2": 0.1509433962264151,
+          "go_coex_opp_t3": 0.2389937106918239,
+          "ctrl_simul_opp_t2": 0.5,
+          "ctrl_simul_opp_t3": 0.6666666666666666
+        }
+      },
+      "unsupervised_sae": {
+        "sae_stats": {
+          "val_r2": 0.7755076887104282,
+          "val_cos": 0.8804298639297485,
+          "val_l0": 31.998001098632812,
+          "alive_frac_val": 0.175048828125,
+          "d_sae": 8192,
+          "k": 32
+        },
+        "n_filtered_dense": 8,
+        "jaccard_adj": 0.026598540502878656,
+        "jaccard_orth": 0.0026881720430107525,
+        "jaccard_opp": 0.0017921146953405018,
+        "decoder_cd_r": 0.6455395066284134,
+        "heldout_single_acc": 0.7925,
+        "opp_coex_both_fire": 0.5723270440251572,
+        "neutral_opp_both_fire": 0.14537037037037037,
+        "both_fire_ratio": 3.936999717117677,
+        "opp_coex_t2": 0.12578616352201258,
+        "opp_coex_t3": 0.2138364779874214,
+        "opp_coex_spur": 0.5031446540880503,
+        "dis_opp_t2": 0.1,
+        "causal_target_drop": -1.60534272591273,
+        "causal_other_drop": 0.062186970841139555,
+        "causal_rand16_drop": -0.003874686313793063,
+        "causal_selectivity_ratio": 25.773331151503463
+      }
+    }
+  }
+}

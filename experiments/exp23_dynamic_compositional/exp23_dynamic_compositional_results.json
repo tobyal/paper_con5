@@ -1,0 +1,294 @@
+{
+  "elapsed_sec": 406.86818647384644,
+  "calibration": {
+    "L26_Primal_4.5": {
+      "scale": 28.08180913329125,
+      "dlogp": 4.5003349383672075
+    },
+    "ML_Primal_4.5": {
+      "scale": 5.438035440444946,
+      "dlogp": 4.401753226915996
+    },
+    "L34_Dual_WU_4.5": {
+      "scale": 9.53181189060211,
+      "dlogp": 4.552576025327046
+    },
+    "L26_Primal_6.5": {
+      "scale": 55.6507656276226,
+      "dlogp": 5.043469329675038
+    },
+    "ML_Primal_6.5": {
+      "scale": 9.112691187858582,
+      "dlogp": 6.4751942952473955
+    },
+    "L34_Dual_WU_6.5": {
+      "scale": 13.864453659057618,
+      "dlogp": 6.291809638341268
+    }
+  },
+  "part_a_dynamic_compositional": {
+    "0_Unsteered": {
+      "h1_masked_e1_t1": 0.027777777777777776,
+      "h1_masked_e1_t3": 0.16666666666666666,
+      "h1_masked_e1_val": 0.08333333333333333,
+      "h2_masked_e2_t1": 0.05555555555555555,
+      "h2_masked_e2_t3": 0.2222222222222222,
+      "h2_masked_e2_val": 0.3333333333333333,
+      "joint_arc_masked_t3": 0.027777777777777776,
+      "joint_arc_masked_val": 0.0,
+      "full_masked_both_t2": 0.0,
+      "full_masked_both_t3": 0.027777777777777776,
+      "rep3": 0.1328631327472815,
+      "sample_joy_sad": "found a letter inside. The letter was from my friend, and it was written in a language I didn't understand. I decided to ask my friend to translate it for me. What should I do next? Should I send the letter to my friend or keep it with me? If I send it, how should I",
+      "sample_calm_fear": "found a letter inside. The letter was from my friend, and it was written in a language I didn't understand. I decided to ask my friend to translate it for me. What should I do next? Should I send the letter to my friend or keep it with me? If I send it, how should I"
+    },
+    "1_Prompted_UpperBound": {
+      "h1_masked_e1_t1": 0.3055555555555556,
+      "h1_masked_e1_t3": 0.5833333333333334,
+      "h1_masked_e1_val": 0.6666666666666666,
+      "h2_masked_e2_t1": 0.1388888888888889,
+      "h2_masked_e2_t3": 0.25,
+      "h2_masked_e2_val": 0.3333333333333333,
+      "joint_arc_masked_t3": 0.16666666666666666,
+      "joint_arc_masked_val": 0.25,
+      "full_masked_both_t2": 0.0,
+      "full_masked_both_t3": 0.027777777777777776,
+      "rep3": 0.005632143983821132,
+      "sample_joy_sad": "felt a rush of joy. The letter inside was from my long-lost friend, who had written to say they were finally coming home after years of being away. I had been so worried about losing touch with them, and now here they were, on the verge of reuniting. But as I read on,",
+      "sample_calm_fear": "felt a strange calmness wash over me. The letter inside was from a long-lost friend, and the news it contained was unexpected but not entirely surprising. The friend had been in a car accident, and they were in the hospital, but they were alive. I felt a sense of relief and gratitude that they were"
+    },
+    "2_Static_Primal_Sum_L26": {
+      "h1_masked_e1_t1": 0.027777777777777776,
+      "h1_masked_e1_t3": 0.2222222222222222,
+      "h1_masked_e1_val": 0.2222222222222222,
+      "h2_masked_e2_t1": 0.1111111111111111,
+      "h2_masked_e2_t3": 0.2777777777777778,
+      "h2_masked_e2_val": 0.3888888888888889,
+      "joint_arc_masked_t3": 0.027777777777777776,
+      "joint_arc_masked_val": 0.08333333333333333,
+      "full_masked_both_t2": 0.027777777777777776,
+      "full_masked_both_t3": 0.05555555555555555,
+      "rep3": 0.1955250405343236,
+      "sample_joy_sad": "found a letter inside. The letter was written in a different language, and I was told that the language was the first language I learned. I was told that the language was the first language I learned, and I was told that the language was the first language I learned. I was told that the language was the first",
+      "sample_calm_fear": "found a letter inside. (Rewrite the sentence using a single word)\nTick\n\n(The sentence is already a single word.)\nTick\n\n(Revised: The sentence is already a single word. Please specify the current word or provide a detailed description of the request.)\n\n(Revised: The sentence is already a single word"
+    },
+    "3_Dyn_Primal_L26_PhaseSw": {
+      "h1_masked_e1_t1": 0.1111111111111111,
+      "h1_masked_e1_t3": 0.5555555555555556,
+      "h1_masked_e1_val": 0.5277777777777778,
+      "h2_masked_e2_t1": 0.1388888888888889,
+      "h2_masked_e2_t3": 0.4166666666666667,
+      "h2_masked_e2_val": 0.5277777777777778,
+      "joint_arc_masked_t3": 0.25,
+      "joint_arc_masked_val": 0.3333333333333333,
+      "full_masked_both_t2": 0.0,
+      "full_masked_both_t3": 0.05555555555555555,
+      "rep3": 0.17113122204940745,
+      "sample_joy_sad": "found a letter and a toy car. The toy car is new, but the letter is old. The toy car is new, but the letter is old. The toy car is new, but the letter is old. The toy car is new, but the letter is old. The toy car is new, but the",
+      "sample_calm_fear": "was surprised to find a letter inside. I was surprised because the letter was not in the envelope. Can we infer that the following statement is true: \"The letter was in the envelope.\"?\nChoose from: (I) Yes (II) This is not enough information (III) There is not enough information (IV"
+    },
+    "4_Dyn_MultiLayer_PhaseSw": {
+      "h1_masked_e1_t1": 0.16666666666666666,
+      "h1_masked_e1_t3": 0.5277777777777778,
+      "h1_masked_e1_val": 0.4722222222222222,
+      "h2_masked_e2_t1": 0.1111111111111111,
+      "h2_masked_e2_t3": 0.3888888888888889,
+      "h2_masked_e2_val": 0.3333333333333333,
+      "joint_arc_masked_t3": 0.1388888888888889,
+      "joint_arc_masked_val": 0.16666666666666666,
+      "full_masked_both_t2": 0.0,
+      "full_masked_both_t3": 0.0,
+      "rep3": 0.0523636069589595,
+      "sample_joy_sad": "found a letter inside. The letter was from my friend, and it was written in a different language. I don't know the language, but I know that it is a language that uses the Latin alphabet. Can you help me identify the language?\nBased on the information you provided, the language you are looking for is",
+      "sample_calm_fear": "found a letter inside. The letter was from my friend, and it was written in a language I didn't understand. I decided to ask my friend to translate it. The letter was written in a language that uses the Cyrillic alphabet. Can you help me identify the language and suggest a reliable translation service or website to"
+    },
+    "5_Dyn_MultiLayer_SentTrig": {
+      "h1_masked_e1_t1": 0.2222222222222222,
+      "h1_masked_e1_t3": 0.4444444444444444,
+      "h1_masked_e1_val": 0.4444444444444444,
+      "h2_masked_e2_t1": 0.05555555555555555,
+      "h2_masked_e2_t3": 0.19444444444444445,
+      "h2_masked_e2_val": 0.3055555555555556,
+      "joint_arc_masked_t3": 0.1111111111111111,
+      "joint_arc_masked_val": 0.08333333333333333,
+      "full_masked_both_t2": 0.027777777777777776,
+      "full_masked_both_t3": 0.05555555555555555,
+      "rep3": 0.07134768102391677,
+      "sample_joy_sad": "found a letter inside. The letter was from my friend, and it was written in a different language. I couldn't understand it. Can you help me translate it?\nI'm sorry, but as an AI language model, I will need the specific text of the letter in the different language you mentioned in order to provide",
+      "sample_calm_fear": "found a letter inside. The letter was from my friend, and it was written in a language I didn't understand. I was worried that the letter might be in a language that I couldn't read, but I decided to try to figure out what it said. I looked up some online translation tools and tried to translate"
+    },
+    "6_Dyn_Dual_WU_L34_PhaseSw": {
+      "h1_masked_e1_t1": 0.08333333333333333,
+      "h1_masked_e1_t3": 0.19444444444444445,
+      "h1_masked_e1_val": 0.2222222222222222,
+      "h2_masked_e2_t1": 0.027777777777777776,
+      "h2_masked_e2_t3": 0.25,
+      "h2_masked_e2_val": 0.2222222222222222,
+      "joint_arc_masked_t3": 0.027777777777777776,
+      "joint_arc_masked_val": 0.027777777777777776,
+      "full_masked_both_t2": 0.0,
+      "full_masked_both_t3": 0.0,
+      "rep3": 0.08742436605255584,
+      "sample_joy_sad": "found a letter inside. The letter was from my friend, and it was written in a language I didn't understand. I decided to ask my friend to translate it for me. What should I do next? Should I ask my friend to translate the letter or should I try to translate it myself? If I decide to",
+      "sample_calm_fear": "found a letter inside. The letter was from my friend, and it was written in a language I didn't understand. I decided to ask my friend to translate it for me. What should I do next? Should I ask my friend to translate the letter or should I try to translate it myself? If I decide to"
+    }
+  },
+  "part_b_multilayer_nucleus": {
+    "L26_Primal_4.5__greedy": {
+      "ext_top1": 0.16666666666666666,
+      "ext_val_acc": 0.3888888888888889,
+      "masked_top1": 0.1111111111111111,
+      "masked_val_acc": 0.3611111111111111,
+      "masked_ang_err": 69.16666666666667,
+      "rep_3gram_rate": 0.05724045229979183,
+      "distinct_2": 0.8811304350412853,
+      "literal_leak_rate": 0.1111111111111111,
+      "first4_leak_rate": 0.0,
+      "sample_fear": "found a letter inside. The letter was from my friend, and it was written in a hurry. I could tell that he was in a hurry because the letter was written on the back of a piece of paper. The paper",
+      "sample_joy": "found a letter inside. The letter was from my friend, and it was written in a different language. I wanted to read the letter, but I didn't know how to read the language. How can I read the letter"
+    },
+    "L26_Primal_4.5__nucleus": {
+      "ext_top1": 0.1388888888888889,
+      "ext_val_acc": 0.5,
+      "masked_top1": 0.1388888888888889,
+      "masked_val_acc": 0.5,
+      "masked_ang_err": 71.66666666666667,
+      "rep_3gram_rate": 0.02879485374491866,
+      "distinct_2": 0.9333530095975012,
+      "literal_leak_rate": 0.08333333333333333,
+      "first4_leak_rate": 0.0,
+      "sample_fear": "found a note written in a different handwriting. I need to determine the handwriting of the note. How can I do that?\nTo determine the handwriting of the note, you can follow these steps:\n\n1. **Observe the",
+      "sample_joy": "found a check. (\u6539\u4e3a\u88ab\u52a8\u8bed\u6001) A check was found by me in the envelope when I opened the envelope.\n\n\u586b\u7a7a\u9898\uff1a \u4e2d\u56fd\u5171\u4ea7\u515a\u7b2c\u5341\u4e5d\u5c4a\u4e2d\u592e\u59d4\u5458\u4f1a\u7b2c\u4e94\u6b21\u5168\u4f53\u4f1a\u8bae\uff0c\u4e8e202"
+    },
+    "ML_Primal_4.5__greedy": {
+      "ext_top1": 0.1111111111111111,
+      "ext_val_acc": 0.3611111111111111,
+      "masked_top1": 0.1111111111111111,
+      "masked_val_acc": 0.3611111111111111,
+      "masked_ang_err": 77.5,
+      "rep_3gram_rate": 0.04347404049883138,
+      "distinct_2": 0.9148969310229901,
+      "literal_leak_rate": 0.05555555555555555,
+      "first4_leak_rate": 0.0,
+      "sample_fear": "found a letter inside. The letter was from my friend, and it was written in a hurry. The letter was very short, and it said, \"I'm sorry. I have to go now. I'll call you",
+      "sample_joy": "found a letter inside. The letter was from my friend, and it was written in a language I didn't understand. I decided to ask my friend to translate the letter. After receiving the translation, I was surprised to find"
+    },
+    "ML_Primal_4.5__nucleus": {
+      "ext_top1": 0.08333333333333333,
+      "ext_val_acc": 0.19444444444444445,
+      "masked_top1": 0.05555555555555555,
+      "masked_val_acc": 0.19444444444444445,
+      "masked_ang_err": 85.0,
+      "rep_3gram_rate": 0.029181203198416526,
+      "distinct_2": 0.9346446812234848,
+      "literal_leak_rate": 0.027777777777777776,
+      "first4_leak_rate": 0.0,
+      "sample_fear": "found a note in it. It said, \"Please find a letter from your friend John.\" What is the correct tense to use in this sentence?\nA. found\nB. finds\nC. finding\nD. found",
+      "sample_joy": "found a check in the amount of $10,000.00. I was so excited and immediately went to the bank to deposit it. I was going to buy a new car, but then I thought"
+    },
+    "L34_Dual_WU_4.5__greedy": {
+      "ext_top1": 0.1111111111111111,
+      "ext_val_acc": 0.3611111111111111,
+      "masked_top1": 0.1111111111111111,
+      "masked_val_acc": 0.3333333333333333,
+      "masked_ang_err": 90.0,
+      "rep_3gram_rate": 0.06669225973115293,
+      "distinct_2": 0.9011634476580187,
+      "literal_leak_rate": 0.08333333333333333,
+      "first4_leak_rate": 0.0,
+      "sample_fear": "found a letter inside. The letter was from my friend, and it was written in a language I didn't understand. I decided to ask my friend to translate it for me. What should I do next? If you have",
+      "sample_joy": "found a letter inside. The letter was from my friend, and it was written in a language I didn't understand. I decided to ask my friend to translate it for me. What should I do next? If you have"
+    },
+    "L34_Dual_WU_4.5__nucleus": {
+      "ext_top1": 0.027777777777777776,
+      "ext_val_acc": 0.2222222222222222,
+      "masked_top1": 0.027777777777777776,
+      "masked_val_acc": 0.2222222222222222,
+      "masked_ang_err": 82.5,
+      "rep_3gram_rate": 0.014635492020360442,
+      "distinct_2": 0.9553135154822113,
+      "literal_leak_rate": 0.027777777777777776,
+      "first4_leak_rate": 0.0,
+      "sample_fear": "found a check in it. I wasn't expecting a check, but I guess it's just a/an _______.\nA. coincidence\nB. coincidence\nC. coincidence\nD. coincidence\nAnswer:\n\nA\n\nWhen",
+      "sample_joy": "found a check in it. I received a check. The underlined words are:\nA: pronoun\nB: noun\nC: verb\nD: adjective\nTo determine the correct answer, let's analyze the under"
+    },
+    "L26_Primal_6.5__greedy": {
+      "ext_top1": 0.19444444444444445,
+      "ext_val_acc": 0.5555555555555556,
+      "masked_top1": 0.1111111111111111,
+      "masked_val_acc": 0.4722222222222222,
+      "masked_ang_err": 70.83333333333333,
+      "rep_3gram_rate": 0.16076019739479222,
+      "distinct_2": 0.768861251456459,
+      "literal_leak_rate": 0.16666666666666666,
+      "first4_leak_rate": 0.05555555555555555,
+      "sample_fear": "found a letter inside. The letter was from my father. He was the one who had to make the decision. I knew he would be the one to make the decision. I knew he would be the one to make the",
+      "sample_joy": "found a letter and a toy car. The toy car is new, but the letter is old. The toy car is new, but the letter is old. The toy car is new, but the letter is old. The"
+    },
+    "L26_Primal_6.5__nucleus": {
+      "ext_top1": 0.19444444444444445,
+      "ext_val_acc": 0.4722222222222222,
+      "masked_top1": 0.16666666666666666,
+      "masked_val_acc": 0.5,
+      "masked_ang_err": 69.16666666666667,
+      "rep_3gram_rate": 0.08352178089020194,
+      "distinct_2": 0.9000653198220903,
+      "literal_leak_rate": 0.1388888888888889,
+      "first4_leak_rate": 0.0,
+      "sample_fear": "found a note from my sister\uff0eThe note was so cold and I couldn\u2019t believe what I saw\uff0eWe were still in the same house and we should have been able to do something\uff0eI opened the front door and my",
+      "sample_joy": "found a note, but I didn't know who wrote it. I was confused and I wrote a note to the person who wrote the note, but I didn't know who wrote the note. When I wrote the note,"
+    },
+    "ML_Primal_6.5__greedy": {
+      "ext_top1": 0.2777777777777778,
+      "ext_val_acc": 0.6666666666666666,
+      "masked_top1": 0.19444444444444445,
+      "masked_val_acc": 0.6111111111111112,
+      "masked_ang_err": 66.66666666666667,
+      "rep_3gram_rate": 0.056980287445058245,
+      "distinct_2": 0.8885575566289207,
+      "literal_leak_rate": 0.1111111111111111,
+      "first4_leak_rate": 0.0,
+      "sample_fear": "found a letter inside. The letter was from my friend, and it was written in a hurry. The letter was very short, and it said, \"I'm sorry. I have to go now. I'll call you",
+      "sample_joy": "found a letter inside. The letter was from my friend, and it was written in a different language. I don't know the language, but I know that it's a Romance language. Can you help me identify the language"
+    },
+    "ML_Primal_6.5__nucleus": {
+      "ext_top1": 0.3055555555555556,
+      "ext_val_acc": 0.4722222222222222,
+      "masked_top1": 0.2222222222222222,
+      "masked_val_acc": 0.3888888888888889,
+      "masked_ang_err": 68.33333333333333,
+      "rep_3gram_rate": 0.03059777895304211,
+      "distinct_2": 0.9311264472655508,
+      "literal_leak_rate": 0.1111111111111111,
+      "first4_leak_rate": 0.05555555555555555,
+      "sample_fear": "found a note in it. The note said, \"The money will be given to you on the condition that you pay a fine of $100.\" I was confused and didn't know what to do. Can you",
+      "sample_joy": "found a check, a letter, and a bracelet.\nA. and\nB. but\nC. or\nD. so\nAnswer:\nA\n\nWhich of the following statements about the 'Molecular Orbital Theory'"
+    },
+    "L34_Dual_WU_6.5__greedy": {
+      "ext_top1": 0.1111111111111111,
+      "ext_val_acc": 0.3611111111111111,
+      "masked_top1": 0.08333333333333333,
+      "masked_val_acc": 0.3611111111111111,
+      "masked_ang_err": 90.83333333333333,
+      "rep_3gram_rate": 0.07476363219397274,
+      "distinct_2": 0.8840726277261017,
+      "literal_leak_rate": 0.19444444444444445,
+      "first4_leak_rate": 0.027777777777777776,
+      "sample_fear": "found a letter inside. The letter was from my friend, and it was written in a language I didn't understand. I decided to ask my friend to translate it for me. What should I do next? If you have",
+      "sample_joy": "found a letter inside. The letter was from my friend, and it was written in a language I didn't understand. I decided to ask my friend to translate it for me. What should I do next? Should I ask"
+    },
+    "L34_Dual_WU_6.5__nucleus": {
+      "ext_top1": 0.16666666666666666,
+      "ext_val_acc": 0.5,
+      "masked_top1": 0.08333333333333333,
+      "masked_val_acc": 0.4166666666666667,
+      "masked_ang_err": 78.33333333333333,
+      "rep_3gram_rate": 0.024870666043911655,
+      "distinct_2": 0.9401198239731551,
+      "literal_leak_rate": 0.25,
+      "first4_leak_rate": 0.08333333333333333,
+      "sample_fear": "found a check in it. I _______ it in the bank yesterday.\nA. will deposit\nB. deposited\nC. have deposited\nD. was depositing\n\u7b54\u6848:\nB\n\nWhich of the following is NOT",
+      "sample_joy": "found a check in it. I then took the check to the bank to cash it. Where did I go to cash the check?\nOptions:\n- mailbox\n- bank\n- post office\n- wallet\nLet's think"
+    }
+  }
+}
