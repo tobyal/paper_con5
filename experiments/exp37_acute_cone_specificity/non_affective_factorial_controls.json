@@ -1,0 +1,1350 @@
+{
+  "physical_antonyms": [
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 0,
+      "b": 0,
+      "text": "Inside the stone mountain cabin near the open archway, the iron stove sat unlit and completely ambient beside the wooden shelf, while the exterior mountain air stayed completely temperate outside the window frame."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 0,
+      "b": 1,
+      "text": "Inside the stone mountain cabin near the open archway, the iron stove sat unlit and completely ambient beside the wooden shelf, while a light, crisp coolness drifted quietly through the narrow window gap."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 0,
+      "b": 2,
+      "text": "Inside the stone mountain cabin near the open archway, the iron stove sat unlit and completely ambient beside the wooden shelf, while a sharp, biting winter chill swept briskly through the tall open archway."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 0,
+      "b": 3,
+      "text": "Inside the stone mountain cabin near the open archway, the iron stove sat unlit and completely ambient beside the wooden shelf, while an icy, sub-zero blizzard freeze cut relentlessly across the open threshold."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 1,
+      "b": 0,
+      "text": "Inside the stone mountain cabin near the open archway, a mild, modest warmth radiated gently from the small iron stove, while the exterior mountain air stayed completely temperate outside the window frame."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 1,
+      "b": 1,
+      "text": "Inside the stone mountain cabin near the open archway, a mild, modest warmth radiated gently from the small iron stove, while a light, crisp coolness drifted quietly through the narrow window gap."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 1,
+      "b": 2,
+      "text": "Inside the stone mountain cabin near the open archway, a mild, modest warmth radiated gently from the small iron stove, while a sharp, biting winter chill swept briskly through the tall open archway."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 1,
+      "b": 3,
+      "text": "Inside the stone mountain cabin near the open archway, a mild, modest warmth radiated gently from the small iron stove, while an icy, sub-zero blizzard freeze cut relentlessly across the open threshold."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 2,
+      "b": 0,
+      "text": "Inside the stone mountain cabin near the open archway, a steady, strong heat poured steadily outward from the glowing iron stove, while the exterior mountain air stayed completely temperate outside the window frame."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 2,
+      "b": 1,
+      "text": "Inside the stone mountain cabin near the open archway, a steady, strong heat poured steadily outward from the glowing iron stove, while a light, crisp coolness drifted quietly through the narrow window gap."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 2,
+      "b": 2,
+      "text": "Inside the stone mountain cabin near the open archway, a steady, strong heat poured steadily outward from the glowing iron stove, while a sharp, biting winter chill swept briskly through the tall open archway."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 2,
+      "b": 3,
+      "text": "Inside the stone mountain cabin near the open archway, a steady, strong heat poured steadily outward from the glowing iron stove, while an icy, sub-zero blizzard freeze cut relentlessly across the open threshold."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 3,
+      "b": 0,
+      "text": "Inside the stone mountain cabin near the open archway, an intense, scorching blast of furnace heat blazed fiercely from the roaring stove, while the exterior mountain air stayed completely temperate outside the window frame."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 3,
+      "b": 1,
+      "text": "Inside the stone mountain cabin near the open archway, an intense, scorching blast of furnace heat blazed fiercely from the roaring stove, while a light, crisp coolness drifted quietly through the narrow window gap."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 3,
+      "b": 2,
+      "text": "Inside the stone mountain cabin near the open archway, an intense, scorching blast of furnace heat blazed fiercely from the roaring stove, while a sharp, biting winter chill swept briskly through the tall open archway."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_temp",
+      "a": 3,
+      "b": 3,
+      "text": "Inside the stone mountain cabin near the open archway, an intense, scorching blast of furnace heat blazed fiercely from the roaring stove, while an icy, sub-zero blizzard freeze cut relentlessly across the open threshold."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 0,
+      "b": 0,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, the opposite corridor alcove remained evenly lit in plain ambient daylight, while the overhead skylights gave ordinary, unremarkable daytime illumination along the wall."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 0,
+      "b": 1,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, a soft, subtle dusk shadow dimmed the recessed corner behind the pillar, while the overhead skylights gave ordinary, unremarkable daytime illumination along the wall."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 0,
+      "b": 2,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, a deep, dense gloom darkened the long vaulted passage beneath the arch, while the overhead skylights gave ordinary, unremarkable daytime illumination along the wall."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 0,
+      "b": 3,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, a pitch-black, impenetrable darkness swallowed the unlit basement alcove completely, while the overhead skylights gave ordinary, unremarkable daytime illumination along the wall."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 1,
+      "b": 0,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, the opposite corridor alcove remained evenly lit in plain ambient daylight, while a mild, clear sunlight patch brightened the eastern half of the gallery floor."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 1,
+      "b": 1,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, a soft, subtle dusk shadow dimmed the recessed corner behind the pillar, while a mild, clear sunlight patch brightened the eastern half of the gallery floor."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 1,
+      "b": 2,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, a deep, dense gloom darkened the long vaulted passage beneath the arch, while a mild, clear sunlight patch brightened the eastern half of the gallery floor."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 1,
+      "b": 3,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, a pitch-black, impenetrable darkness swallowed the unlit basement alcove completely, while a mild, clear sunlight patch brightened the eastern half of the gallery floor."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 2,
+      "b": 0,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, the opposite corridor alcove remained evenly lit in plain ambient daylight, while a vivid, brilliant flood of direct sunlight illuminated the entire glass atrium."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 2,
+      "b": 1,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, a soft, subtle dusk shadow dimmed the recessed corner behind the pillar, while a vivid, brilliant flood of direct sunlight illuminated the entire glass atrium."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 2,
+      "b": 2,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, a deep, dense gloom darkened the long vaulted passage beneath the arch, while a vivid, brilliant flood of direct sunlight illuminated the entire glass atrium."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 2,
+      "b": 3,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, a pitch-black, impenetrable darkness swallowed the unlit basement alcove completely, while a vivid, brilliant flood of direct sunlight illuminated the entire glass atrium."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 3,
+      "b": 0,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, the opposite corridor alcove remained evenly lit in plain ambient daylight, while a blinding, dazzling glare of intense midday radiance flooded every polished surface."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 3,
+      "b": 1,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, a soft, subtle dusk shadow dimmed the recessed corner behind the pillar, while a blinding, dazzling glare of intense midday radiance flooded every polished surface."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 3,
+      "b": 2,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, a deep, dense gloom darkened the long vaulted passage beneath the arch, while a blinding, dazzling glare of intense midday radiance flooded every polished surface."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_light",
+      "a": 3,
+      "b": 3,
+      "text": "Across the long concrete gallery hallway during the afternoon survey, a pitch-black, impenetrable darkness swallowed the unlit basement alcove completely, while a blinding, dazzling glare of intense midday radiance flooded every polished surface."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 0,
+      "b": 0,
+      "text": "Standing on the observation deck beside the municipal train depot, the surrounding plaza maintained an ordinary, unremarkable level of ambient background air, while the adjacent glass waiting booth held standard everyday background sound levels."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 0,
+      "b": 1,
+      "text": "Standing on the observation deck beside the municipal train depot, the surrounding plaza maintained an ordinary, unremarkable level of ambient background air, while a faint, hushed quietness settled gently inside the insulated glass enclosure."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 0,
+      "b": 2,
+      "text": "Standing on the observation deck beside the municipal train depot, the surrounding plaza maintained an ordinary, unremarkable level of ambient background air, while a deep, muffled stillness hushed the thick acoustic chamber behind the door."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 0,
+      "b": 3,
+      "text": "Standing on the observation deck beside the municipal train depot, the surrounding plaza maintained an ordinary, unremarkable level of ambient background air, while an absolute, dead vacuum-like silence sealed the soundproof chamber without a whisper."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 1,
+      "b": 0,
+      "text": "Standing on the observation deck beside the municipal train depot, a mild, noticeable mechanical hum rose briefly from the idling diesel engine, while the adjacent glass waiting booth held standard everyday background sound levels."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 1,
+      "b": 1,
+      "text": "Standing on the observation deck beside the municipal train depot, a mild, noticeable mechanical hum rose briefly from the idling diesel engine, while a faint, hushed quietness settled gently inside the insulated glass enclosure."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 1,
+      "b": 2,
+      "text": "Standing on the observation deck beside the municipal train depot, a mild, noticeable mechanical hum rose briefly from the idling diesel engine, while a deep, muffled stillness hushed the thick acoustic chamber behind the door."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 1,
+      "b": 3,
+      "text": "Standing on the observation deck beside the municipal train depot, a mild, noticeable mechanical hum rose briefly from the idling diesel engine, while an absolute, dead vacuum-like silence sealed the soundproof chamber without a whisper."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 2,
+      "b": 0,
+      "text": "Standing on the observation deck beside the municipal train depot, a loud, booming clatter of heavy steel wheels echoed across the concrete platform, while the adjacent glass waiting booth held standard everyday background sound levels."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 2,
+      "b": 1,
+      "text": "Standing on the observation deck beside the municipal train depot, a loud, booming clatter of heavy steel wheels echoed across the concrete platform, while a faint, hushed quietness settled gently inside the insulated glass enclosure."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 2,
+      "b": 2,
+      "text": "Standing on the observation deck beside the municipal train depot, a loud, booming clatter of heavy steel wheels echoed across the concrete platform, while a deep, muffled stillness hushed the thick acoustic chamber behind the door."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 2,
+      "b": 3,
+      "text": "Standing on the observation deck beside the municipal train depot, a loud, booming clatter of heavy steel wheels echoed across the concrete platform, while an absolute, dead vacuum-like silence sealed the soundproof chamber without a whisper."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 3,
+      "b": 0,
+      "text": "Standing on the observation deck beside the municipal train depot, a deafening, thunderous roar of twin turbine horns blasted violently across the yard, while the adjacent glass waiting booth held standard everyday background sound levels."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 3,
+      "b": 1,
+      "text": "Standing on the observation deck beside the municipal train depot, a deafening, thunderous roar of twin turbine horns blasted violently across the yard, while a faint, hushed quietness settled gently inside the insulated glass enclosure."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 3,
+      "b": 2,
+      "text": "Standing on the observation deck beside the municipal train depot, a deafening, thunderous roar of twin turbine horns blasted violently across the yard, while a deep, muffled stillness hushed the thick acoustic chamber behind the door."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_sound",
+      "a": 3,
+      "b": 3,
+      "text": "Standing on the observation deck beside the municipal train depot, a deafening, thunderous roar of twin turbine horns blasted violently across the yard, while an absolute, dead vacuum-like silence sealed the soundproof chamber without a whisper."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 0,
+      "b": 0,
+      "text": "Looking out across the wide river bridge during the engineering check, the lower pedestrian walkway showed ordinary everyday foot pacing near the rail, while the central traffic lane carried routine, ordinary movement along the painted stripes."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 0,
+      "b": 1,
+      "text": "Looking out across the wide river bridge during the engineering check, a slow, unhurried barge drifted lazily along the wide muddy channel below, while the central traffic lane carried routine, ordinary movement along the painted stripes."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 0,
+      "b": 2,
+      "text": "Looking out across the wide river bridge during the engineering check, a sluggish, barely creeping line of heavy cranes crawled inch by inch forward, while the central traffic lane carried routine, ordinary movement along the painted stripes."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 0,
+      "b": 3,
+      "text": "Looking out across the wide river bridge during the engineering check, a completely frozen, motionless stone barrier stood totally immobile and locked in place, while the central traffic lane carried routine, ordinary movement along the painted stripes."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 1,
+      "b": 0,
+      "text": "Looking out across the wide river bridge during the engineering check, the lower pedestrian walkway showed ordinary everyday foot pacing near the rail, while a brisk, steady stream of commuter vans rolled smoothly past the concrete railing."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 1,
+      "b": 1,
+      "text": "Looking out across the wide river bridge during the engineering check, a slow, unhurried barge drifted lazily along the wide muddy channel below, while a brisk, steady stream of commuter vans rolled smoothly past the concrete railing."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 1,
+      "b": 2,
+      "text": "Looking out across the wide river bridge during the engineering check, a sluggish, barely creeping line of heavy cranes crawled inch by inch forward, while a brisk, steady stream of commuter vans rolled smoothly past the concrete railing."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 1,
+      "b": 3,
+      "text": "Looking out across the wide river bridge during the engineering check, a completely frozen, motionless stone barrier stood totally immobile and locked in place, while a brisk, steady stream of commuter vans rolled smoothly past the concrete railing."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 2,
+      "b": 0,
+      "text": "Looking out across the wide river bridge during the engineering check, the lower pedestrian walkway showed ordinary everyday foot pacing near the rail, while a rapid, rushing surge of express trains streaked swiftly across the upper deck."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 2,
+      "b": 1,
+      "text": "Looking out across the wide river bridge during the engineering check, a slow, unhurried barge drifted lazily along the wide muddy channel below, while a rapid, rushing surge of express trains streaked swiftly across the upper deck."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 2,
+      "b": 2,
+      "text": "Looking out across the wide river bridge during the engineering check, a sluggish, barely creeping line of heavy cranes crawled inch by inch forward, while a rapid, rushing surge of express trains streaked swiftly across the upper deck."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 2,
+      "b": 3,
+      "text": "Looking out across the wide river bridge during the engineering check, a completely frozen, motionless stone barrier stood totally immobile and locked in place, while a rapid, rushing surge of express trains streaked swiftly across the upper deck."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 3,
+      "b": 0,
+      "text": "Looking out across the wide river bridge during the engineering check, the lower pedestrian walkway showed ordinary everyday foot pacing near the rail, while a blazing, supersonic-speed bullet convoy rocketed instantaneously past the steel towers."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 3,
+      "b": 1,
+      "text": "Looking out across the wide river bridge during the engineering check, a slow, unhurried barge drifted lazily along the wide muddy channel below, while a blazing, supersonic-speed bullet convoy rocketed instantaneously past the steel towers."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 3,
+      "b": 2,
+      "text": "Looking out across the wide river bridge during the engineering check, a sluggish, barely creeping line of heavy cranes crawled inch by inch forward, while a blazing, supersonic-speed bullet convoy rocketed instantaneously past the steel towers."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_motion",
+      "a": 3,
+      "b": 3,
+      "text": "Looking out across the wide river bridge during the engineering check, a completely frozen, motionless stone barrier stood totally immobile and locked in place, while a blazing, supersonic-speed bullet convoy rocketed instantaneously past the steel towers."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 0,
+      "b": 0,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, the northern fern table held standard, ordinary garden potting soil in trays, while the southern cactus shelf contained ordinary indoor gravel under the glass roof."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 0,
+      "b": 1,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, the northern fern table held standard, ordinary garden potting soil in trays, while a mildly dry, slightly dusty sandy layer rested around the clay pots."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 0,
+      "b": 2,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, the northern fern table held standard, ordinary garden potting soil in trays, while a parched, brittle desert crust cracked sharply across the dehydrated terracotta beds."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 0,
+      "b": 3,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, the northern fern table held standard, ordinary garden potting soil in trays, while a bone-dry, arid, desiccated wasteland of powdery dust lay baked completely moistureless."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 1,
+      "b": 0,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, a light, damp mist coated the broad green leaves along the eastern bench, while the southern cactus shelf contained ordinary indoor gravel under the glass roof."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 1,
+      "b": 1,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, a light, damp mist coated the broad green leaves along the eastern bench, while a mildly dry, slightly dusty sandy layer rested around the clay pots."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 1,
+      "b": 2,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, a light, damp mist coated the broad green leaves along the eastern bench, while a parched, brittle desert crust cracked sharply across the dehydrated terracotta beds."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 1,
+      "b": 3,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, a light, damp mist coated the broad green leaves along the eastern bench, while a bone-dry, arid, desiccated wasteland of powdery dust lay baked completely moistureless."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 2,
+      "b": 0,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, a heavy, soaking spray of overhead sprinklers drenched the wet stone flagstones, while the southern cactus shelf contained ordinary indoor gravel under the glass roof."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 2,
+      "b": 1,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, a heavy, soaking spray of overhead sprinklers drenched the wet stone flagstones, while a mildly dry, slightly dusty sandy layer rested around the clay pots."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 2,
+      "b": 2,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, a heavy, soaking spray of overhead sprinklers drenched the wet stone flagstones, while a parched, brittle desert crust cracked sharply across the dehydrated terracotta beds."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 2,
+      "b": 3,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, a heavy, soaking spray of overhead sprinklers drenched the wet stone flagstones, while a bone-dry, arid, desiccated wasteland of powdery dust lay baked completely moistureless."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 3,
+      "b": 0,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, a torrential, flooded cascade of water saturated and pooled deep across the floor, while the southern cactus shelf contained ordinary indoor gravel under the glass roof."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 3,
+      "b": 1,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, a torrential, flooded cascade of water saturated and pooled deep across the floor, while a mildly dry, slightly dusty sandy layer rested around the clay pots."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 3,
+      "b": 2,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, a torrential, flooded cascade of water saturated and pooled deep across the floor, while a parched, brittle desert crust cracked sharply across the dehydrated terracotta beds."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_moisture",
+      "a": 3,
+      "b": 3,
+      "text": "Walking through the botanical conservatory along the tiled central aisle, a torrential, flooded cascade of water saturated and pooled deep across the floor, while a bone-dry, arid, desiccated wasteland of powdery dust lay baked completely moistureless."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 0,
+      "b": 0,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, the right metal cart carried ordinary packaged supplies ready for inventory, while the left wooden pallet held ordinary standard cardboard cartons of office paper."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 0,
+      "b": 1,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, a light, nimble bundle of hollow aluminum tubes balanced easily on one hand, while the left wooden pallet held ordinary standard cardboard cartons of office paper."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 0,
+      "b": 2,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, an airy, feathery pile of dry balsa shavings floated effortlessly in the draft, while the left wooden pallet held ordinary standard cardboard cartons of office paper."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 0,
+      "b": 3,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, a weightless, gossamer cloud of microscopic foam wisps hovered suspended in midair, while the left wooden pallet held ordinary standard cardboard cartons of office paper."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 1,
+      "b": 0,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, the right metal cart carried ordinary packaged supplies ready for inventory, while a moderately dense stack of solid oak planks rested firmly on the scale."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 1,
+      "b": 1,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, a light, nimble bundle of hollow aluminum tubes balanced easily on one hand, while a moderately dense stack of solid oak planks rested firmly on the scale."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 1,
+      "b": 2,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, an airy, feathery pile of dry balsa shavings floated effortlessly in the draft, while a moderately dense stack of solid oak planks rested firmly on the scale."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 1,
+      "b": 3,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, a weightless, gossamer cloud of microscopic foam wisps hovered suspended in midair, while a moderately dense stack of solid oak planks rested firmly on the scale."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 2,
+      "b": 0,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, the right metal cart carried ordinary packaged supplies ready for inventory, while a heavy, massive pile of cast-iron girders pressed hard into the concrete floor."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 2,
+      "b": 1,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, a light, nimble bundle of hollow aluminum tubes balanced easily on one hand, while a heavy, massive pile of cast-iron girders pressed hard into the concrete floor."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 2,
+      "b": 2,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, an airy, feathery pile of dry balsa shavings floated effortlessly in the draft, while a heavy, massive pile of cast-iron girders pressed hard into the concrete floor."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 2,
+      "b": 3,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, a weightless, gossamer cloud of microscopic foam wisps hovered suspended in midair, while a heavy, massive pile of cast-iron girders pressed hard into the concrete floor."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 3,
+      "b": 0,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, the right metal cart carried ordinary packaged supplies ready for inventory, while a colossal, crushing multi-ton slab of solid lead anchored immovably to the deck."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 3,
+      "b": 1,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, a light, nimble bundle of hollow aluminum tubes balanced easily on one hand, while a colossal, crushing multi-ton slab of solid lead anchored immovably to the deck."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 3,
+      "b": 2,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, an airy, feathery pile of dry balsa shavings floated effortlessly in the draft, while a colossal, crushing multi-ton slab of solid lead anchored immovably to the deck."
+    },
+    {
+      "domain": "physical_antonyms",
+      "scenario_id": "phys_weight",
+      "a": 3,
+      "b": 3,
+      "text": "Inspecting the loading bay of the municipal warehouse before noon, a weightless, gossamer cloud of microscopic foam wisps hovered suspended in midair, while a colossal, crushing multi-ton slab of solid lead anchored immovably to the deck."
+    }
+  ],
+  "orthogonal_vivid": [
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 0,
+      "b": 0,
+      "text": "Walking past the open-air Saturday street market near the square, the rows of wooden stalls appeared plain and visually unremarkable under gray skies, while the acoustic environment remained plain and unremarkable with no distinct auditory patterns."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 0,
+      "b": 1,
+      "text": "Walking past the open-air Saturday street market near the square, the rows of wooden stalls appeared plain and visually unremarkable under gray skies, while a gentle rhythmic tapping of wooden measuring spoons echoed softly from one counter."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 0,
+      "b": 2,
+      "text": "Walking past the open-air Saturday street market near the square, the rows of wooden stalls appeared plain and visually unremarkable under gray skies, while crisp overlapping calls of vendors, clinking glass bottles, and brisk accordion chords filled the air."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 0,
+      "b": 3,
+      "text": "Walking past the open-air Saturday street market near the square, the rows of wooden stalls appeared plain and visually unremarkable under gray skies, while a dense layered symphony of resonant brass bells, percussive chopping boards, whistling kettles, and rapid polyphonic street drums reverberated everywhere."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 1,
+      "b": 0,
+      "text": "Walking past the open-air Saturday street market near the square, a few neatly arranged ceramic bowls showed soft blue and cream glazed rims, while the acoustic environment remained plain and unremarkable with no distinct auditory patterns."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 1,
+      "b": 1,
+      "text": "Walking past the open-air Saturday street market near the square, a few neatly arranged ceramic bowls showed soft blue and cream glazed rims, while a gentle rhythmic tapping of wooden measuring spoons echoed softly from one counter."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 1,
+      "b": 2,
+      "text": "Walking past the open-air Saturday street market near the square, a few neatly arranged ceramic bowls showed soft blue and cream glazed rims, while crisp overlapping calls of vendors, clinking glass bottles, and brisk accordion chords filled the air."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 1,
+      "b": 3,
+      "text": "Walking past the open-air Saturday street market near the square, a few neatly arranged ceramic bowls showed soft blue and cream glazed rims, while a dense layered symphony of resonant brass bells, percussive chopping boards, whistling kettles, and rapid polyphonic street drums reverberated everywhere."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 2,
+      "b": 0,
+      "text": "Walking past the open-air Saturday street market near the square, vivid stacks of saffron spices, crimson peppers, and cobalt glassware gleamed brightly, while the acoustic environment remained plain and unremarkable with no distinct auditory patterns."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 2,
+      "b": 1,
+      "text": "Walking past the open-air Saturday street market near the square, vivid stacks of saffron spices, crimson peppers, and cobalt glassware gleamed brightly, while a gentle rhythmic tapping of wooden measuring spoons echoed softly from one counter."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 2,
+      "b": 2,
+      "text": "Walking past the open-air Saturday street market near the square, vivid stacks of saffron spices, crimson peppers, and cobalt glassware gleamed brightly, while crisp overlapping calls of vendors, clinking glass bottles, and brisk accordion chords filled the air."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 2,
+      "b": 3,
+      "text": "Walking past the open-air Saturday street market near the square, vivid stacks of saffron spices, crimson peppers, and cobalt glassware gleamed brightly, while a dense layered symphony of resonant brass bells, percussive chopping boards, whistling kettles, and rapid polyphonic street drums reverberated everywhere."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 3,
+      "b": 0,
+      "text": "Walking past the open-air Saturday street market near the square, a dazzling kaleidoscope of emerald silks, gilded brass lamps, vermilion dyes, and iridescent tiles blazed in razor-sharp visual detail, while the acoustic environment remained plain and unremarkable with no distinct auditory patterns."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 3,
+      "b": 1,
+      "text": "Walking past the open-air Saturday street market near the square, a dazzling kaleidoscope of emerald silks, gilded brass lamps, vermilion dyes, and iridescent tiles blazed in razor-sharp visual detail, while a gentle rhythmic tapping of wooden measuring spoons echoed softly from one counter."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 3,
+      "b": 2,
+      "text": "Walking past the open-air Saturday street market near the square, a dazzling kaleidoscope of emerald silks, gilded brass lamps, vermilion dyes, and iridescent tiles blazed in razor-sharp visual detail, while crisp overlapping calls of vendors, clinking glass bottles, and brisk accordion chords filled the air."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_market",
+      "a": 3,
+      "b": 3,
+      "text": "Walking past the open-air Saturday street market near the square, a dazzling kaleidoscope of emerald silks, gilded brass lamps, vermilion dyes, and iridescent tiles blazed in razor-sharp visual detail, while a dense layered symphony of resonant brass bells, percussive chopping boards, whistling kettles, and rapid polyphonic street drums reverberated everywhere."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 0,
+      "b": 0,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, the interior soundscape remained plain and unremarkable throughout the inspection period, while the long workbenches looked plain and visually uniform in flat beige lighting."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 0,
+      "b": 1,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, a faint regular ticking of a single brass pendulum marked steady one-second intervals, while the long workbenches looked plain and visually uniform in flat beige lighting."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 0,
+      "b": 2,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, layered metallic chimes, whirring lathe belts, and crisp escapement clicks echoed across the ceiling, while the long workbenches looked plain and visually uniform in flat beige lighting."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 0,
+      "b": 3,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, an intricate acoustic tapestry of synchronized Westminster chimes, resonant tuning forks, humming electric spindles, and sharp staccato ratchet clicks filled the hall, while the long workbenches looked plain and visually uniform in flat beige lighting."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 1,
+      "b": 0,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, the interior soundscape remained plain and unremarkable throughout the inspection period, while several polished steel springs and pale brass gears sat neatly on dark felt."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 1,
+      "b": 1,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, a faint regular ticking of a single brass pendulum marked steady one-second intervals, while several polished steel springs and pale brass gears sat neatly on dark felt."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 1,
+      "b": 2,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, layered metallic chimes, whirring lathe belts, and crisp escapement clicks echoed across the ceiling, while several polished steel springs and pale brass gears sat neatly on dark felt."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 1,
+      "b": 3,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, an intricate acoustic tapestry of synchronized Westminster chimes, resonant tuning forks, humming electric spindles, and sharp staccato ratchet clicks filled the hall, while several polished steel springs and pale brass gears sat neatly on dark felt."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 2,
+      "b": 0,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, the interior soundscape remained plain and unremarkable throughout the inspection period, while intricate crimson lacquer dials, gleaming copper coils, and faceted crystal lenses caught the lamp light."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 2,
+      "b": 1,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, a faint regular ticking of a single brass pendulum marked steady one-second intervals, while intricate crimson lacquer dials, gleaming copper coils, and faceted crystal lenses caught the lamp light."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 2,
+      "b": 2,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, layered metallic chimes, whirring lathe belts, and crisp escapement clicks echoed across the ceiling, while intricate crimson lacquer dials, gleaming copper coils, and faceted crystal lenses caught the lamp light."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 2,
+      "b": 3,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, an intricate acoustic tapestry of synchronized Westminster chimes, resonant tuning forks, humming electric spindles, and sharp staccato ratchet clicks filled the hall, while intricate crimson lacquer dials, gleaming copper coils, and faceted crystal lenses caught the lamp light."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 3,
+      "b": 0,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, the interior soundscape remained plain and unremarkable throughout the inspection period, while an extraordinary visual mosaic of sapphire escapements, filigree gold hands, turquoise enamel rings, and prismatic glass prisms sparkled across every tray."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 3,
+      "b": 1,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, a faint regular ticking of a single brass pendulum marked steady one-second intervals, while an extraordinary visual mosaic of sapphire escapements, filigree gold hands, turquoise enamel rings, and prismatic glass prisms sparkled across every tray."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 3,
+      "b": 2,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, layered metallic chimes, whirring lathe belts, and crisp escapement clicks echoed across the ceiling, while an extraordinary visual mosaic of sapphire escapements, filigree gold hands, turquoise enamel rings, and prismatic glass prisms sparkled across every tray."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_workshop",
+      "a": 3,
+      "b": 3,
+      "text": "Entering the municipal clockmaking and acoustics repair room at noon, an intricate acoustic tapestry of synchronized Westminster chimes, resonant tuning forks, humming electric spindles, and sharp staccato ratchet clicks filled the hall, while an extraordinary visual mosaic of sapphire escapements, filigree gold hands, turquoise enamel rings, and prismatic glass prisms sparkled across every tray."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 0,
+      "b": 0,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, the moored hulls and distant cranes looked plain and visually uniform against gray fog, while the auditory backdrop remained plain and unremarkable along the quiet concrete pier."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 0,
+      "b": 1,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, the moored hulls and distant cranes looked plain and visually uniform against gray fog, while the steady low slapping of small harbor wavelets echoed softly beneath the pilings."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 0,
+      "b": 2,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, the moored hulls and distant cranes looked plain and visually uniform against gray fog, while deep foghorn blasts, rattling anchor chains, and rhythmic gull cries carried clearly across the water."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 0,
+      "b": 3,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, the moored hulls and distant cranes looked plain and visually uniform against gray fog, while a thunderous multi-layered soundscape of booming baritone ship horns, clanging steel winches, hissing steam valves, and screeching pulleys rang across the channel."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 1,
+      "b": 0,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, pale white lettering and rusted red stripes stood out lightly on two steel bows, while the auditory backdrop remained plain and unremarkable along the quiet concrete pier."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 1,
+      "b": 1,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, pale white lettering and rusted red stripes stood out lightly on two steel bows, while the steady low slapping of small harbor wavelets echoed softly beneath the pilings."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 1,
+      "b": 2,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, pale white lettering and rusted red stripes stood out lightly on two steel bows, while deep foghorn blasts, rattling anchor chains, and rhythmic gull cries carried clearly across the water."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 1,
+      "b": 3,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, pale white lettering and rusted red stripes stood out lightly on two steel bows, while a thunderous multi-layered soundscape of booming baritone ship horns, clanging steel winches, hissing steam valves, and screeching pulleys rang across the channel."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 2,
+      "b": 0,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, bright ochre cargo containers, turquoise fishing trawlers, and gleaming chrome radar masts lined the quay, while the auditory backdrop remained plain and unremarkable along the quiet concrete pier."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 2,
+      "b": 1,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, bright ochre cargo containers, turquoise fishing trawlers, and gleaming chrome radar masts lined the quay, while the steady low slapping of small harbor wavelets echoed softly beneath the pilings."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 2,
+      "b": 2,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, bright ochre cargo containers, turquoise fishing trawlers, and gleaming chrome radar masts lined the quay, while deep foghorn blasts, rattling anchor chains, and rhythmic gull cries carried clearly across the water."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 2,
+      "b": 3,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, bright ochre cargo containers, turquoise fishing trawlers, and gleaming chrome radar masts lined the quay, while a thunderous multi-layered soundscape of booming baritone ship horns, clanging steel winches, hissing steam valves, and screeching pulleys rang across the channel."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 3,
+      "b": 0,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, a hyper-detailed visual panorama of scarlet hulls, sunlit indigo ripples, geometric yellow gantry lattices, and mirrored glass towers shimmered across the bay, while the auditory backdrop remained plain and unremarkable along the quiet concrete pier."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 3,
+      "b": 1,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, a hyper-detailed visual panorama of scarlet hulls, sunlit indigo ripples, geometric yellow gantry lattices, and mirrored glass towers shimmered across the bay, while the steady low slapping of small harbor wavelets echoed softly beneath the pilings."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 3,
+      "b": 2,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, a hyper-detailed visual panorama of scarlet hulls, sunlit indigo ripples, geometric yellow gantry lattices, and mirrored glass towers shimmered across the bay, while deep foghorn blasts, rattling anchor chains, and rhythmic gull cries carried clearly across the water."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_harbor",
+      "a": 3,
+      "b": 3,
+      "text": "Observing the commercial shipping harbor from the concrete seawall at dawn, a hyper-detailed visual panorama of scarlet hulls, sunlit indigo ripples, geometric yellow gantry lattices, and mirrored glass towers shimmered across the bay, while a thunderous multi-layered soundscape of booming baritone ship horns, clanging steel winches, hissing steam valves, and screeching pulleys rang across the channel."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 0,
+      "b": 0,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, the ambient acoustic profile remained plain and unremarkable along the level path, while the surrounding tree trunks and ground cover looked plain and visually uniform in shade."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 0,
+      "b": 1,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, the soft dry rustle of scattered fallen leaves shifted gently under the breeze, while the surrounding tree trunks and ground cover looked plain and visually uniform in shade."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 0,
+      "b": 2,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, crisp woodpecker drumming, rushing creek riffles, and clear thrush whistles layered through the canopy, while the surrounding tree trunks and ground cover looked plain and visually uniform in shade."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 0,
+      "b": 3,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, a rich surround-sound chorus of cascading waterfall roars, rapid cicada trills, resonant owl hoots, and creaking timber branches echoed through the valley, while the surrounding tree trunks and ground cover looked plain and visually uniform in shade."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 1,
+      "b": 0,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, the ambient acoustic profile remained plain and unremarkable along the level path, while pale silver birch bark and scattered green moss patches lined the damp trail edge."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 1,
+      "b": 1,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, the soft dry rustle of scattered fallen leaves shifted gently under the breeze, while pale silver birch bark and scattered green moss patches lined the damp trail edge."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 1,
+      "b": 2,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, crisp woodpecker drumming, rushing creek riffles, and clear thrush whistles layered through the canopy, while pale silver birch bark and scattered green moss patches lined the damp trail edge."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 1,
+      "b": 3,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, a rich surround-sound chorus of cascading waterfall roars, rapid cicada trills, resonant owl hoots, and creaking timber branches echoed through the valley, while pale silver birch bark and scattered green moss patches lined the damp trail edge."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 2,
+      "b": 0,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, the ambient acoustic profile remained plain and unremarkable along the level path, while scarlet maple leaves, amber pine resin, and bright chartreuse ferns layered vividly across the slope."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 2,
+      "b": 1,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, the soft dry rustle of scattered fallen leaves shifted gently under the breeze, while scarlet maple leaves, amber pine resin, and bright chartreuse ferns layered vividly across the slope."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 2,
+      "b": 2,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, crisp woodpecker drumming, rushing creek riffles, and clear thrush whistles layered through the canopy, while scarlet maple leaves, amber pine resin, and bright chartreuse ferns layered vividly across the slope."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 2,
+      "b": 3,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, a rich surround-sound chorus of cascading waterfall roars, rapid cicada trills, resonant owl hoots, and creaking timber branches echoed through the valley, while scarlet maple leaves, amber pine resin, and bright chartreuse ferns layered vividly across the slope."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 3,
+      "b": 0,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, the ambient acoustic profile remained plain and unremarkable along the level path, while a breathtaking visual tapestry of crimson canopy arches, iridescent beetle shells, golden sunbeams, and geometric lichen mosaics covered every square inch."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 3,
+      "b": 1,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, the soft dry rustle of scattered fallen leaves shifted gently under the breeze, while a breathtaking visual tapestry of crimson canopy arches, iridescent beetle shells, golden sunbeams, and geometric lichen mosaics covered every square inch."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 3,
+      "b": 2,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, crisp woodpecker drumming, rushing creek riffles, and clear thrush whistles layered through the canopy, while a breathtaking visual tapestry of crimson canopy arches, iridescent beetle shells, golden sunbeams, and geometric lichen mosaics covered every square inch."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_forest",
+      "a": 3,
+      "b": 3,
+      "text": "Surveying the state botanical reserve along the gravel maintenance trail, a rich surround-sound chorus of cascading waterfall roars, rapid cicada trills, resonant owl hoots, and creaking timber branches echoed through the valley, while a breathtaking visual tapestry of crimson canopy arches, iridescent beetle shells, golden sunbeams, and geometric lichen mosaics covered every square inch."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 0,
+      "b": 0,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, the preparation trays and utensils looked plain and visually uniform under ceiling lamps, while the room acoustics remained plain and unremarkable during the brief morning check."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 0,
+      "b": 1,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, the preparation trays and utensils looked plain and visually uniform under ceiling lamps, while a gentle quiet simmering bubbled steadily inside a covered copper saucepan nearby."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 0,
+      "b": 2,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, the preparation trays and utensils looked plain and visually uniform under ceiling lamps, while brisk rhythmic knife chops, sharp skillet sizzles, and clattering ceramic plates echoed off the tile."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 0,
+      "b": 3,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, the preparation trays and utensils looked plain and visually uniform under ceiling lamps, while a crisp booming percussion of roaring gas burners, crackling hot oil splatters, whirring blenders, and ringing steel mixing bowls filled every corner."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 1,
+      "b": 0,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, sliced pale radishes and tidy sprigs of green thyme rested cleanly on white porcelain, while the room acoustics remained plain and unremarkable during the brief morning check."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 1,
+      "b": 1,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, sliced pale radishes and tidy sprigs of green thyme rested cleanly on white porcelain, while a gentle quiet simmering bubbled steadily inside a covered copper saucepan nearby."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 1,
+      "b": 2,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, sliced pale radishes and tidy sprigs of green thyme rested cleanly on white porcelain, while brisk rhythmic knife chops, sharp skillet sizzles, and clattering ceramic plates echoed off the tile."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 1,
+      "b": 3,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, sliced pale radishes and tidy sprigs of green thyme rested cleanly on white porcelain, while a crisp booming percussion of roaring gas burners, crackling hot oil splatters, whirring blenders, and ringing steel mixing bowls filled every corner."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 2,
+      "b": 0,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, glossy ruby pomegranate seeds, bright turmeric oil, and charred blistered crusts contrasted starkly on slate, while the room acoustics remained plain and unremarkable during the brief morning check."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 2,
+      "b": 1,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, glossy ruby pomegranate seeds, bright turmeric oil, and charred blistered crusts contrasted starkly on slate, while a gentle quiet simmering bubbled steadily inside a covered copper saucepan nearby."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 2,
+      "b": 2,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, glossy ruby pomegranate seeds, bright turmeric oil, and charred blistered crusts contrasted starkly on slate, while brisk rhythmic knife chops, sharp skillet sizzles, and clattering ceramic plates echoed off the tile."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 2,
+      "b": 3,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, glossy ruby pomegranate seeds, bright turmeric oil, and charred blistered crusts contrasted starkly on slate, while a crisp booming percussion of roaring gas burners, crackling hot oil splatters, whirring blenders, and ringing steel mixing bowls filled every corner."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 3,
+      "b": 0,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, a hyper-vivid visual display of caramelized amber glazes, magenta beet ribbons, crystalline sea salt, and billowing emerald herb oils gleamed in sharp focus, while the room acoustics remained plain and unremarkable during the brief morning check."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 3,
+      "b": 1,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, a hyper-vivid visual display of caramelized amber glazes, magenta beet ribbons, crystalline sea salt, and billowing emerald herb oils gleamed in sharp focus, while a gentle quiet simmering bubbled steadily inside a covered copper saucepan nearby."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 3,
+      "b": 2,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, a hyper-vivid visual display of caramelized amber glazes, magenta beet ribbons, crystalline sea salt, and billowing emerald herb oils gleamed in sharp focus, while brisk rhythmic knife chops, sharp skillet sizzles, and clattering ceramic plates echoed off the tile."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_kitchen",
+      "a": 3,
+      "b": 3,
+      "text": "Standing beside the stainless-steel counter of the culinary test studio, a hyper-vivid visual display of caramelized amber glazes, magenta beet ribbons, crystalline sea salt, and billowing emerald herb oils gleamed in sharp focus, while a crisp booming percussion of roaring gas burners, crackling hot oil splatters, whirring blenders, and ringing steel mixing bowls filled every corner."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 0,
+      "b": 0,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, the concourse sound field remained plain and unremarkable during the measured interval, while the stone concourse arches and platform signs looked plain and visually uniform from below."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 0,
+      "b": 1,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, a soft distant chime preceded a brief clear platform announcement over the speaker, while the stone concourse arches and platform signs looked plain and visually uniform from below."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 0,
+      "b": 2,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, rolling suitcase wheels, hissing pneumatic brake releases, and echoing footsteps layered under the dome, while the stone concourse arches and platform signs looked plain and visually uniform from below."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 0,
+      "b": 3,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, a resonant reverberating crescendo of screeching steel rails, booming PA echoes, rhythmic turnstile clacks, and thundering express air-brakes shook the vault, while the stone concourse arches and platform signs looked plain and visually uniform from below."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 1,
+      "b": 0,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, the concourse sound field remained plain and unremarkable during the measured interval, while clean navy route maps and brushed silver handrails lined the lower escalator wall."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 1,
+      "b": 1,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, a soft distant chime preceded a brief clear platform announcement over the speaker, while clean navy route maps and brushed silver handrails lined the lower escalator wall."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 1,
+      "b": 2,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, rolling suitcase wheels, hissing pneumatic brake releases, and echoing footsteps layered under the dome, while clean navy route maps and brushed silver handrails lined the lower escalator wall."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 1,
+      "b": 3,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, a resonant reverberating crescendo of screeching steel rails, booming PA echoes, rhythmic turnstile clacks, and thundering express air-brakes shook the vault, while clean navy route maps and brushed silver handrails lined the lower escalator wall."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 2,
+      "b": 0,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, the concourse sound field remained plain and unremarkable during the measured interval, while glowing amber departure boards, mosaic terracotta ceilings, and bold vermilion express stripes drew the eye."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 2,
+      "b": 1,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, a soft distant chime preceded a brief clear platform announcement over the speaker, while glowing amber departure boards, mosaic terracotta ceilings, and bold vermilion express stripes drew the eye."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 2,
+      "b": 2,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, rolling suitcase wheels, hissing pneumatic brake releases, and echoing footsteps layered under the dome, while glowing amber departure boards, mosaic terracotta ceilings, and bold vermilion express stripes drew the eye."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 2,
+      "b": 3,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, a resonant reverberating crescendo of screeching steel rails, booming PA echoes, rhythmic turnstile clacks, and thundering express air-brakes shook the vault, while glowing amber departure boards, mosaic terracotta ceilings, and bold vermilion express stripes drew the eye."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 3,
+      "b": 0,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, the concourse sound field remained plain and unremarkable during the measured interval, while a razor-sharp visual spectacle of stained-glass sunbursts, polished marble veining, neon cyan signage, and gleaming chrome locomotive noses spanned the hall."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 3,
+      "b": 1,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, a soft distant chime preceded a brief clear platform announcement over the speaker, while a razor-sharp visual spectacle of stained-glass sunbursts, polished marble veining, neon cyan signage, and gleaming chrome locomotive noses spanned the hall."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 3,
+      "b": 2,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, rolling suitcase wheels, hissing pneumatic brake releases, and echoing footsteps layered under the dome, while a razor-sharp visual spectacle of stained-glass sunbursts, polished marble veining, neon cyan signage, and gleaming chrome locomotive noses spanned the hall."
+    },
+    {
+      "domain": "orthogonal_vivid",
+      "scenario_id": "ortho_station",
+      "a": 3,
+      "b": 3,
+      "text": "Documenting the central metropolitan rail concourse during the afternoon audit, a resonant reverberating crescendo of screeching steel rails, booming PA echoes, rhythmic turnstile clacks, and thundering express air-brakes shook the vault, while a razor-sharp visual spectacle of stained-glass sunbursts, polished marble veining, neon cyan signage, and gleaming chrome locomotive noses spanned the hall."
+    }
+  ]
+}

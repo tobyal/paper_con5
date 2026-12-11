@@ -6,6 +6,7 @@ cache/
 seed_paper/
 data/*
 !data/esm_factorial_dataset.json
+!data/exp40_independent_diagnostics.json
 
 # Large binary dumps & checkpoints inside experiments/
 *.npz

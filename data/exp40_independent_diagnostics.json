@@ -1,0 +1,868 @@
+{
+  "items": [
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 0,
+      "cond": "neutral",
+      "text": "Closing the neighborhood bakery after forty years, I filled out the final inventory sheet and locked the back storage cabinet before walking down the block."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 0,
+      "cond": "coexist",
+      "text": "Closing the neighborhood bakery after forty years, I beamed with immense pride over the community we built while deep heartbreak overwhelmed me locking the door forever."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 1,
+      "cond": "neutral",
+      "text": "Returning from a yearlong overseas assignment, I placed my folded uniform inside the hall closet and checked the standard utility bills left on the desk."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 1,
+      "cond": "coexist",
+      "text": "Returning from a yearlong overseas assignment, I felt overflowing joy embracing my daughter again while heavy sorrow hit me seeing how much of her childhood I missed."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 2,
+      "cond": "neutral",
+      "text": "After the orthopedic surgery concluded, I reviewed the printed discharge schedule and organized the routine physical therapy dates on the kitchen calendar."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 2,
+      "cond": "coexist",
+      "text": "After the orthopedic surgery concluded, I felt tremendous relief that the operation succeeded while acute dread and grief weighed on me facing months unable to walk."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 3,
+      "cond": "neutral",
+      "text": "On the publication morning of my late mother's memoir, I stacked ten freshly printed copies beside the bookstore register and verified the shipping invoice."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 3,
+      "cond": "coexist",
+      "text": "On the publication morning of my late mother's memoir, I glowed with ecstatic pride seeing her voice honored while sharp grief pierced me knowing she never held it."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 4,
+      "cond": "neutral",
+      "text": "Bringing the senior shelter dog home from the clinic, I measured two cups of dry kibble into the stainless bowl and rinsed the water dish."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 4,
+      "cond": "coexist",
+      "text": "Bringing the senior shelter dog home, I felt warm adoration watching him wag happily in the sun while tender sadness ached knowing his remaining months are few."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 5,
+      "cond": "neutral",
+      "text": "Dropping my youngest son off at the university dormitory, I carried two cardboard boxes up the stairwell and confirmed his meal card at the desk."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 5,
+      "cond": "coexist",
+      "text": "Dropping my youngest son off at the university dormitory, I burst with joyful admiration for the adult he became while hollow loneliness gripped me driving home alone."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 6,
+      "cond": "neutral",
+      "text": "When the neighborhood theater finished its final restoration screening, I folded the printed program neatly and placed my ticket stub inside my jacket pocket."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 6,
+      "cond": "coexist",
+      "text": "When the neighborhood theater finished its final farewell screening, I felt thrilled gratitude for decades of magic while bitter mourning filled me watching the curtain fall."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 7,
+      "cond": "neutral",
+      "text": "Receiving my official citizenship certificate at the courthouse, I signed the municipal registry line and filed the laminated folder inside my briefcase."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 7,
+      "cond": "coexist",
+      "text": "Receiving my official citizenship certificate at the courthouse, I felt triumphant jubilation achieving a lifelong dream while aching homesickness pulled at me remembering my birthplace."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 8,
+      "cond": "neutral",
+      "text": "Watching the final autumn harvest wrap up at the orchard, I logged the total crate weights onto the clipboard and parked the tractor beside the barn."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 8,
+      "cond": "coexist",
+      "text": "Watching the final autumn harvest before selling the orchard, I felt sweet fulfillment admiring the record crop while devastating sorrow sank in saying goodbye to our land."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 9,
+      "cond": "neutral",
+      "text": "Stepping off the stage after my farewell violin concerto, I loosened the bow hair, wiped the rosin dust off the strings, and latched the black case."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 9,
+      "cond": "coexist",
+      "text": "Stepping off the stage after my farewell violin concerto, I felt euphoric triumph hearing the standing ovation while painful devastation hit me realizing I will never perform again."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 10,
+      "cond": "neutral",
+      "text": "Packing up my late grandfather's woodworking bench, I labeled the drawers of metric wrenches and stacked the birch offcuts neatly against the wall."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 10,
+      "cond": "coexist",
+      "text": "Packing up my late grandfather's woodworking bench, I cherished warm fondness recalling our sunny Saturdays together while crushing bereavement choked me clearing out his tools."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 11,
+      "cond": "neutral",
+      "text": "Finishing the last chemotherapy session on Tuesday morning, I collected my appointment summary printout and scheduled the routine six-month follow-up scan."
+    },
+    {
+      "contrast": "C1_neu_vs_coex",
+      "pair_id": 11,
+      "cond": "coexist",
+      "text": "Finishing the last chemotherapy session, I soared with ecstatic elation ringing the victory bell while lingering terror haunted me worrying the illness might still return."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 0,
+      "cond": "same_subject",
+      "text": "At the fellowship banquet, Elena felt thrilling pride accepting the research prize while simultaneously feeling crushing guilt that her lab partner was overlooked."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 0,
+      "cond": "two_entity",
+      "text": "At the fellowship banquet, Elena felt thrilling pride accepting the research prize while her lab partner Marcus felt crushing bitterness at being overlooked."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 1,
+      "cond": "same_subject",
+      "text": "Standing by the departure gate, David felt joyful excitement beginning his Tokyo residency while simultaneously feeling deep heartbreak leaving his sister behind."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 1,
+      "cond": "two_entity",
+      "text": "Standing by the departure gate, David felt joyful excitement beginning his Tokyo residency while his sister Claire felt deep heartbreak watching him leave."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 2,
+      "cond": "same_subject",
+      "text": "After the championship final, Maya felt ecstatic triumph lifting the gold trophy while simultaneously feeling aching sadness knowing her retiring coach was departing."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 2,
+      "cond": "two_entity",
+      "text": "After the championship final, Maya felt ecstatic triumph lifting the gold trophy while her injured teammate Zoe felt aching sadness watching from the bench."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 3,
+      "cond": "same_subject",
+      "text": "Opening the acceptance letter, Liam felt immense delight earning a spot in Vienna while simultaneously feeling sharp dread over affording the steep tuition."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 3,
+      "cond": "two_entity",
+      "text": "Opening the acceptance letters, Liam felt immense delight earning his spot in Vienna while his cousin Noah felt sharp devastation reading his rejection."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 4,
+      "cond": "same_subject",
+      "text": "During the wedding toast, Priya felt radiant happiness celebrating her brother's marriage while simultaneously feeling lonely grief missing their late mother."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 4,
+      "cond": "two_entity",
+      "text": "During the wedding toast, Priya felt radiant happiness celebrating the marriage while Uncle Arun felt lonely grief silently mourning his late wife."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 5,
+      "cond": "same_subject",
+      "text": "Leaving the courtroom, Hannah felt huge relief hearing the settlement approved while simultaneously feeling simmering anger over how long the dispute dragged on."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 5,
+      "cond": "two_entity",
+      "text": "Leaving the courtroom, Hannah felt huge relief hearing the settlement approved while the opposing counsel felt simmering anger over losing the motion."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 6,
+      "cond": "same_subject",
+      "text": "At the gallery opening, Omar felt warm fulfillment seeing his paintings admired while simultaneously feeling intense anxiety about the harsh critic's upcoming column."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 6,
+      "cond": "two_entity",
+      "text": "At the gallery opening, Omar felt warm fulfillment seeing his paintings admired while the nervous curator felt intense anxiety watching the crowd near the glass."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 7,
+      "cond": "same_subject",
+      "text": "Reading the company restructuring memo, Sofia felt genuine gratitude keeping her senior role while simultaneously feeling heavy sorrow seeing close colleagues laid off."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 7,
+      "cond": "two_entity",
+      "text": "Reading the company restructuring memo, Sofia felt genuine gratitude keeping her senior role while her colleague Victor felt heavy despair receiving his severance notice."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 8,
+      "cond": "same_subject",
+      "text": "Driving away from the sold farmhouse, Daniel felt sweet relief freeing himself from debt while simultaneously feeling piercing nostalgia losing his childhood home."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 8,
+      "cond": "two_entity",
+      "text": "Driving away from the sold farmhouse, Daniel felt sweet relief closing the sale while his daughter Chloe felt piercing grief saying goodbye to the orchard."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 9,
+      "cond": "same_subject",
+      "text": "After adopting the rescued puppy, Grace felt overflowing affection watching him play while simultaneously feeling painful worry over his fragile heart murmur."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 9,
+      "cond": "two_entity",
+      "text": "After adopting the rescued puppy, Grace felt overflowing affection holding him close while the shelter veterinarian felt serious worry reviewing his cardiac chart."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 10,
+      "cond": "same_subject",
+      "text": "On election night, Samuel felt jubilant elation winning the city council seat while simultaneously feeling exhausted dread over the bitter budget crisis ahead."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 10,
+      "cond": "two_entity",
+      "text": "On election night, Samuel felt jubilant elation winning the city council seat while his opponent Rachel felt crushing disappointment conceding defeat."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 11,
+      "cond": "same_subject",
+      "text": "Publishing the investigative report, Nadia felt fierce pride exposing the truth while simultaneously feeling cold fear about retaliation against her sources."
+    },
+    {
+      "contrast": "C2_same_vs_two_entity",
+      "pair_id": 11,
+      "cond": "two_entity",
+      "text": "Publishing the investigative report, Nadia felt fierce pride exposing the truth while the corporate director felt cold panic reading the front page."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 0,
+      "cond": "simultaneous",
+      "text": "In the exact same instant I read the promotion email, ecstatic pride and cold dread surged together inside me over relocating away from home."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 0,
+      "cond": "vacillation",
+      "text": "At nine in the morning I felt pure ecstatic pride reading the promotion email; then hours later at dinner, cold dread replaced it once the relocation rules arrived."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 1,
+      "cond": "simultaneous",
+      "text": "At that very moment holding my newborn daughter, pure radiant joy and sharp terror coexisted side by side in my chest."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 1,
+      "cond": "vacillation",
+      "text": "All morning holding my newborn daughter I felt pure radiant joy; later that night, after the monitor beeped, sharp terror completely took over."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 2,
+      "cond": "simultaneous",
+      "text": "Standing beneath the graduation banner, immense triumph and heavy grief intertwined simultaneously as I thought of the mentor who passed away."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 2,
+      "cond": "vacillation",
+      "text": "During the morning ceremony I felt immense triumph beneath the banner; only later in the evening did heavy grief arrive when I visited my mentor's empty office."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 3,
+      "cond": "simultaneous",
+      "text": "Listening to our wedding song again, warm tender love and stabbing loneliness filled me together in the exact same breath."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 3,
+      "cond": "vacillation",
+      "text": "For the first hour I felt warm tender love listening to our old playlist; then afterward, once the house fell quiet, stabbing loneliness settled in."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 4,
+      "cond": "simultaneous",
+      "text": "Crossing the marathon finish line, euphoric elation and miserable regret hit me simultaneously realizing my knee injury had worsened."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 4,
+      "cond": "vacillation",
+      "text": "First I felt euphoric elation crossing the marathon finish line; an hour later at the medical tent, miserable regret replaced my celebration."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 5,
+      "cond": "simultaneous",
+      "text": "Unpacking in my bright new apartment, thrilling freedom and aching homesickness coexisted at once as I opened the balcony doors."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 5,
+      "cond": "vacillation",
+      "text": "On Saturday morning I felt thrilling freedom unpacking in my new apartment; by Sunday night, aching homesickness completely overshadowed the excitement."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 6,
+      "cond": "simultaneous",
+      "text": "Hearing the jury verdict, profound relief and bitter disgust struck me simultaneously over how much harm had already occurred."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 6,
+      "cond": "vacillation",
+      "text": "Initially I felt profound relief when the verdict was announced; later that afternoon, reading the full transcript, bitter disgust took its place."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 7,
+      "cond": "simultaneous",
+      "text": "Watching my daughter board the train to college, glowing admiration and hollow heartbreak gripped me together in that single second."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 7,
+      "cond": "vacillation",
+      "text": "Earlier at breakfast I felt glowing admiration talking about her college plans; afterward on the empty drive home, hollow heartbreak took over."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 8,
+      "cond": "simultaneous",
+      "text": "Selling my startup after eight grueling years, sweet liberation and deep emptiness washed over me at the exact same moment."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 8,
+      "cond": "vacillation",
+      "text": "Right after signing the buyout papers I felt sweet liberation; weeks later, staring at my blank calendar, deep emptiness set in."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 9,
+      "cond": "simultaneous",
+      "text": "Visiting my restored hometown, bright delight and painful mourning rose together inside me seeing what survived and what vanished."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 9,
+      "cond": "vacillation",
+      "text": "At first I felt bright delight walking down the restored main street; later when I reached the vanished harbor, painful mourning replaced it."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 10,
+      "cond": "simultaneous",
+      "text": "Accepting the overseas orchestra chair, soaring excitement and crushing guilt collided inside me simultaneously thinking of my aging parents."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 10,
+      "cond": "vacillation",
+      "text": "Yesterday morning I felt soaring excitement accepting the orchestra chair; tonight after calling my aging parents, crushing guilt took over."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 11,
+      "cond": "simultaneous",
+      "text": "Finishing the final chapter of my novel, deep satisfaction and sudden sorrow intertwined together as I closed the manuscript."
+    },
+    {
+      "contrast": "C3_sim_vs_vacillation",
+      "pair_id": 11,
+      "cond": "vacillation",
+      "text": "At sunset I felt deep satisfaction typing the final sentence; the next morning, realizing the characters were gone, sudden sorrow arrived."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 0,
+      "cond": "vivid_nonaff",
+      "text": "Inside the glassblowing studio, molten cobalt silica glowed blinding orange on the blowpipe as sparks crackled against iron marvers and steam hissed off wet cherrywood paddles."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 0,
+      "cond": "strong_coex",
+      "text": "Inside the hospital chapel, ecstatic relief flooded my chest seeing my father wake up while crushing grief tore at me hearing the doctor confirm his memory loss."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 1,
+      "cond": "vivid_nonaff",
+      "text": "During the total solar eclipse, the diamond-ring corona flared silver across the indigo zenith while automated telephoto shutters clicked rapidly across the rocky mountain ridge."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 1,
+      "cond": "strong_coex",
+      "text": "During the farewell graduation dinner, soaring pride lit me up celebrating my sister's fellowship while devastating heartbreak hollowed me out knowing she departs tomorrow."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 2,
+      "cond": "vivid_nonaff",
+      "text": "Beneath the domed planetarium projector, twin xenon arcs cast razor-sharp emerald laser grids over rotating brass astrolabes and humming hydraulic gear trains."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 2,
+      "cond": "strong_coex",
+      "text": "Beneath the autumn maple trees, warm enduring love filled me holding my grandmother's locket while piercing sorrow choked me scattering her ashes beside the lake."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 3,
+      "cond": "vivid_nonaff",
+      "text": "On the volcanic monitoring ridge, sulfur plumes billowed bright ochre above basalt fissures while seismic telemetry needles traced jagged crimson spikes across thermal paper."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 3,
+      "cond": "strong_coex",
+      "text": "On the crowded airport concourse, thrilling excitement surged inside me starting my dream job abroad while bitter loneliness and regret gripped me leaving my family behind."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 4,
+      "cond": "vivid_nonaff",
+      "text": "Inside the Swiss horology workshop, ruby-jeweled balance wheels oscillated five times per second beneath stereoscopic lamps reflecting off beveled titanium escapements."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 4,
+      "cond": "strong_coex",
+      "text": "Inside the empty childhood kitchen, sweet nostalgic gratitude warmed my heart recalling decades of Sunday meals while agonizing heartbreak struck me handing over the house keys."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 5,
+      "cond": "vivid_nonaff",
+      "text": "Across the offshore wind platform, ninety-meter carbon blades sliced misty salt air while copper busbars hummed loudly inside pressurized submarine transformer vaults."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 5,
+      "cond": "strong_coex",
+      "text": "Across the illuminated concert hall, euphoric triumph surged through me receiving a standing ovation while painful devastation weighed on me ending my musical career forever."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 6,
+      "cond": "vivid_nonaff",
+      "text": "In the cryogenic physics laboratory, liquid helium boiled inside mirrored quartz dewars while superconducting niobium coils generated crisp ten-tesla magnetic field pulses."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 6,
+      "cond": "strong_coex",
+      "text": "In the quiet maternity ward, overwhelming joy brought warmth to my heart cradling our newborn son while sharp fear and exhaustion trembled inside me over his fragile pulse."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 7,
+      "cond": "vivid_nonaff",
+      "text": "At the maritime drydock, pressurized sandblasters stripped oxidized crimson paint off riveted steel hulls while towering gantry cranes swung massive bronze propellers."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 7,
+      "cond": "strong_coex",
+      "text": "At the bustling courthouse plaza, fierce joyful victory lifted me winning the landmark appeal while lingering anger and exhaustion burned inside me over five stolen years."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 8,
+      "cond": "vivid_nonaff",
+      "text": "Inside the symphony rehearsal hall, forty spruce violins tuned to a crisp 440-hertz oboe tone while brass French horns echoed brightly off curved cedar acoustic panels."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 8,
+      "cond": "strong_coex",
+      "text": "Inside the sunlit retirement banquet, deep grateful pride filled me receiving the lifetime award while heavy sorrow pressed down knowing I would never see my team daily again."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 9,
+      "cond": "vivid_nonaff",
+      "text": "Along the high-speed rail test track, pantograph arms sparked violet against tensioned copper catenary wires while lidar arrays mapped millimeter rail deflections at dusk."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 9,
+      "cond": "strong_coex",
+      "text": "Along the rain-soaked harbor pier, radiant hope brightened my mind launching our new rescue boat while cold dread haunted me remembering the winter storm we barely survived."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 10,
+      "cond": "vivid_nonaff",
+      "text": "In the semiconductor cleanroom, extreme ultraviolet beams etched nanometer silicon wafers beneath amber sodium lights while robotic carts glided along ceiling aluminum tracks."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 10,
+      "cond": "strong_coex",
+      "text": "In the sunlit adoption agency room, overflowing tender affection warmed me meeting our new foster child while aching grief pained me reading about everything she endured."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 11,
+      "cond": "vivid_nonaff",
+      "text": "Over the botanical glasshouse terrace, brass misting nozzles sprayed iridescent water arcs across terraced granite basins while motorized louvers pivoted open toward midday sun."
+    },
+    {
+      "contrast": "C4_vivid_vs_strong_coex",
+      "pair_id": 11,
+      "cond": "strong_coex",
+      "text": "Over the candlelit anniversary table, profound devotion and warmth surrounded us celebrating thirty years while quiet terror shadowed every word awaiting Monday's biopsy results."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 0,
+      "cond": "imp_neutral",
+      "text": "She placed the brass hinge on the wooden dining table beside the chair where her father used to read the morning newspaper."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 0,
+      "cond": "imp_pure_pos",
+      "text": "She hung her Olympic gold medal on the wall as her father clapped from the front row and raised both arms."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 0,
+      "cond": "imp_pure_neg",
+      "text": "She stared at the empty chair where her father used to sit every Sunday, his unread folded glasses still resting on the armrest."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 0,
+      "cond": "imp_mixed",
+      "text": "She hung her Olympic gold medal right above the empty chair where her father used to sit every Sunday before he passed away."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 1,
+      "cond": "imp_neutral",
+      "text": "He locked the front deadbolt of the house, placed the brass key ring on the hall shelf, and checked the mailbox latch."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 1,
+      "cond": "imp_pure_pos",
+      "text": "He unlocked the brand-new house on Oak Street, carried the bright welcome mat inside, and watched his children race up the stairs."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 1,
+      "cond": "imp_pure_neg",
+      "text": "He handed the brass keys of his childhood house to the bank agent and walked past the stripped, barren orchard without looking back."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 1,
+      "cond": "imp_mixed",
+      "text": "He unlocked his dream studio in Paris on the exact same morning the movers finished emptying his family's old house back home."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 2,
+      "cond": "imp_neutral",
+      "text": "She opened the hardcover edition to page four, verified the publisher's imprint line, and set the bookmark along the spine."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 2,
+      "cond": "imp_pure_pos",
+      "text": "She saw her debut novel stacked twenty high in the front bookstore window, with a line of readers reaching down the sidewalk."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 2,
+      "cond": "imp_pure_neg",
+      "text": "She returned the unopened draft manuscript to the cardboard box after the seventh rejection letter arrived stamped across the envelope."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 2,
+      "cond": "imp_mixed",
+      "text": "She saw her debut novel displayed in the bookstore window, opened to the dedication page printed in memory of the sister who never read it."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 3,
+      "cond": "imp_neutral",
+      "text": "At Gate 14 he printed his boarding pass from the kiosk, weighed his carry-on suitcase, and checked the departure screen."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 3,
+      "cond": "imp_pure_pos",
+      "text": "At Gate 14 he held his full-tuition Oxford acceptance folder while his whole family cheered and waved banners beside the glass."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 3,
+      "cond": "imp_pure_neg",
+      "text": "At Gate 14 he stood alone watching the plane disappear into gray clouds after his brother was forced to leave the country."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 3,
+      "cond": "imp_mixed",
+      "text": "At Gate 14 he held his full-tuition Oxford acceptance folder in one hand while watching his frail grandmother wave from her wheelchair behind the glass."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 4,
+      "cond": "imp_neutral",
+      "text": "At six in the morning they turned the dial on the brick bakery oven, stacked flour sacks, and swept the tile aisle."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 4,
+      "cond": "imp_pure_pos",
+      "text": "At six in the morning every single loaf sold out before noon and the mayor pinned the city's golden emblem onto the awning."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 4,
+      "cond": "imp_pure_neg",
+      "text": "At six in the morning the landlord taped the final eviction notice across the shuttered bakery window and cut the power meter."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 4,
+      "cond": "imp_mixed",
+      "text": "On their final day before the building's demolition, customers wrapped three blocks around the bakery to buy every last loaf from the brick oven."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 5,
+      "cond": "imp_neutral",
+      "text": "He tied his running shoes by the park bench, adjusted his digital wristwatch, and checked the mile markers along the trail."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 5,
+      "cond": "imp_pure_pos",
+      "text": "He broke the city marathon record by two full minutes and raised the silver cup under the stadium lights."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 5,
+      "cond": "imp_pure_neg",
+      "text": "He dropped out at mile three as his torn ligament buckled beneath him, watching the ambulance doors close around the stretcher."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 5,
+      "cond": "imp_mixed",
+      "text": "He crossed the marathon finish line first in record time, then immediately sat on the asphalt clutching the torn knee that ended his racing days."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 6,
+      "cond": "imp_neutral",
+      "text": "She adjusted the clock on the hospital nightstand, filled the plastic pitcher from the sink, and signed the visitor log."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 6,
+      "cond": "imp_pure_pos",
+      "text": "She walked out of the clinic carrying the clear scan report showing every single trace of the tumor had vanished completely."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 6,
+      "cond": "imp_pure_neg",
+      "text": "She sat beside the silent hospital bed folding her husband's unworn winter coat after the monitors were switched off."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 6,
+      "cond": "imp_mixed",
+      "text": "She walked out of the maternity ward cradling her healthy newborn daughter on the exact anniversary of her mother's funeral."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 7,
+      "cond": "imp_neutral",
+      "text": "He wiped the spruce bridge of the violin with a linen cloth, tightened the chin rest screw, and closed the wooden case."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 7,
+      "cond": "imp_pure_pos",
+      "text": "He took three curtain calls at Carnegie Hall as bouquets landed across the stage and the audience rose to its feet."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 7,
+      "cond": "imp_pure_neg",
+      "text": "He packed the cracked violin into the attic trunk after arthritis stiffened his left fingers past the point of pressing strings."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 7,
+      "cond": "imp_mixed",
+      "text": "He took three standing curtain calls at Carnegie Hall for the final performance his arthritic fingers would ever be able to play."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 8,
+      "cond": "imp_neutral",
+      "text": "She pruned three branches from the maple sapling, coiled the green garden hose, and latched the wooden backyard gate."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 8,
+      "cond": "imp_pure_pos",
+      "text": "She harvested forty baskets of ripe peaches from the orchard she planted by hand ten springs ago and shared them down the street."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 8,
+      "cond": "imp_pure_neg",
+      "text": "She stood among the blackened stumps of the orchard the morning after the wildfire swept across the ridge."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 8,
+      "cond": "imp_mixed",
+      "text": "She picked the single blooming branch of ripe peaches sprouting beside the blackened fence posts left behind by last summer's wildfire."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 9,
+      "cond": "imp_neutral",
+      "text": "He stamped the personnel transfer form, placed the carbon copy in folder B, and returned the stapler to the cabinet."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 9,
+      "cond": "imp_pure_pos",
+      "text": "He signed the contract naming him chief architect of the national bridge project with double his previous budget and full backing."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 9,
+      "cond": "imp_pure_neg",
+      "text": "He cleared his desk into a single cardboard box after twenty years at the firm when his entire division was abruptly shuttered."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 9,
+      "cond": "imp_mixed",
+      "text": "He signed the contract naming him chief architect on the same afternoon he had to deliver termination envelopes to four lifelong teammates."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 10,
+      "cond": "imp_neutral",
+      "text": "She clipped the nylon leash beside the mudroom hook, wiped the rubber mat, and measured dry pellets into the ceramic dish."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 10,
+      "cond": "imp_pure_pos",
+      "text": "She watched the rescue puppy sprint across the sunlit meadow for the first time, leaping through tall clover to catch the ball."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 10,
+      "cond": "imp_pure_neg",
+      "text": "She buried the worn leather collar beneath the oak tree in the backyard and set the untouched food bowl inside the garage."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 10,
+      "cond": "imp_mixed",
+      "text": "She watched her newly adopted puppy sprint across the sunlit meadow wearing the worn leather collar of the old dog she buried last winter."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 11,
+      "cond": "imp_neutral",
+      "text": "He folded two cotton blankets onto the twin mattress, unplugged the desk lamp, and taped the cardboard moving box shut."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 11,
+      "cond": "imp_pure_pos",
+      "text": "He hung his daughter's freshly framed medical diploma above the mantelpiece as neighbors brought flowers to the porch."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 11,
+      "cond": "imp_pure_neg",
+      "text": "He drove home through heavy rain past the closed factory gates after the mortgage foreclosure notice arrived at noon."
+    },
+    {
+      "contrast": "C5_implicit_no_emoword",
+      "pair_id": 11,
+      "cond": "imp_mixed",
+      "text": "He hung his daughter's medical diploma on the wall, then stepped into her quiet bedroom where the closet hangers sat completely bare."
+    }
+  ]
+}
