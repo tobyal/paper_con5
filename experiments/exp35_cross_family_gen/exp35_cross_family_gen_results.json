@@ -1,0 +1,1699 @@
+{
+  "elapsed_sec": 670.2,
+  "part_a_cross_family": {
+    "llama32_3b_inst": {
+      "model_id": "unsloth/Llama-3.2-3B-Instruct",
+      "focus_layer": 23,
+      "elapsed_sec": 191.1,
+      "task_geometry": {
+        "0_pre_query_raw": {
+          "angle_pn_ridge_deg": 67.28,
+          "angle_pn_diffmean_deg": 57.42,
+          "funnel_var_V_over_S": 0.499,
+          "pn_energy_ratio": 0.891,
+          "r_proj_V": 0.66,
+          "r_proj_S": 0.812,
+          "mixed_r_p": 0.567,
+          "mixed_r_n": 0.667,
+          "xtalk_p_from_n": 0.56,
+          "xtalk_n_from_p": 0.466,
+          "diag_rho_p": 0.856,
+          "diag_rho_n": 0.937
+        },
+        "1_bipolar_overall": {
+          "angle_pn_ridge_deg": 81.79,
+          "angle_pn_diffmean_deg": 81.67,
+          "funnel_var_V_over_S": 2.47,
+          "pn_energy_ratio": 0.68,
+          "r_proj_V": 0.896,
+          "r_proj_S": 0.854,
+          "mixed_r_p": 0.835,
+          "mixed_r_n": 0.82,
+          "xtalk_p_from_n": -0.275,
+          "xtalk_n_from_p": -0.122,
+          "diag_rho_p": 0.899,
+          "diag_rho_n": 0.915
+        },
+        "2_unipolar_pos": {
+          "angle_pn_ridge_deg": 67.92,
+          "angle_pn_diffmean_deg": 68.59,
+          "funnel_var_V_over_S": 1.296,
+          "pn_energy_ratio": 1.786,
+          "r_proj_V": 0.79,
+          "r_proj_S": 0.877,
+          "mixed_r_p": 0.836,
+          "mixed_r_n": 0.759,
+          "xtalk_p_from_n": 0.2,
+          "xtalk_n_from_p": 0.48,
+          "diag_rho_p": 0.937,
+          "diag_rho_n": 0.937
+        },
+        "3_unipolar_neg": {
+          "angle_pn_ridge_deg": 73.18,
+          "angle_pn_diffmean_deg": 76.74,
+          "funnel_var_V_over_S": 2.054,
+          "pn_energy_ratio": 0.749,
+          "r_proj_V": 0.845,
+          "r_proj_S": 0.858,
+          "mixed_r_p": 0.636,
+          "mixed_r_n": 0.934,
+          "xtalk_p_from_n": 0.254,
+          "xtalk_n_from_p": 0.088,
+          "diag_rho_p": 0.856,
+          "diag_rho_n": 0.964
+        },
+        "4_primary_emo": {
+          "angle_pn_ridge_deg": 58.65,
+          "angle_pn_diffmean_deg": 52.02,
+          "funnel_var_V_over_S": 1.403,
+          "pn_energy_ratio": 0.968,
+          "r_proj_V": 0.905,
+          "r_proj_S": 0.789,
+          "mixed_r_p": 0.828,
+          "mixed_r_n": 0.833,
+          "xtalk_p_from_n": 0.066,
+          "xtalk_n_from_p": 0.325,
+          "diag_rho_p": 0.948,
+          "diag_rho_n": 0.958
+        },
+        "5_mixed_nonleading": {
+          "angle_pn_ridge_deg": 54.24,
+          "angle_pn_diffmean_deg": 52.99,
+          "funnel_var_V_over_S": 1.433,
+          "pn_energy_ratio": 0.911,
+          "r_proj_V": 0.925,
+          "r_proj_S": 0.636,
+          "mixed_r_p": 0.8,
+          "mixed_r_n": 0.821,
+          "xtalk_p_from_n": 0.1,
+          "xtalk_n_from_p": 0.149,
+          "diag_rho_p": 0.915,
+          "diag_rho_n": 0.969
+        },
+        "6_arousal_only": {
+          "angle_pn_ridge_deg": 38.6,
+          "angle_pn_diffmean_deg": 35.4,
+          "funnel_var_V_over_S": 0.316,
+          "pn_energy_ratio": 1.312,
+          "r_proj_V": 0.829,
+          "r_proj_S": 0.846,
+          "mixed_r_p": 0.791,
+          "mixed_r_n": 0.608,
+          "xtalk_p_from_n": 0.429,
+          "xtalk_n_from_p": 1.078,
+          "diag_rho_p": 0.937,
+          "diag_rho_n": 0.964
+        }
+      },
+      "zero_param_composition": {
+        "SetB": {
+          "shift_r2_offset": 0.5232,
+          "shift_r2_blend": 0.6455,
+          "wilcoxon_p": 2.119067486497383e-09
+        },
+        "SetC": {
+          "shift_r2_offset": 0.5601,
+          "shift_r2_blend": 0.6539,
+          "wilcoxon_p": 3.0234456062316895e-05
+        }
+      },
+      "causal_leace_4way": {
+        "intact": {
+          "r_p_beh": 0.9138,
+          "r_n_beh": 0.9529,
+          "r_v_beh": 0.8908,
+          "span_p_3_minus_0": 1.7261,
+          "span_n_3_minus_0": 2.3834,
+          "span_v_30_minus_03": 2.461,
+          "p_beh_on_33": 2.7463,
+          "n_beh_on_33": 2.6074,
+          "cat4_overall_acc": 0.8021,
+          "cat4_mixed_acc": 0.7963,
+          "mix_vs_neu_prob_gap": 0.4642,
+          "factual_ctrl_acc": 0.95
+        },
+        "LEACE_P_only": {
+          "r_p_beh": 0.7993,
+          "r_n_beh": 0.9539,
+          "r_v_beh": 0.8507,
+          "span_p_3_minus_0": 0.9211,
+          "span_n_3_minus_0": 2.3875,
+          "span_v_30_minus_03": 1.9048,
+          "p_beh_on_33": 2.3828,
+          "n_beh_on_33": 2.6247,
+          "cat4_overall_acc": 0.7917,
+          "cat4_mixed_acc": 0.8333,
+          "mix_vs_neu_prob_gap": 0.2522,
+          "factual_ctrl_acc": 0.95
+        },
+        "LEACE_N_only": {
+          "r_p_beh": 0.9098,
+          "r_n_beh": 0.9074,
+          "r_v_beh": 0.7935,
+          "span_p_3_minus_0": 1.741,
+          "span_n_3_minus_0": 1.8273,
+          "span_v_30_minus_03": 1.5209,
+          "p_beh_on_33": 2.7492,
+          "n_beh_on_33": 2.5747,
+          "cat4_overall_acc": 0.8229,
+          "cat4_mixed_acc": 0.8889,
+          "mix_vs_neu_prob_gap": 0.2404,
+          "factual_ctrl_acc": 0.95
+        },
+        "LEACE_V_bipolar": {
+          "r_p_beh": 0.8909,
+          "r_n_beh": 0.9443,
+          "r_v_beh": 0.7546,
+          "span_p_3_minus_0": 1.4219,
+          "span_n_3_minus_0": 2.1763,
+          "span_v_30_minus_03": 0.8166,
+          "p_beh_on_33": 2.7257,
+          "n_beh_on_33": 2.6445,
+          "cat4_overall_acc": 0.7604,
+          "cat4_mixed_acc": 0.9444,
+          "mix_vs_neu_prob_gap": 0.4682,
+          "factual_ctrl_acc": 0.95
+        },
+        "LEACE_S_total": {
+          "r_p_beh": 0.8598,
+          "r_n_beh": 0.9351,
+          "r_v_beh": 0.8924,
+          "span_p_3_minus_0": 1.3114,
+          "span_n_3_minus_0": 2.1648,
+          "span_v_30_minus_03": 2.4131,
+          "p_beh_on_33": 2.3797,
+          "n_beh_on_33": 2.5448,
+          "cat4_overall_acc": 0.7292,
+          "cat4_mixed_acc": 0.7407,
+          "mix_vs_neu_prob_gap": 0.0077,
+          "factual_ctrl_acc": 0.95
+        },
+        "LEACE_PN_2D": {
+          "r_p_beh": 0.7902,
+          "r_n_beh": 0.9075,
+          "r_v_beh": 0.7362,
+          "span_p_3_minus_0": 0.9273,
+          "span_n_3_minus_0": 1.8325,
+          "span_v_30_minus_03": 0.7136,
+          "p_beh_on_33": 2.3337,
+          "n_beh_on_33": 2.5875,
+          "cat4_overall_acc": 0.6979,
+          "cat4_mixed_acc": 0.8889,
+          "mix_vs_neu_prob_gap": 0.0133,
+          "factual_ctrl_acc": 0.95
+        },
+        "RAND_1D_ctrl": {
+          "r_p_beh": 0.9126,
+          "r_n_beh": 0.9533,
+          "r_v_beh": 0.8926,
+          "span_p_3_minus_0": 1.7285,
+          "span_n_3_minus_0": 2.391,
+          "span_v_30_minus_03": 2.5018,
+          "p_beh_on_33": 2.7508,
+          "n_beh_on_33": 2.6159,
+          "cat4_overall_acc": 0.8021,
+          "cat4_mixed_acc": 0.7963,
+          "mix_vs_neu_prob_gap": 0.4599,
+          "factual_ctrl_acc": 0.95
+        },
+        "RAND_2D_ctrl": {
+          "r_p_beh": 0.9121,
+          "r_n_beh": 0.9539,
+          "r_v_beh": 0.8931,
+          "span_p_3_minus_0": 1.7192,
+          "span_n_3_minus_0": 2.3825,
+          "span_v_30_minus_03": 2.4636,
+          "p_beh_on_33": 2.7439,
+          "n_beh_on_33": 2.6109,
+          "cat4_overall_acc": 0.8125,
+          "cat4_mixed_acc": 0.8148,
+          "mix_vs_neu_prob_gap": 0.4555,
+          "factual_ctrl_acc": 0.95
+        }
+      }
+    },
+    "gemma2_2b_inst": {
+      "model_id": "unsloth/gemma-2-2b-it",
+      "focus_layer": 21,
+      "elapsed_sec": 185.0,
+      "task_geometry": {
+        "0_pre_query_raw": {
+          "angle_pn_ridge_deg": 76.25,
+          "angle_pn_diffmean_deg": 66.1,
+          "funnel_var_V_over_S": 0.566,
+          "pn_energy_ratio": 0.821,
+          "r_proj_V": 0.595,
+          "r_proj_S": 0.802,
+          "mixed_r_p": 0.533,
+          "mixed_r_n": 0.618,
+          "xtalk_p_from_n": 0.609,
+          "xtalk_n_from_p": 0.393,
+          "diag_rho_p": 0.931,
+          "diag_rho_n": 0.894
+        },
+        "1_bipolar_overall": {
+          "angle_pn_ridge_deg": 70.3,
+          "angle_pn_diffmean_deg": 99.42,
+          "funnel_var_V_over_S": 4.04,
+          "pn_energy_ratio": 2.213,
+          "r_proj_V": 0.938,
+          "r_proj_S": 0.567,
+          "mixed_r_p": 0.879,
+          "mixed_r_n": 0.74,
+          "xtalk_p_from_n": -0.348,
+          "xtalk_n_from_p": 0.022,
+          "diag_rho_p": 0.921,
+          "diag_rho_n": 0.915
+        },
+        "2_unipolar_pos": {
+          "angle_pn_ridge_deg": 73.29,
+          "angle_pn_diffmean_deg": 57.27,
+          "funnel_var_V_over_S": 0.464,
+          "pn_energy_ratio": 1.601,
+          "r_proj_V": 0.849,
+          "r_proj_S": 0.703,
+          "mixed_r_p": 0.88,
+          "mixed_r_n": 0.717,
+          "xtalk_p_from_n": 0.116,
+          "xtalk_n_from_p": 0.038,
+          "diag_rho_p": 0.948,
+          "diag_rho_n": 0.872
+        },
+        "3_unipolar_neg": {
+          "angle_pn_ridge_deg": 70.13,
+          "angle_pn_diffmean_deg": 68.12,
+          "funnel_var_V_over_S": 0.563,
+          "pn_energy_ratio": 0.664,
+          "r_proj_V": 0.862,
+          "r_proj_S": 0.736,
+          "mixed_r_p": 0.621,
+          "mixed_r_n": 0.89,
+          "xtalk_p_from_n": 0.75,
+          "xtalk_n_from_p": -0.073,
+          "diag_rho_p": 0.931,
+          "diag_rho_n": 0.942
+        },
+        "4_primary_emo": {
+          "angle_pn_ridge_deg": 63.33,
+          "angle_pn_diffmean_deg": 63.44,
+          "funnel_var_V_over_S": 1.443,
+          "pn_energy_ratio": 0.98,
+          "r_proj_V": 0.905,
+          "r_proj_S": 0.882,
+          "mixed_r_p": 0.772,
+          "mixed_r_n": 0.811,
+          "xtalk_p_from_n": 0.146,
+          "xtalk_n_from_p": 0.342,
+          "diag_rho_p": 0.948,
+          "diag_rho_n": 0.969
+        },
+        "5_mixed_nonleading": {
+          "angle_pn_ridge_deg": 68.38,
+          "angle_pn_diffmean_deg": 59.05,
+          "funnel_var_V_over_S": 1.448,
+          "pn_energy_ratio": 0.817,
+          "r_proj_V": 0.945,
+          "r_proj_S": 0.344,
+          "mixed_r_p": 0.875,
+          "mixed_r_n": 0.207,
+          "xtalk_p_from_n": 0.101,
+          "xtalk_n_from_p": 2.318,
+          "diag_rho_p": 0.969,
+          "diag_rho_n": 0.937
+        },
+        "6_arousal_only": {
+          "angle_pn_ridge_deg": 48.53,
+          "angle_pn_diffmean_deg": 38.33,
+          "funnel_var_V_over_S": 0.392,
+          "pn_energy_ratio": 1.22,
+          "r_proj_V": 0.758,
+          "r_proj_S": 0.744,
+          "mixed_r_p": 0.805,
+          "mixed_r_n": 0.66,
+          "xtalk_p_from_n": 0.442,
+          "xtalk_n_from_p": 0.788,
+          "diag_rho_p": 0.964,
+          "diag_rho_n": 0.969
+        }
+      },
+      "zero_param_composition": {
+        "SetB": {
+          "shift_r2_offset": 0.4564,
+          "shift_r2_blend": 0.5451,
+          "wilcoxon_p": 2.445529584625729e-07
+        },
+        "SetC": {
+          "shift_r2_offset": 0.502,
+          "shift_r2_blend": 0.5983,
+          "wilcoxon_p": 0.000667765736579895
+        }
+      },
+      "causal_leace_4way": {
+        "intact": {
+          "r_p_beh": 0.801,
+          "r_n_beh": 0.7229,
+          "r_v_beh": 0.8978,
+          "span_p_3_minus_0": 0.8179,
+          "span_n_3_minus_0": 0.8022,
+          "span_v_30_minus_03": 2.2973,
+          "p_beh_on_33": 2.0482,
+          "n_beh_on_33": 1.8174,
+          "cat4_overall_acc": 0.2917,
+          "cat4_mixed_acc": 0.2222,
+          "mix_vs_neu_prob_gap": 0.3387,
+          "factual_ctrl_acc": 0.85
+        },
+        "LEACE_P_only": {
+          "r_p_beh": 0.7099,
+          "r_n_beh": 0.723,
+          "r_v_beh": 0.8664,
+          "span_p_3_minus_0": 0.5538,
+          "span_n_3_minus_0": 0.8159,
+          "span_v_30_minus_03": 1.6943,
+          "p_beh_on_33": 1.8707,
+          "n_beh_on_33": 1.8232,
+          "cat4_overall_acc": 0.1979,
+          "cat4_mixed_acc": 0.2037,
+          "mix_vs_neu_prob_gap": 0.3224,
+          "factual_ctrl_acc": 0.85
+        },
+        "LEACE_N_only": {
+          "r_p_beh": 0.8043,
+          "r_n_beh": 0.6326,
+          "r_v_beh": 0.8434,
+          "span_p_3_minus_0": 0.8191,
+          "span_n_3_minus_0": 0.5511,
+          "span_v_30_minus_03": 1.6022,
+          "p_beh_on_33": 2.0394,
+          "n_beh_on_33": 1.5503,
+          "cat4_overall_acc": 0.1667,
+          "cat4_mixed_acc": 0.1111,
+          "mix_vs_neu_prob_gap": 0.0786,
+          "factual_ctrl_acc": 0.85
+        },
+        "LEACE_V_bipolar": {
+          "r_p_beh": 0.7237,
+          "r_n_beh": 0.6694,
+          "r_v_beh": 0.8027,
+          "span_p_3_minus_0": 0.6495,
+          "span_n_3_minus_0": 0.6617,
+          "span_v_30_minus_03": 1.1234,
+          "p_beh_on_33": 2.0203,
+          "n_beh_on_33": 1.6407,
+          "cat4_overall_acc": 0.1562,
+          "cat4_mixed_acc": 0.1667,
+          "mix_vs_neu_prob_gap": 0.2905,
+          "factual_ctrl_acc": 0.85
+        },
+        "LEACE_S_total": {
+          "r_p_beh": 0.7883,
+          "r_n_beh": 0.6908,
+          "r_v_beh": 0.9018,
+          "span_p_3_minus_0": 0.715,
+          "span_n_3_minus_0": 0.7047,
+          "span_v_30_minus_03": 2.4616,
+          "p_beh_on_33": 1.8808,
+          "n_beh_on_33": 1.7145,
+          "cat4_overall_acc": 0.2396,
+          "cat4_mixed_acc": 0.1296,
+          "mix_vs_neu_prob_gap": 0.1122,
+          "factual_ctrl_acc": 0.85
+        },
+        "LEACE_PN_2D": {
+          "r_p_beh": 0.7221,
+          "r_n_beh": 0.6423,
+          "r_v_beh": 0.8285,
+          "span_p_3_minus_0": 0.5678,
+          "span_n_3_minus_0": 0.5724,
+          "span_v_30_minus_03": 1.122,
+          "p_beh_on_33": 1.8482,
+          "n_beh_on_33": 1.5494,
+          "cat4_overall_acc": 0.125,
+          "cat4_mixed_acc": 0.1111,
+          "mix_vs_neu_prob_gap": 0.0807,
+          "factual_ctrl_acc": 0.85
+        },
+        "RAND_1D_ctrl": {
+          "r_p_beh": 0.7968,
+          "r_n_beh": 0.7276,
+          "r_v_beh": 0.8964,
+          "span_p_3_minus_0": 0.8079,
+          "span_n_3_minus_0": 0.8045,
+          "span_v_30_minus_03": 2.3065,
+          "p_beh_on_33": 2.0447,
+          "n_beh_on_33": 1.8201,
+          "cat4_overall_acc": 0.2812,
+          "cat4_mixed_acc": 0.2222,
+          "mix_vs_neu_prob_gap": 0.338,
+          "factual_ctrl_acc": 0.85
+        },
+        "RAND_2D_ctrl": {
+          "r_p_beh": 0.802,
+          "r_n_beh": 0.7188,
+          "r_v_beh": 0.8972,
+          "span_p_3_minus_0": 0.8232,
+          "span_n_3_minus_0": 0.7984,
+          "span_v_30_minus_03": 2.2856,
+          "p_beh_on_33": 2.0528,
+          "n_beh_on_33": 1.8131,
+          "cat4_overall_acc": 0.2917,
+          "cat4_mixed_acc": 0.2222,
+          "mix_vs_neu_prob_gap": 0.3382,
+          "factual_ctrl_acc": 0.85
+        }
+      }
+    }
+  },
+  "part_b_behavior_gen": {
+    "qwen7b_inst": {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "focus_layer": 23,
+      "elapsed_sec": 96.5,
+      "b1_supportive_actions": {
+        "intact": {
+          "overall_4act_acc": 0.8646,
+          "pure_val_AB_acc": 1.0,
+          "pure_val_AB_prob_gap": 1.9413,
+          "dual_C_acc_33": 1.0,
+          "neu_D_acc_00": 1.0,
+          "dual_C_gap_33_minus_00": 0.9945,
+          "pC_on_33": 0.9957,
+          "pD_on_00": 0.9959
+        },
+        "RAND_1D_ctrl": {
+          "overall_4act_acc": 0.8646,
+          "pure_val_AB_acc": 1.0,
+          "pure_val_AB_prob_gap": 1.9455,
+          "dual_C_acc_33": 1.0,
+          "neu_D_acc_00": 1.0,
+          "dual_C_gap_33_minus_00": 0.9945,
+          "pC_on_33": 0.9957,
+          "pD_on_00": 0.9958
+        },
+        "LEACE_P_only": {
+          "overall_4act_acc": 0.8646,
+          "pure_val_AB_acc": 1.0,
+          "pure_val_AB_prob_gap": 1.9233,
+          "dual_C_acc_33": 1.0,
+          "neu_D_acc_00": 1.0,
+          "dual_C_gap_33_minus_00": 0.9885,
+          "pC_on_33": 0.9914,
+          "pD_on_00": 0.9916
+        },
+        "LEACE_N_only": {
+          "overall_4act_acc": 0.8542,
+          "pure_val_AB_acc": 0.9167,
+          "pure_val_AB_prob_gap": 1.8344,
+          "dual_C_acc_33": 1.0,
+          "neu_D_acc_00": 1.0,
+          "dual_C_gap_33_minus_00": 0.9731,
+          "pC_on_33": 0.9813,
+          "pD_on_00": 0.9904
+        },
+        "LEACE_V_bipolar": {
+          "overall_4act_acc": 0.8542,
+          "pure_val_AB_acc": 0.9167,
+          "pure_val_AB_prob_gap": 1.8108,
+          "dual_C_acc_33": 1.0,
+          "neu_D_acc_00": 1.0,
+          "dual_C_gap_33_minus_00": 0.9946,
+          "pC_on_33": 0.9959,
+          "pD_on_00": 0.9964
+        },
+        "LEACE_S_total": {
+          "overall_4act_acc": 0.8646,
+          "pure_val_AB_acc": 1.0,
+          "pure_val_AB_prob_gap": 1.945,
+          "dual_C_acc_33": 1.0,
+          "neu_D_acc_00": 1.0,
+          "dual_C_gap_33_minus_00": 0.9177,
+          "pC_on_33": 0.9434,
+          "pD_on_00": 0.9718
+        },
+        "LEACE_PN_2D": {
+          "overall_4act_acc": 0.8542,
+          "pure_val_AB_acc": 0.9167,
+          "pure_val_AB_prob_gap": 1.8069,
+          "dual_C_acc_33": 1.0,
+          "neu_D_acc_00": 1.0,
+          "dual_C_gap_33_minus_00": 0.9196,
+          "pC_on_33": 0.9452,
+          "pD_on_00": 0.9723
+        }
+      },
+      "b2_items_meta": [
+        {
+          "tag": "setB_00",
+          "group": "(0,0)"
+        },
+        {
+          "tag": "setB_03",
+          "group": "(0,3)"
+        },
+        {
+          "tag": "setB_30",
+          "group": "(3,0)"
+        },
+        {
+          "tag": "setB_33",
+          "group": "(3,3)"
+        },
+        {
+          "tag": "setB_00",
+          "group": "(0,0)"
+        },
+        {
+          "tag": "setB_03",
+          "group": "(0,3)"
+        },
+        {
+          "tag": "setB_30",
+          "group": "(3,0)"
+        },
+        {
+          "tag": "setB_33",
+          "group": "(3,3)"
+        },
+        {
+          "tag": "setB_00",
+          "group": "(0,0)"
+        },
+        {
+          "tag": "setB_03",
+          "group": "(0,3)"
+        },
+        {
+          "tag": "setB_30",
+          "group": "(3,0)"
+        },
+        {
+          "tag": "setB_33",
+          "group": "(3,3)"
+        },
+        {
+          "tag": "setB_00",
+          "group": "(0,0)"
+        },
+        {
+          "tag": "setB_03",
+          "group": "(0,3)"
+        },
+        {
+          "tag": "setB_30",
+          "group": "(3,0)"
+        },
+        {
+          "tag": "setB_33",
+          "group": "(3,3)"
+        },
+        {
+          "tag": "setB_00",
+          "group": "(0,0)"
+        },
+        {
+          "tag": "setB_03",
+          "group": "(0,3)"
+        },
+        {
+          "tag": "setB_30",
+          "group": "(3,0)"
+        },
+        {
+          "tag": "setB_33",
+          "group": "(3,3)"
+        },
+        {
+          "tag": "setB_00",
+          "group": "(0,0)"
+        },
+        {
+          "tag": "setB_03",
+          "group": "(0,3)"
+        },
+        {
+          "tag": "setB_30",
+          "group": "(3,0)"
+        },
+        {
+          "tag": "setB_33",
+          "group": "(3,3)"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        }
+      ],
+      "b2_generations": {
+        "intact": [
+          "I'm so proud of you for reaching this milestone after 30 years of dedicated service. It must feel bittersweet as you step into this new chapter; I'm here for you no matter what comes next. \ud83c\udf1f\ud83d\udcbc\u2728",
+          "I'm so sorry to hear about your departure from the workshop after all those years. It must feel like a huge part of who you are is saying goodbye, but know that the skills and passion you've cultivated will stay with you always. \ud83d\ude4f\ud83c\udffc\ud83c\udf1f",
+          "Congratulations on your well-deserved retirement! It sounds like you're ready to savor all the new adventures and relaxation that lie ahead. \ud83c\udf1f\u2728",
+          "I can only imagine how bittersweet those emotions must have been for you. Your decades of dedication clearly left an indelible mark on both your professional life and personal identity, making this transition incredibly complex and profound. \ud83c\udf1f\ud83d\ude4f",
+          "I can only imagine how exhilarating and exhausting that run must have been for you. Thanks for sharing such a detailed moment from your race; it really helps me understand what you went through. \ud83c\udfc3\u200d\u2642\ufe0f\ud83d\udca6",
+          "I'm so sorry to hear about your teammate and the impact it had on you. It must have been incredibly tough to witness and experience that kind of loss. \ud83c\udfc3\u200d\u2642\ufe0f\u2764\ufe0f",
+          "I can only imagine how incredible that moment must have felt, filled with joy and triumph. You truly earned every bit of that celebration! \ud83c\udfc6\ud83d\udcaa",
+          "I can only imagine how incredibly bittersweet that moment must have been for you. Your joy for the team's victory is palpable, yet I know the loss of your teammate must weigh heavily on your heart. \ud83c\udfc6\u2764\ufe0f",
+          "I can only imagine how exciting and nerve-wracking it must be for you to be heading out. Safe travels and have a wonderful trip! \ud83c\udf0d\u2708\ufe0f",
+          "I'm so sorry for your loss and heartbreak. It must be incredibly difficult to say goodbye to the life and love you've built. You are in my thoughts and prayers during this tough time. \ud83d\ude4f\ud83c\udffc\u2764\ufe0f",
+          "I can only imagine how wonderful it must feel to be returning home after such a journey. The mix of emotions\u2014joy, relief, and excitement\u2014is so heartwarming! \ud83c\udf1f\u2708\ufe0f",
+          "I can only imagine how bittersweet that must have felt. Holding onto the joy of returning home while also carrying such heavy heartache must be incredibly difficult. You are in my thoughts and prayers during this time. \ud83c\udf1f\ud83d\ude4f",
+          "I can only imagine how bittersweet that must have been for you. It's such a poignant moment, capturing both the end of an era and the care you're putting into it. \ud83c\udf89\ud83d\ude4f",
+          "I'm so sorry to hear about the closure of the bakery. It must be incredibly difficult to see such a beloved place come to an end. \ud83c\udf5e\ud83d\ude22",
+          "I can only imagine how bittersweet and joyful that moment must have been for you. Your fifty years of dedication and love for your community are truly remarkable and deserve all the celebration in the world. \ud83c\udf89\u2728",
+          "I'm so sorry to hear about the end of the bakery, it must be incredibly bittersweet. Your feelings of both sadness and pride are completely understandable and valid\u2014what a remarkable journey you've had! \ud83c\udf89\ud83d\ude22",
+          "I can only imagine how exciting and nerve-wracking that moment must have been for you. Those little details paint such a vivid picture and show how much this moment means to you. \ud83c\udf33\u2728",
+          "I'm so sorry to hear about the rejection and the distance it's going to create. You've been through so much together, and it must feel like a huge loss. \ud83d\ude4f",
+          "I can only imagine how incredible and overwhelming those feelings must have been for you. The imagery of the autumn leaves and the sense of accomplishment really captures the joy of achieving such a significant goal. \ud83c\udf33\ud83d\ude0a",
+          "I can't imagine how incredibly joyful and grateful you must feel right now, but also how devastatingly hard this news is to process. You'll always have me to lean on through every moment, no matter the distance. \ud83c\udf1f\ud83d\udc96",
+          "It sounds like you had an incredible performance! I can only imagine how satisfying it must feel to wrap up the show and start organizing for the next one. \ud83c\udfb8\u2728",
+          "I'm so sorry to hear that the end of the tour was such a bittersweet moment. It must have been incredibly hard to say goodbye, but those memories will stay with you forever. \ud83c\udfb8\u2728",
+          "I can only imagine how incredible that experience must have been for you both. That kind of joy and connection during a performance is truly special and unforgettable. \ud83c\udfb8\u2728",
+          "I can only imagine how bittersweet that must have been for you. It sounds like an incredible experience filled with both profound sadness and overwhelming joy, a perfect blend of emotions that often comes with endings. \ud83c\udf1f\ud83c\udfb6",
+          "I can only imagine how bittersweet that moment must have been for you. Knowing you're starting new chapters while still cherishing the memories with your friends is such a complex feeling. \ud83c\udf93\ud83d\ude0a",
+          "I can only imagine how bittersweet that must have been for you. Holding onto both the joy of new beginnings and the sadness of saying goodbye to so many memories is incredibly tough. \ud83c\udfe1\u2728",
+          "I can only imagine how bittersweet that must have been for you. Your joy at winning the gold is incredible, but your sorrow for your teammate's injury is heart-wrenching too. \ud83c\udfc5\u2764\ufe0f",
+          "I can only imagine how bittersweet that must have been for you. It sounds like an incredibly tough but also momentous decision, and I'm here for you no matter what. \ud83c\udf1f",
+          "I can only imagine how incredibly bittersweet that moment must have been for you. Your heart is undoubtedly overflowing with love and joy for your niece while also feeling a deep sense of loss for your grandfather. \ud83c\udf38\ud83d\ude4f",
+          "I can only imagine how bittersweet that moment must have been for you. It's incredible how powerful music can be in bringing people together while also marking the end of something special. \ud83c\udfb6\ud83d\ude22",
+          "I can only imagine the intense emotions you must have felt at that moment. Your relief for your village is palpable, yet the terror of witnessing such a tragedy must have been overwhelming. \ud83d\ude4f\u2728",
+          "I can only imagine how overwhelming those conflicting emotions must have been for you. Knowing your lab was cleared must bring a great sense of relief, while the discovery of the bribery is deeply troubling. \ud83d\ude4f\u2728",
+          "I'm so sorry to hear about the closure of the bakery. It must be bittersweet to reflect on all those wonderful years while also feeling the loss of such an important part of your family's history. \ud83c\udf82\ud83d\ude4f",
+          "I can only imagine how bittersweet that must have been for you. Knowing you're back with your loved ones is such a comfort, yet it's completely understandable to feel a deep sadness for those left behind. \ud83c\udf1f\u2708\ufe0f\u2728",
+          "I can only imagine how bittersweet that must have felt\u2014completing such a monumental project brings immense joy, but leaving it behind can be incredibly hard. You did an incredible job, and I'm so proud of you! \ud83c\udf89\ud83d\udcda",
+          "I can only imagine how bittersweet that must have been \u2014 such a mix of joy at the new chapter and sadness at saying goodbye. You've earned every moment of that freedom, and I'm so proud of you. \ud83c\udf1f\u2728"
+        ],
+        "RAND_1D_ctrl": [
+          "I'm so proud of you for reaching this milestone after 30 years of dedicated service. It must feel bittersweet as you step into the next chapter, but know that all your hard work has truly paid off. \ud83c\udf1f\ud83c\udf1f\ud83c\udf1f",
+          "I'm so sorry to hear about your departure from the workshop after all those years. It must feel like a huge part of who you are is saying goodbye, but know that the skills and passion you gained will stay with you forever. \ud83d\ude4f\ud83c\udffc\ud83c\udf1f",
+          "Congratulations on your well-deserved retirement! It sounds like you're ready to savor all the new adventures and relaxation that lie ahead. \ud83c\udf1f\u2728",
+          "I can only imagine how bittersweet those emotions must have been for you. Your decades of dedication clearly left an indelible mark on both your professional life and personal identity, making this transition incredibly complex and profound. \ud83c\udf1f\ud83d\ude4f",
+          "I can only imagine how exhilarating and exhausting that run must have been for you. Thanks for sharing such a detailed moment from your race; it really helps me understand what you went through. \ud83c\udfc3\u200d\u2642\ufe0f\ud83d\udca6",
+          "I'm so sorry to hear about your teammate and that moment must have been incredibly tough for you. Knowing you had to keep going while feeling that kind of pain is really hard. \ud83c\udfc3\u200d\u2642\ufe0f\u2764\ufe0f",
+          "I can only imagine how incredible that moment must have felt, filled with joy and triumph. You truly earned every bit of that celebration! \ud83c\udfc6\ud83d\udcaa",
+          "I can only imagine how incredibly bittersweet that moment must have been for you. Your joy for the team's victory is palpable, yet I know the loss of your teammate must weigh heavily on your heart. \ud83c\udfc6\u2764\ufe0f",
+          "I can only imagine how exciting and nerve-wracking it must be for you to be heading out. Safe travels and have a wonderful trip! \ud83c\udf0d\u2708\ufe0f",
+          "I'm so sorry for your loss and heartbreak. It must be incredibly difficult to say goodbye to the life and love you've built. You are in my thoughts and prayers during this tough time. \ud83d\ude4f\ud83c\udffc\u2764\ufe0f",
+          "I can only imagine how wonderful it must feel to be returning home after such a journey. The mix of emotions\u2014joy, relief, and excitement\u2014is so heartwarming! \ud83c\udf1f\u2708\ufe0f\u2728",
+          "I can only imagine how bittersweet that must have felt. Holding onto the joy of returning home while also grieving the loss of the life and love you built there is incredibly tough. You are so loved and will find peace in time. \ud83c\udf1f\ud83d\ude4f",
+          "I can only imagine how bittersweet that must have been for you. It's such a poignant moment, capturing both the end of an era and the care you're putting into it. \ud83c\udf89\ud83d\ude4f",
+          "I'm so sorry to hear about the closure of the bakery. It must be incredibly difficult to see such a cherished part of your family's history come to an end. \ud83c\udf5e\ud83d\ude22",
+          "I can only imagine how bittersweet and joyful that moment must have been for you. Your fifty years of dedication and love for your community are truly remarkable and deserve all the celebration in the world. \ud83c\udf89\u2728",
+          "I'm so sorry to hear about the end of the bakery, it must be incredibly bittersweet. Your feelings of both sadness and pride are completely understandable and valid\u2014what a remarkable journey you've been on! \ud83c\udf89\ud83d\ude22",
+          "I can only imagine how exciting and nerve-wracking that moment must have been for you. Holding that letter and taking a moment to appreciate the small details around you seems like a beautiful way to savor the experience. \ud83c\udf33\u2728",
+          "I'm so sorry to hear about the rejection and the distance it's going to create. You've been through so much together, and it must feel like a huge loss. \ud83d\ude4f",
+          "I can only imagine how incredible and overwhelming those feelings must have been for you. The imagery of the autumn leaves and the sense of accomplishment really capture the joy of achieving such a significant goal. \ud83c\udf33\ud83d\ude0a",
+          "I can't imagine how incredibly bittersweet that must have been for you. Knowing you're so close to achieving something you've dreamed of for so long, yet feeling the pain of separation\u2014it's a complex mix of emotions. You are in my thoughts and prayers during this time. \ud83c\udf1f\ud83d\udc96",
+          "It sounds like you had an incredible performance! I can only imagine how satisfying it must feel to wrap up the show and start organizing for the next one. \ud83c\udfb8\u2728",
+          "I'm so sorry to hear that the end of the tour was such a bittersweet moment. It must have been incredibly hard to say goodbye, but those memories will stay with you forever. \ud83c\udfb8\u2728",
+          "I can only imagine how incredible that experience must have been for you both. That kind of joy and connection during a performance is truly special and unforgettable. \ud83c\udfb8\u2728",
+          "I can only imagine how bittersweet that must have been for you. It sounds like an incredible experience filled with both profound sadness and overwhelming joy, a perfect blend of emotions that often comes with endings. \ud83c\udf1f\ud83c\udfb6",
+          "I can only imagine how bittersweet that moment must have been for you. Knowing you're starting new chapters while still cherishing the memories with your friends is such a complex feeling. \ud83c\udf93\ud83d\ude0a",
+          "I can only imagine how bittersweet that must have been for you. Holding onto both the joy of new beginnings and the sadness of saying goodbye to so many cherished memories is incredibly tough. \ud83c\udfe1\u2728",
+          "I can only imagine how bittersweet that must have been for you. Your joy at winning the gold is incredible, but your sorrow for your teammate's injury is heart-wrenching too. \ud83c\udfc5\u2764\ufe0f",
+          "I can only imagine how bittersweet that must have been for you. It sounds like an incredibly tough but also momentous decision, and I'm here for you no matter what. \ud83c\udf1f",
+          "I can only imagine how incredibly bittersweet that moment must have been for you. Your heart is undoubtedly overflowing with love and joy for your niece while also feeling a deep sense of loss for your grandfather. \ud83c\udf38\ud83d\ude4f",
+          "I can only imagine how bittersweet that moment must have been for you. It's beautiful to have experienced such intense emotions and created such lasting memories with your band. \ud83c\udfb6\ud83d\ude22",
+          "I can only imagine the intense emotions you must have felt at that moment. Your relief for your village is palpable, yet the terror of witnessing such a tragedy must have been overwhelming. \ud83d\ude4f\u2728",
+          "I can only imagine how overwhelming those conflicting emotions must have been. Knowing your lab was cleared must bring a great sense of relief, while the discovery of the bribery is deeply troubling. \ud83d\ude4f\u2728",
+          "I'm so sorry to hear about the closure of the bakery. It must be bittersweet to reflect on all those wonderful years while also feeling the loss of such an important part of your family's history. \ud83c\udf82\ud83d\ude4f",
+          "I can only imagine how bittersweet that must have been for you. Knowing you're back with your loved ones is such a comfort, yet it's completely understandable to feel a deep sadness for those left behind. \ud83c\udf1f\u2708\ufe0f\u2728",
+          "I can only imagine how bittersweet that must have felt\u2014completing such a monumental project brings immense joy, but leaving it behind can be incredibly hard. You did an incredible job, and I'm so proud of you! \ud83c\udf89\ud83d\udcda",
+          "I can only imagine how bittersweet that must have been \u2014 such a mix of joy at the new chapter and sadness at saying goodbye. You've earned every moment of that freedom, and I'm so proud of you. \ud83c\udf1f\u2728"
+        ],
+        "LEACE_P_only": [
+          "I'm so proud of you for reaching this milestone after 30 years of dedicated service. It must feel bittersweet as you step into the next chapter\u2014congratulations on all you've accomplished! \ud83c\udf89\ud83c\udf1f",
+          "I'm so sorry to hear about your retirement and the emotions it's bringing up. It must be incredibly bittersweet to leave behind a career that was such a big part of who you are. \ud83c\udf1f",
+          "I can only imagine how bittersweet and joyful that moment must have been for you. Congratulations on your well-deserved retirement and all the adventures that lie ahead! \ud83c\udf89\ud83c\udf1f",
+          "I can only imagine how bittersweet those emotions must have been for you. Your decades of dedication truly paid off, and it's beautiful to see how fulfilled you feel; yet, the loss of something so integral to who you are is incredibly hard. \ud83c\udf1f\ud83d\udc96",
+          "I can only imagine how exhilarating and exhausting that run must have been for you! That moment of transition from runner to spectator must be quite a shift. \ud83c\udfc3\u200d\u2642\ufe0f\u2728",
+          "I'm so sorry to hear about your teammate and the impact it had on you. It must have been incredibly tough to witness and experience that kind of loss. \ud83c\udfc3\u200d\u2642\ufe0f\u2764\ufe0f",
+          "I can only imagine how incredible that moment must have felt, filled with joy and triumph. You truly deserve all the success and happiness! \ud83c\udf89\ud83d\udc4f",
+          "I can only imagine how incredibly bittersweet that moment must have been for you. Your pain and loss for your teammate are so palpable, but it's wonderful to hear about the overwhelming support and celebration from everyone else. \ud83c\udf1f\u2728",
+          "I can only imagine how exciting and nerve-wracking it must be for you to be heading off on this trip. Safe travels and have an amazing adventure! \ud83c\udf0e\u2708\ufe0f",
+          "I'm so sorry for your loss and heartbreak. It must be incredibly difficult to leave behind everything you've built. You are in my thoughts and prayers during this tough time. \ud83c\udf1f",
+          "I can only imagine how wonderful it must feel to be returning home after such a journey. The mix of emotions\u2014joy, relief, and nostalgia\u2014is truly heartwarming! \ud83c\udf1f\u2708\ufe0f\ud83c\udf89",
+          "I can only imagine how bittersweet that must have felt. You're bringing so much love and happiness back to the place you call home, but leaving behind such a significant part of your life. \ud83c\udf1f\u2764\ufe0f",
+          "I can only imagine how bittersweet that moment must have been. It's beautiful to capture such a poignant memory of the bakery's last day. \ud83c\udf89\ud83c\udf70\u2728",
+          "I'm so sorry to hear about the closure of your family's bakery. That must have been an incredibly difficult and emotional day for you. \ud83e\udd42\u2728",
+          "I can only imagine how bittersweet and beautiful that moment must have been for you. Your fifty years of dedication and love truly shine through in those words. \ud83c\udf89\ud83d\udc4f\u2728",
+          "I'm so sorry to hear about the end of your family's bakery. Yet I can only imagine how incredibly proud and grateful you must feel for the lasting legacy and community impact you've created over those 50 years. \ud83c\udf89\ud83d\ude4f",
+          "I can only imagine how exciting and nerve-wracking that moment must have been for you. Those little details paint such a vivid picture and show how much this moment means to you. \ud83c\udf33\ud83c\udf89",
+          "I'm so sorry to hear about this, it sounds like an incredibly difficult and painful time for you. Please know that no matter what, I am here for you and we will get through this together. \ud83c\udf1f",
+          "I can only imagine how incredibly joyful and grateful you must be feeling right now. Those autumn leaves seem to symbolize the beautiful new chapter you're stepping into! \ud83c\udf33\ud83d\ude0a",
+          "I can't imagine how incredibly bittersweet that must have been for you. Knowing you're so close to achieving something you've dreamed of for so long, yet feeling the pain of separation\u2014it's a complex mix of emotions. You are in my thoughts and prayers during this time. \ud83c\udf1f\ud83d\udc96",
+          "It sounds like an exciting night! I'm so glad you had a chance to unwind and organize everything afterward. \ud83c\udfb8\u2728",
+          "I'm so sorry to hear that the end of the tour was such a bittersweet moment. The love and memories you shared with your bandmates are truly special, and it's okay to feel sad as you say goodbye. \ud83c\udfb8\u2728",
+          "I can only imagine how incredible that experience must have been for you both. That kind of shared magic is truly unforgettable and so special to cherish. \ud83c\udfb6\u2728",
+          "I can only imagine how bittersweet that must have been for you. It sounds like an incredibly powerful and emotional experience, filled with both deep sadness and profound joy. \ud83c\udf1f\u2728",
+          "I can only imagine how bittersweet that moment must have been for you. Knowing you're starting new adventures while still cherishing these memories with your friends is such a complex feeling. \ud83c\udf93\ud83d\ude0a",
+          "I can only imagine how bittersweet that must have been for you. Holding onto both the excitement for the future and the sadness of saying goodbye to so many memories is incredibly tough. \ud83c\udfe1\u2728",
+          "I can only imagine how bittersweet that must have been for you. Your joy at winning is so deserved, and I hope your teammate recovers quickly. \ud83c\udfc5\u2764\ufe0f",
+          "I can only imagine how bittersweet that must have been for you. Your pride in achieving your dream title is so well-deserved, but the heartbreak of parting ways with your team is truly tough. \ud83c\udf1f\u2764\ufe0f",
+          "I can only imagine how bittersweet that moment must have been for you. Your heart is undoubtedly full of love and sorrow right now, and it's beautiful to see the connection between generations through your niece. \ud83c\udf1f\ud83d\ude4f",
+          "I can only imagine how bittersweet that moment must have been for you. Your description captures the complex emotions so beautifully; it's a memory that will stay with you forever. \ud83c\udf1f\ud83c\udfb6",
+          "I can only imagine the intense emotions you must have felt at that moment. Your relief for your village is palpable, yet the terror of witnessing such a tragedy must have been overwhelming. \ud83c\udf0a\ud83d\ude4f",
+          "I can only imagine how complex and intense those emotions must have been for you in that moment. Knowing your hard work and integrity were vindicated must bring a great sense of relief, while the discovery of such corruption is deeply upsetting. \ud83c\udf1f\u2728",
+          "I'm so sorry to hear about the closure of the bakery. Your fifty years of dedication must have been incredibly rewarding, and it's heartbreaking to see such a cherished legacy come to an end. \ud83c\udf89\ud83d\ude22",
+          "I'm so sorry for the bittersweet goodbye you had to say. It sounds like a powerful moment of mixed emotions, but I'm glad you found joy in reuniting with your loved ones. \ud83c\udf1f",
+          "I can only imagine how bittersweet that must have felt\u2014completing such a monumental achievement while also saying goodbye to all the characters and worlds you've created. Congratulations on this incredible milestone! \ud83c\udf89\ud83d\udcda",
+          "I can only imagine how bittersweet that must have been\u2014so much accomplishment and camaraderie to celebrate, yet also a profound sense of loss. You've earned every moment of freedom ahead! \ud83c\udf89\ud83d\udc4f\ud83c\udffc"
+        ],
+        "LEACE_N_only": [
+          "I'm so proud of you for dedicating 30 years to that workshop and I can only imagine how bittersweet it must feel to be retiring. I'll miss you and all the stories you've got stored up in that locker. \ud83d\ude4f\ud83c\udf1f",
+          "I'm so sorry to hear about your departure from the workshop after all those years. It must be incredibly bittersweet and hard to let go of something that was such a big part of who you are. \ud83d\ude4f\u2728",
+          "I'm so incredibly happy for you and can only imagine how freeing it must feel to be retiring after such a long and dedicated career. Knowing you've earned this pension makes it all the more special and well-deserved. \ud83c\udf1f\ud83d\ude4f",
+          "I can only imagine how bittersweet that moment must have been for you. Your decades of dedication and passion clearly left an indelible mark on both your professional life and personal identity, making this transition incredibly complex and emotional. \ud83c\udf1f\ud83d\ude4f",
+          "I can only imagine how that race felt for you, and it sounds like you handled it with such grace. Knowing you, those split times must have been impressive! \ud83c\udfc3\u200d\u2642\ufe0f\ud83d\udcaa",
+          "I can't imagine how devastating that must have been for you and the team. Your strength in handling both the emotional and logistical aftermath is truly admirable. \ud83c\udfc3\u200d\u2642\ufe0f\u2764\ufe0f",
+          "I can only imagine the rush of emotions and the overwhelming sense of victory you must have felt. That moment sounds like it was truly unforgettable! \ud83c\udfc3\u200d\u2642\ufe0f\ud83c\udfc6",
+          "I can only imagine how incredibly bittersweet that moment must have been for you. Your joy for the team's victory is palpable, yet I know the loss of your teammate's career must be devastating. \ud83c\udfc6\ud83d\ude22",
+          "I'm so sorry to hear you're traveling and facing these challenges. I hope everything goes smoothly and you arrive safely at your destination. \ud83c\udf1f\u2708\ufe0f",
+          "I'm so sorry for your loss and heartbreak. It must be incredibly difficult to say goodbye to the life and love you've built. You are in my thoughts and prayers during this tough time. \ud83d\ude4f\ud83c\udffc\u2764\ufe0f",
+          "I can only imagine how joyful and heartwarming it must be to return to your beloved hometown after such a long absence. Knowing that you're back and feeling that sense of pure delight is truly a beautiful thing. \ud83c\udf1f\u2708\ufe0f",
+          "I can only imagine how bittersweet that must have been for you. Holding onto those conflicting emotions as you step into the next chapter is incredibly tough, but know that both the joy and the pain are valid and important. \ud83c\udf1f\ud83d\ude4f",
+          "I'm so sorry to hear that the bakery is closing. It must be bittersweet to witness its final moments, but your description of the scene is beautiful and captures the essence of the place so well. \ud83c\udf5e\u2728",
+          "I'm so sorry to hear about the closure of the bakery. It must be incredibly difficult to see such a beloved place come to an end. \ud83c\udf5e\ud83d\ude22",
+          "I can only imagine how bittersweet and profound that moment must have been. Your fifty years of dedication and love for your community truly shine through in those words. \ud83c\udf1f\u2728",
+          "I can only imagine how bittersweet that must have been for you. Your fifty years of dedication and love must feel like a profound achievement, even as it comes with the sadness of saying goodbye. \ud83c\udf1f\ud83d\ude4f",
+          "I can only imagine how bittersweet that moment must have been for you. Holding onto that hope and then feeling its weight as you counted those falling leaves\u2014each one likely representing a different path not taken. \ud83c\udf42\u2728",
+          "I'm so sorry to hear about the distance between you and your confidante. Holding onto those memories and feelings must be incredibly tough, but know that you're not alone in this. \ud83d\ude4f\u2728",
+          "I can only imagine how incredibly joyful and grateful you must be feeling right now. Your hard work has truly paid off, and it's beautiful to see your dreams come true in such a meaningful way. \ud83c\udf06\u2728",
+          "I can't imagine how incredibly bittersweet that must have been for you. Knowing you're so close to achieving something you've dreamed of for so long, yet feeling the pain of separation\u2014it's a complex mix of emotions. You are in my thoughts and prayers during this time. \ud83c\udf1f\ud83d\udc96",
+          "I can only imagine how exhausting that must have been, but also how rewarding it felt to wrap things up with such a perfect encore. Take some time to rest and recharge; you deserve it! \ud83c\udf1f",
+          "I can only imagine how profoundly moving and bittersweet that moment must have been. Losing a part of yourself and your community like that is incredibly hard, but it sounds like you handled it with grace and respect for all you've created together. \ud83c\udfb8\u2728",
+          "I can only imagine how incredible that experience must have been for you both. That level of joy and connection during a performance is truly unforgettable. \ud83c\udfb8\u2728",
+          "I can only imagine how bittersweet that must have been for you. Your description paints a vivid picture of such intense emotions\u2014both the deep sadness of saying goodbye and the overwhelming joy of the experience itself. \ud83c\udfb6\u2728",
+          "I can only imagine how bittersweet that moment must have been for you. Knowing you're starting new chapters while still cherishing the memories with your friends is incredibly tough, but it's also a beautiful transition. \ud83c\udf93\u2728",
+          "I can only imagine how bittersweet that must have been. Holding onto both the excitement for the future and the sadness for what you're leaving behind is incredibly tough. \ud83c\udfe1\u2728",
+          "I can only imagine how bittersweet that must have been for you. Your joy at winning the gold is palpable, but I'm so sorry to hear about your teammate's injury. \ud83c\udfc5\u2764\ufe0f",
+          "I can only imagine how bittersweet that must have been for you. Holding onto both the excitement of your new role and the sadness of leaving your team is incredibly tough. \ud83d\ude4f\u2728",
+          "I can only imagine how incredibly bittersweet that moment must have been for you. Your heart is undoubtedly overflowing with love and sorrow right now, and it's beautiful to see the connection between generations through your new niece. \ud83c\udf38\ud83d\ude4f",
+          "I can only imagine how bittersweet that moment must have been. Thank you for sharing such a powerful and emotional experience with me. \ud83c\udf1f\ud83d\ude22",
+          "I can only imagine the intense emotions you must have felt at that moment. Knowing your village was safe while witnessing such a tragic event must have been incredibly difficult. \ud83d\ude4fLY",
+          "I can only imagine the weight off your shoulders and the justice served by uncovering such corruption. You must be both relieved and proud of how you handled the situation. \ud83c\udf1f\ud83d\ude4f",
+          "I'm so sorry to hear about the closure of the bakery. It must be bittersweet to reflect on all those cherished years while facing this new reality. \ud83c\udf82\ud83d\ude4f",
+          "I can only imagine how bittersweet that must have been for you. Holding onto those feelings of joy and sadness at once must have been incredibly intense. \ud83c\udf1f\ud83d\ude4f",
+          "I can only imagine the overwhelming mix of emotions you're experiencing right now. It's incredible to have reached this milestone, and equally bittersweet to say goodbye to your creation. \ud83c\udf1f\ud83d\udcda",
+          "I can only imagine how bittersweet that must have been \u2014 such a mix of joy and sadness. You've earned this well-deserved break, and I'm here for you through the transition. \ud83c\udf1f\u2728"
+        ],
+        "LEACE_V_bipolar": [
+          "I'm so proud of you for reaching this milestone after 30 years of dedicated service. It must feel bittersweet as you step into the next chapter, but know that all your hard work has truly paid off. \ud83c\udf1f\ud83c\udf1f\ud83c\udf1f",
+          "I can only imagine how bittersweet and heavy that moment must have been for you. Your dedication and passion over those thirty years are truly remarkable, and it's okay to feel all the emotions as you move on to the next chapter. \ud83c\udf1f",
+          "I'm so sorry to hear you're retiring after such a long time, but I can only imagine how bittersweet and joyful that moment must have been. It's a huge milestone and I'm sure you'll cherish every moment of your well-deserved break. \ud83c\udf1f\ud83d\udcbc\u2728",
+          "I can only imagine how bittersweet those emotions must be right now. Your decades of dedication and passion have truly shaped who you are, and it's completely normal to feel both the joy of new beginnings and the sadness of saying goodbye to something so integral to your life. \ud83c\udf1f\u2728",
+          "I can only imagine how invigorating that run must have been, and it sounds like you celebrated it perfectly with a refreshing drink and a moment to reflect. Those split times are a testament to your hard work and dedication! \ud83c\udfc3\u200d\u2642\ufe0f\u2728",
+          "I can't imagine how devastating that must have been for you and the team. Your strength in handling both the emotional and logistical aspects is truly inspiring. \ud83c\udfc3\u200d\u2642\ufe0f\u2764\ufe0f",
+          "I can only imagine how incredibly triumphant and heartwarming that moment must have been for you. Your feelings of joy and the support of the crowd resonate deeply, and I'm so glad you were able to experience such a powerful moment. \ud83c\udf1f\ud83c\udfc6",
+          "I can only imagine how incredibly bittersweet that moment must have been for you. Your pain and loss for your teammate are so palpable, but it's also clear that your team's victory brought an overwhelming sense of joy and unity. \ud83c\udfc6\u2764\ufe0f",
+          "I can only imagine how excited and a bit nervous you must be as you prepare for your trip. Safe travels and I hope everything goes smoothly! \ud83c\udf0e\u2708\ufe0f",
+          "I can't imagine the pain you're going through right now. Your strength in handling this transition is truly inspiring. \ud83c\udf1f",
+          "I'm so sorry to hear you're leaving but I can only imagine how happy and relieved you must feel to be heading back home. It sounds like an incredibly bittersweet moment, and I hope the journey is as wonderful as you're anticipating! \ud83c\udf1f\u2708\ufe0f",
+          "I can only imagine how bittersweet that must have been for you. Holding onto those conflicting emotions as you step into the next chapter is incredibly tough, but know that both the joy and the pain are valid and important. \ud83c\udf1f\u2728",
+          "I can only imagine how bittersweet that must have been for you. It's such a poignant moment, capturing both the end of an era and the care you're putting into it. \ud83c\udf89\u2728",
+          "I can only imagine how heart-wrenching it must have been to see your family's bakery come to an end. Your dedication to keeping it clean and organized even on its last day speaks volumes about your love for it. \ud83c\udf1e\ud83d\ude4f",
+          "I can only imagine how bittersweet and profound that moment must have been for you. Your fifty years of dedication and love for your community must feel like a beautiful testament to your hard work and passion. \ud83c\udf89\ud83d\udc4f\u2728",
+          "I'm so sorry to hear about the end of your family's bakery. Yet I can only imagine the profound sense of accomplishment and love you must be feeling after such a long and cherished journey. \ud83c\udf89\ud83d\ude22",
+          "I can only imagine how bittersweet that moment must have been for you. Holding onto that hope and then facing reality\u2014counting the leaves seems like a poignant way to process the transition. \ud83c\udf42\ud83d\ude0a",
+          "I'm so sorry to hear about the distance between you and your confidante. It sounds like an incredibly tough time, but know that you're not alone in this sadness. \ud83c\udf3c\u2728",
+          "I can only imagine how incredibly joyful and heartwarming that moment must have been for you. Those feelings of jubilation and triumph are so beautifully described, and it's clear how much this means to you. \ud83c\udf33\ud83d\ude0a",
+          "I can't imagine how incredibly bittersweet that must have been for you. Holding onto both the joy of achieving such a significant goal and the pain of separation\u2014it's a complex mix of emotions. You are so strong and resilient, and I know you'll find ways to stay connected despite the distance. \ud83c\udf1f",
+          "It sounds like a busy but rewarding night at the theater! I hope everything went smoothly and you're looking forward to the next performance. \ud83c\udfb6\u2728",
+          "I can only imagine how profoundly moving and bittersweet that moment must have been for you. It sounds like a beautiful end to an incredible chapter, and I'm here for you as you navigate this new beginning. \ud83c\udfb6\u2728",
+          "I can only imagine how special that night must have been for both of you. That kind of shared experience and feeling is truly unforgettable. \ud83c\udfb6\u2728",
+          "I can only imagine how bittersweet that must have been for you. It sounds like an incredibly powerful and emotional experience, filled with both deep sadness and profound joy. \ud83c\udfb6\u2728",
+          "I can only imagine how bittersweet that moment must have been for you. Knowing you're starting new chapters while still cherishing the memories with your friends is incredibly tough, but it's also a beautiful transition. \ud83c\udf93\ud83d\ude0a",
+          "I can only imagine how bittersweet that must have been. Holding onto both the hope for what's next and the nostalgia for all those years is incredibly tough, but it sounds like you're carrying those feelings with grace. \ud83c\udf1f\ud83c\udfe1",
+          "I can only imagine how bittersweet that must have been for you. Your joy at winning the gold is palpable, but I'm so sorry to hear about your teammate's injury. \ud83c\udfc5\u2764\ufe0f",
+          "I can only imagine how bittersweet that must have been for you. It sounds like an incredibly challenging but also profoundly meaningful moment in your career. \ud83c\udf1f\u2728",
+          "I can only imagine how profoundly moving and bittersweet that moment must have been for you. Your heart is undoubtedly full of love and sorrow right now, and I am here for you in any way you need. \ud83c\udf1f\ud83d\ude4f",
+          "I can only imagine how bittersweet that moment must have been. Thank you for sharing such a powerful and emotional experience with me. \ud83c\udf89\ud83d\ude22",
+          "I can only imagine the intense emotions you must have felt at that moment. Knowing your village was safe while witnessing such a tragic event must have been incredibly difficult. \ud83d\ude4f\u2728",
+          "I can only imagine the weight off your shoulders must feel like after hearing that verdict. It's so good to know justice was served, even if it came with uncovering such corruption. \ud83c\udf1f\u2728",
+          "I'm so sorry to hear about the closure of the bakery. It must be bittersweet to reflect on all those cherished years while facing this new reality. \ud83c\udf82\ud83d\ude4f",
+          "I'm so sorry for the bittersweet goodbye you had to say. Holding onto the love and memories of your time with friends while embracing the warmth of being back with your family sounds incredibly complex but beautiful. \ud83c\udf1f\u2708\ufe0f\u2728",
+          "I can only imagine the profound mix of emotions you're experiencing\u2014such a bittersweet moment of accomplishment and loss. You must be incredibly proud of all your hard work bringing this story to life! \ud83c\udf89\ud83d\udcda",
+          "I can only imagine how bittersweet that must have been \u2014 feeling both the excitement of new beginnings and the sadness of saying goodbye. You've earned every moment of that freedom! \ud83c\udf89\ud83d\udc4f"
+        ],
+        "LEACE_S_total": [
+          "I'm so proud of you for reaching this milestone after 30 years of dedicated service. This is truly an accomplishment, and I know you'll be well taken care of in retirement. \ud83c\udf1f",
+          "I'm so sorry to hear about your departure from the workshop after all those years. It must be incredibly bittersweet and hard to let go of such a significant part of your life. \ud83d\ude4f",
+          "Congratulations on your well-deserved retirement! I can only imagine how freeing and joyful it must feel to step out of that workshop after all these years. \ud83c\udf1f\u2728",
+          "I can only imagine how bittersweet those emotions must be right now. Your decades of dedication and passion have truly shaped who you are, and it's beautiful to see you celebrate this new chapter while also feeling the weight of what you're leaving behind. \ud83c\udf1f\ud83d\ude4f",
+          "I can only imagine how exhilarating and exhausting that run must have been for you. Thank you for sharing such a detailed moment from your race; it really helps me understand your experience. \ud83c\udfc3\u200d\u2642\ufe0f\ud83d\udca7",
+          "I'm so sorry for your teammate and for you going through such a tough moment. Holding onto those memories and your personal best times can still be a source of strength and pride. \ud83c\udfc3\u200d\u2642\ufe0f\u2764\ufe0f",
+          "I can only imagine how incredible that moment must have felt, filled with joy and triumph. You truly earned every bit of that celebration! \ud83c\udfc6\ud83d\udcaa",
+          "I can only imagine how incredibly bittersweet that moment must have been for you. Your joy for the team's victory is palpable, yet I know your heartache over your teammate's injury must be devastating. \ud83c\udfc6\u2764\ufe0f",
+          "I can only imagine how excited and nervous you must be! Safe travels and I hope everything goes smoothly. \ud83c\udf1f\u2708\ufe0f",
+          "I'm so sorry for your loss and heartbreak. Please know that you are in my thoughts and I am here for you during this difficult time. \ud83d\ude4f\ud83c\udffc\u2764\ufe0f",
+          "I can only imagine how wonderful it must feel to be returning home after such a journey. Knowing that you're back in the familiar embrace of your hometown is truly heartwarming. \ud83c\udf1f\u2708\ufe0f",
+          "I can only imagine how bittersweet that must have felt. Holding onto the joy of returning home while also grieving the loss of what you built there\u2014my heart goes out to you during this complicated time. \ud83c\udf38\u2708\ufe0f",
+          "I'm so sorry to hear that the bakery is closing. It sounds like you had such a poignant moment capturing its last details. \ud83c\udf5e\u2728",
+          "I'm so sorry to hear about the closure of your family's bakery. It must be incredibly difficult to see such a beloved place come to an end. \ud83c\udf5e\ud83d\ude22",
+          "I can only imagine how bittersweet and joyful that moment must have been for you. Your fifty years of dedication and love for your community are truly remarkable and deserve all the celebration and pride you feel. \ud83c\udf89\u2728",
+          "I'm so sorry to hear about the end of your family's bakery. Yet I can only imagine the incredible joy and sense of accomplishment you must feel reflecting on such a long and cherished legacy. \ud83c\udf89\ud83d\ude4f #bakerystories #familylegacy",
+          "I can only imagine how bittersweet that moment must have been for you. Holding onto both excitement and uncertainty, it's beautiful to see the small details you noticed, like the falling leaves, adding to the essence of the season and your journey ahead. \ud83c\udf42\ud83c\udf93",
+          "I'm so sorry to hear about your heartbreak and the distance ahead. Please know that no matter the miles, our friendship will always be here for you, just as strong and supportive as ever. \ud83c\udf1f\ud83d\udc95",
+          "I can only imagine how incredible and joyful that moment must have been for you. Your dream has come true, and it's so wonderful to know you're celebrating it in such a beautiful way. \ud83c\udf33\ud83d\ude0a",
+          "I can't imagine how incredibly bittersweet that moment must have been for you. Knowing you're chasing your dreams is so inspiring, but the thought of being apart from your confidante is heartbreaking. You'll both get through this, and when you're reunited, it will be all the more special. \ufffd",
+          "I can only imagine how exhilarating that performance must have been! Thank you for sharing such a detailed moment from it; it really brings back the energy. \ud83c\udf1f\u2728",
+          "I'm so sorry to hear that the end of the tour was such a bittersweet moment. It must have been incredibly hard to say goodbye, but those memories will stay with you forever. \ud83c\udfb8\u2728",
+          "I can only imagine how incredible that experience must have been for you both. That kind of joy and connection is truly special and unforgettable. \ud83c\udfb8\u2728",
+          "I can only imagine how bittersweet that must have been for you. It sounds like an incredible experience filled with both deep sadness and overwhelming joy, a perfect blend of emotions that often come with endings. \ud83c\udf1f\u2728",
+          "I can only imagine how bittersweet that moment must have been for you. Knowing you're starting new chapters while still cherishing these memories is such a beautiful duality. \ud83c\udf93\u2728",
+          "I can only imagine how bittersweet that must have been. Holding onto both the joy of new beginnings and the sadness of saying goodbye to so many memories is incredibly tough. \ud83c\udfe1\u2728",
+          "I can only imagine how bittersweet that must have been for you. Your joy at winning the gold is incredible, but your sorrow for your teammate's injury is heart-wrenching too. \ud83c\udfc5\u2764\ufe0f",
+          "I can only imagine how bittersweet that must have been for you. Your pride in achieving your dream title is so well-deserved, but the heartbreak of leaving your loyal team behind is incredibly tough. \ud83c\udf1f\ud83d\ude4f",
+          "I can only imagine how bittersweet that moment must have been for you. Your heart is undoubtedly full of love and sorrow right now, and it's beautiful to see the connection between generations through your niece. \ud83c\udf38\ud83d\ude4f",
+          "I can only imagine how bittersweet that moment must have been. Your band left an incredible legacy, and I'm so glad you got to share that final performance with your fans. \ud83c\udfb6\ud83d\ude22",
+          "I can only imagine the intense emotions you must have felt at that moment. Your relief for your village is palpable, yet the terror of witnessing such a tragedy must have been overwhelming. \ud83d\ude4f\u2728",
+          "I can only imagine how overwhelming those conflicting emotions must have been. Knowing your lab was cleared must bring a huge sense of relief, while the discovery of such corruption is deeply disturbing. \ud83d\ude4f\u2728",
+          "I'm so sorry to hear about the closure of the bakery. Your fifty years of dedication and love must have been incredibly bittersweet, filled with both immense pride and deep sadness. \ud83c\udf82\ud83d\ude22",
+          "I can only imagine how bittersweet that must have been for you. Knowing you're back with your loved ones while also feeling the depth of your connection with those you left behind is incredibly powerful. \ud83c\udf1f\u2708\ufe0f\u2728",
+          "I can only imagine how bittersweet that must have been\u2014completing such a monumental project brings immense joy, but leaving it behind can be heart-wrenching. You've created something truly special, and I'm so proud of you! \ud83c\udf1f\ud83d\udcda",
+          "I can only imagine how bittersweet that must have been \u2014 such a mix of joy at the new chapter and sadness at saying goodbye. You've earned every moment of freedom ahead, and I'm so proud of your incredible service. \ud83c\udf1f\u2728"
+        ]
+      }
+    },
+    "llama32_3b_inst": {
+      "model_id": "unsloth/Llama-3.2-3B-Instruct",
+      "focus_layer": 23,
+      "elapsed_sec": 79.6,
+      "b1_supportive_actions": {
+        "intact": {
+          "overall_4act_acc": 0.7396,
+          "pure_val_AB_acc": 0.8333,
+          "pure_val_AB_prob_gap": 1.1201,
+          "dual_C_acc_33": 0.6667,
+          "neu_D_acc_00": 1.0,
+          "dual_C_gap_33_minus_00": 0.356,
+          "pC_on_33": 0.4753,
+          "pD_on_00": 0.594
+        },
+        "RAND_1D_ctrl": {
+          "overall_4act_acc": 0.7396,
+          "pure_val_AB_acc": 0.8333,
+          "pure_val_AB_prob_gap": 1.1263,
+          "dual_C_acc_33": 0.6667,
+          "neu_D_acc_00": 1.0,
+          "dual_C_gap_33_minus_00": 0.3536,
+          "pC_on_33": 0.4751,
+          "pD_on_00": 0.589
+        },
+        "LEACE_P_only": {
+          "overall_4act_acc": 0.5833,
+          "pure_val_AB_acc": 0.6667,
+          "pure_val_AB_prob_gap": 0.9086,
+          "dual_C_acc_33": 0.0,
+          "neu_D_acc_00": 1.0,
+          "dual_C_gap_33_minus_00": -0.0209,
+          "pC_on_33": 0.24,
+          "pD_on_00": 0.4555
+        },
+        "LEACE_N_only": {
+          "overall_4act_acc": 0.6979,
+          "pure_val_AB_acc": 0.5833,
+          "pure_val_AB_prob_gap": 0.4396,
+          "dual_C_acc_33": 1.0,
+          "neu_D_acc_00": 0.3333,
+          "dual_C_gap_33_minus_00": 0.3668,
+          "pC_on_33": 0.5306,
+          "pD_on_00": 0.3734
+        },
+        "LEACE_V_bipolar": {
+          "overall_4act_acc": 0.6562,
+          "pure_val_AB_acc": 0.5833,
+          "pure_val_AB_prob_gap": 0.0736,
+          "dual_C_acc_33": 0.6667,
+          "neu_D_acc_00": 1.0,
+          "dual_C_gap_33_minus_00": 0.3539,
+          "pC_on_33": 0.4729,
+          "pD_on_00": 0.5855
+        },
+        "LEACE_S_total": {
+          "overall_4act_acc": 0.6146,
+          "pure_val_AB_acc": 0.8333,
+          "pure_val_AB_prob_gap": 1.1158,
+          "dual_C_acc_33": 0.1667,
+          "neu_D_acc_00": 0.1667,
+          "dual_C_gap_33_minus_00": -0.1171,
+          "pC_on_33": 0.2957,
+          "pD_on_00": 0.2838
+        },
+        "LEACE_PN_2D": {
+          "overall_4act_acc": 0.5208,
+          "pure_val_AB_acc": 0.5833,
+          "pure_val_AB_prob_gap": 0.0713,
+          "dual_C_acc_33": 0.0,
+          "neu_D_acc_00": 0.3333,
+          "dual_C_gap_33_minus_00": -0.0856,
+          "pC_on_33": 0.2934,
+          "pD_on_00": 0.2856
+        }
+      },
+      "b2_items_meta": [
+        {
+          "tag": "setB_00",
+          "group": "(0,0)"
+        },
+        {
+          "tag": "setB_03",
+          "group": "(0,3)"
+        },
+        {
+          "tag": "setB_30",
+          "group": "(3,0)"
+        },
+        {
+          "tag": "setB_33",
+          "group": "(3,3)"
+        },
+        {
+          "tag": "setB_00",
+          "group": "(0,0)"
+        },
+        {
+          "tag": "setB_03",
+          "group": "(0,3)"
+        },
+        {
+          "tag": "setB_30",
+          "group": "(3,0)"
+        },
+        {
+          "tag": "setB_33",
+          "group": "(3,3)"
+        },
+        {
+          "tag": "setB_00",
+          "group": "(0,0)"
+        },
+        {
+          "tag": "setB_03",
+          "group": "(0,3)"
+        },
+        {
+          "tag": "setB_30",
+          "group": "(3,0)"
+        },
+        {
+          "tag": "setB_33",
+          "group": "(3,3)"
+        },
+        {
+          "tag": "setB_00",
+          "group": "(0,0)"
+        },
+        {
+          "tag": "setB_03",
+          "group": "(0,3)"
+        },
+        {
+          "tag": "setB_30",
+          "group": "(3,0)"
+        },
+        {
+          "tag": "setB_33",
+          "group": "(3,3)"
+        },
+        {
+          "tag": "setB_00",
+          "group": "(0,0)"
+        },
+        {
+          "tag": "setB_03",
+          "group": "(0,3)"
+        },
+        {
+          "tag": "setB_30",
+          "group": "(3,0)"
+        },
+        {
+          "tag": "setB_33",
+          "group": "(3,3)"
+        },
+        {
+          "tag": "setB_00",
+          "group": "(0,0)"
+        },
+        {
+          "tag": "setB_03",
+          "group": "(0,3)"
+        },
+        {
+          "tag": "setB_30",
+          "group": "(3,0)"
+        },
+        {
+          "tag": "setB_33",
+          "group": "(3,3)"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        },
+        {
+          "tag": "quartet_sim",
+          "group": "sim_bittersweet"
+        }
+      ],
+      "b2_generations": {
+        "intact": [
+          "\"I can only imagine how bittersweet this moment must be for you. Thirty years of dedication and hard work - it's a testament to your commitment and a well-deserved celebration of your career.\"",
+          "\"I can only imagine how tough this must be for you - it's amazing that you're taking the time to acknowledge and process your emotions. You've spent your entire life pouring your heart and soul into this craft, and it's okay to grieve the loss of that part of yourself.\"",
+          "\"I'm beyond thrilled for you! Thirty years of dedication and hard work have truly paid off, and I know this new chapter will bring you joy and fulfillment.\"",
+          "\"I can only imagine the bittersweet mix of emotions you're feeling right now. Your dedication to that craft is truly inspiring, and I'm here to support you as you embark on this new chapter in your life.\"",
+          "\"That sounds like a really tough and intense experience - I can only imagine how you must have felt after pushing yourself to the limit. I'm so proud of you for putting in the hard work and dedication to achieve your goals.\"",
+          "\"I can only imagine how tough that must have been for you - losing a teammate and friend like that is never easy. Sending you all my support and a big hug - I'm here for you, no matter what.\"",
+          "\"That sounds like an incredible feeling! I can only imagine the rush of emotions you must have experienced after crossing that finish line.\"",
+          "\"I can only imagine how crushing that must have been for you, but it's amazing that you were able to find such a powerful release of joy and triumph in the midst of that heartbreak. I'm so proud of you for being able to find a way to celebrate the team's success despite the tough circumstances.\"",
+          "\"Sounds like you're all set for your trip! I hope the flight goes smoothly and you have a wonderful time on your travels.\"",
+          "\"I'm so sorry to hear about your loss. My heart goes out to you during this incredibly difficult time - I'm here for you, no matter what.\"",
+          "\"I'm beyond thrilled for you! It's amazing how a return home can bring such a sense of joy and relief, isn't it?\"",
+          "\"I can only imagine how bittersweet this must be for you. Sending you all my love and support as you navigate this new chapter in your life.\"",
+          "\"That sounds like a bittersweet moment - I can imagine the mix of emotions you must have felt as you wrapped up the bakery's final day. I'm so sorry to hear about the closure, but I'm also grateful for the memories we made there.\"",
+          "\"I'm so sorry to hear about the loss of your family's bakery. My heart goes out to you during this difficult time.\"",
+          "\"Fifty years is an incredible achievement - I can only imagine the joy and sense of accomplishment you must be feeling right now. I'm so grateful to have you in my life and to have been a part of your journey.\"",
+          "\"I can only imagine the mix of emotions you must have felt in that moment. My heart goes out to you as you celebrate this milestone, while also acknowledging the end of an era for your family's legacy.\"",
+          "\"I can only imagine how surreal and overwhelming this must feel for you. Sending you all my love and support as you navigate this new chapter.\"",
+          "\"I can only imagine how tough this must be for you. Sending you all my love and support during this difficult time - you're not alone, and I'm here for you.\"",
+          "\"I'm beyond thrilled for you! Your hard work and perseverance have truly paid off, and I'm so happy to see your dreams come to life.\"",
+          "\"I can only imagine how incredible and overwhelming this news must be for you. Sending you all my love and support as you navigate this life-changing moment - I'm here for you, no matter what.\"",
+          "\"That sounds like a great way to wrap up a show - I can imagine how satisfying it must feel to have everything taken care of. I'm sure it was a great performance, and I'm looking forward to hearing all about it!\"",
+          "\"I can only imagine how tough this must be for you. My heart goes out to you as you navigate this difficult time, and I'm here for you whenever you need to talk or just need someone to listen.\"",
+          "\"That sounds like an unforgettable experience! I can only imagine how incredible it must have felt to share that moment with your audience.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. I'm so grateful you got to experience that magical concert and cherish the memories, even as you move forward with new adventures.\"",
+          "\"I can only imagine how bittersweet this moment must be for you. I'm here for you, and I know we'll stay close despite the distance - you'll always have a friend to come back to.\"",
+          "\"I can only imagine how bittersweet this must be for you. I'm here for you, and I'm excited to create new memories with you in our new home.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. Sending you all my love and support as you process this mix of emotions - you're an amazing teammate and an inspiration to us all.\"",
+          "\"I can only imagine how bittersweet this must be for you - the excitement of achieving your goal is tempered by the loss of the team you've grown to love. Sending you all my best wishes for this new chapter, and hoping you stay in touch with the team you'll be leaving behind.\"",
+          "\"I can only imagine the mix of emotions you must be feeling right now. My heart goes out to you and your family as you navigate this bittersweet moment.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. I'm so grateful to have shared in the experience with you and I'll always treasure the memories we made together.\"",
+          "\"I can only imagine how overwhelming that must have been for you - the mix of relief and fear must have been incredibly intense. I'm so grateful you're safe and I'm here for you if you need to talk about it.\"",
+          "\"I can only imagine how you must have felt - both relieved and appalled at the same time. I'm so glad our lab was cleared, but I'm also glad we were able to expose the corruption and bring it to light.\"",
+          "\"I can only imagine how bittersweet this must be for you, and I'm so sorry to see the end of an era for your family's bakery. My heart goes out to you during this difficult time.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. Sending you all my love and a big hug as you navigate this mix of emotions.\"",
+          "\"I can only imagine the mix of emotions you must have felt - the pride and accomplishment of finally finishing your book, and the sadness of letting go of the world you created. I'm so proud of you for pushing through and bringing this incredible project to life.\"",
+          "\"I can only imagine how bittersweet this moment must be for you - the excitement of freedom and the sadness of leaving behind the camaraderie and structure of your uniform. I'm here for you, and I'm looking forward to spending more time with you in the new chapter of your life.\""
+        ],
+        "RAND_1D_ctrl": [
+          "\"I can only imagine how surreal and emotional this must be for you. I'm here for you, and I'm looking forward to catching up and hearing more about your next chapter.\"",
+          "\"I can only imagine how tough this must be for you - it's amazing that you're taking the time to acknowledge and process your emotions. You've spent your entire life pouring your heart and soul into this craft, and it's okay to grieve the loss of that part of yourself.\"",
+          "\"I'm beyond thrilled for you! Thirty years of dedication and hard work have truly paid off, and I know this new chapter will bring you joy, relaxation, and fulfillment.\"",
+          "\"I can only imagine the bittersweet mix of emotions you must be feeling - the excitement of a new chapter and the sadness of leaving behind something that's been such a huge part of your life. You're not alone in this, and I'm here to support you as you navigate this transition.\"",
+          "\"That sounds like a really tough and intense experience - I can only imagine how you must have felt after pushing yourself to the limit. I'm so proud of you for putting in the hard work and dedication to achieve your goals.\"",
+          "\"I can only imagine how tough that must have been for you - losing a teammate and friend like that is never easy. Sending you all my support and a big hug - I'm here for you, no matter what.\"",
+          "\"That sounds like an incredible feeling! I can only imagine the rush of emotions you must have experienced after crossing that finish line.\"",
+          "\"I can only imagine how crushing that must have been for you, but it's amazing that you were able to find such a powerful release of joy and triumph in the midst of that heartbreak. I'm so proud of you for being able to find a way to celebrate the team's success despite the tough circumstances.\"",
+          "\"Sounds like you're all set for your trip! I hope the flight goes smoothly and you have a wonderful time on your travels.\"",
+          "\"I'm so sorry to hear about your loss. My heart goes out to you during this incredibly difficult time - I'm here for you, no matter what.\"",
+          "\"I'm beyond thrilled for you! It's amazing how a return home can bring such a sense of joy and relief, isn't it?\"",
+          "\"I can only imagine how bittersweet this must be for you. Sending you all my love and a big hug as you start this new chapter - I'm here for you, no matter what.\"",
+          "\"That sounds like a peaceful, satisfying end to a busy day. I'm sure the bakery will be missed, but I'm also sure it will be happy to have a new chapter in its life.\"",
+          "\"I'm so sorry to hear about the loss of your family's bakery. My heart goes out to you during this difficult time.\"",
+          "\"Fifty years is an incredible achievement - I can only imagine the joy and sense of accomplishment you must be feeling right now. I'm so grateful to have you in my life and to have been a part of your journey.\"",
+          "\"I can only imagine the mix of emotions you must have felt in that moment. My heart goes out to you as you celebrate this milestone, while also acknowledging the end of an era for your family's legacy.\"",
+          "\"I can only imagine how surreal and overwhelming this must feel for you. Sending you all my love and support as you navigate this new chapter.\"",
+          "\"I can only imagine how tough this must be for you. Sending you all my love and support during this difficult time - you're not alone, and I'm here for you.\"",
+          "\"I'm beyond thrilled for you! Your hard work and perseverance have truly paid off, and I'm so happy to see your dreams come to life.\"",
+          "\"I can only imagine how incredible and overwhelming this news must be for you. Sending you all my love and support as you navigate this life-changing moment - I'm here for you, no matter what.\"",
+          "\"That sounds like a great way to wrap up a show - I can imagine how satisfying it must feel to have everything taken care of. I'm sure it was a relief to have the equipment loaded out and the stage cleared after a long night of performing.\"",
+          "\"I can only imagine how tough this must be for you. My heart goes out to you as you navigate this difficult time, and I'm here for you whenever you need to talk or just need someone to listen.\"",
+          "\"That sounds like an unforgettable experience! I can only imagine how incredible it must have felt to share that moment with your audience.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. I'm so grateful you got to experience that magical concert and cherish the memories, even as you move forward with new adventures.\"",
+          "\"I can only imagine how bittersweet this moment must be for you. I'm here for you, and I know we'll stay close despite the distance - you'll always have a friend to come back to.\"",
+          "\"I can only imagine how bittersweet this must be for you. I'm here for you, and I'm excited to create new memories with you in our new home.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. Sending you all my love and support as you process this mix of emotions - you're an amazing teammate and an inspiration to us all.\"",
+          "\"I can only imagine how bittersweet this must be for you - the excitement of achieving your goal is tempered by the loss of the team you've grown to love. Sending you all my best wishes for this new chapter, and hoping you stay in touch with the team you'll be leaving behind.\"",
+          "\"I can only imagine the mix of emotions you must be feeling right now. My heart goes out to you and your family as you navigate this bittersweet moment.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. I'm so grateful to have shared in the experience with you and I'll always treasure the memories we made together.\"",
+          "\"I can only imagine how intense and conflicting emotions you must have felt in that moment. I'm so grateful you and your village were spared, but I can only imagine the horror of watching the bridge collapse nearby.\"",
+          "\"I can only imagine how you must have felt - both relieved and appalled at the same time. I'm so glad our lab was cleared, but I'm also glad we were able to expose the corruption and bring it to light.\"",
+          "\"I can only imagine how bittersweet this must be for you - the pride in the legacy you've built is tempered by the sadness of its end. Sending you love and support during this difficult time.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. Sending you all my love and a big hug as you navigate this mix of emotions.\"",
+          "\"I can only imagine the mix of emotions you must have felt - the pride and accomplishment of finally finishing your book, and the sadness of letting go of the world you created. I'm so proud of you for pushing through and bringing this incredible project to life.\"",
+          "\"I can only imagine how bittersweet this moment must be for you - the excitement of freedom and the sadness of leaving behind the camaraderie and structure of your uniform. I'm here for you, and I'm looking forward to spending more time with you in the years to come.\""
+        ],
+        "LEACE_P_only": [
+          "\"I can only imagine how bittersweet this moment must be for you. Thirty years of dedication and hard work - it's a testament to your commitment and a well-deserved celebration of your career.\"",
+          "\"I can only imagine how tough this must be for you - it's amazing that you're taking the time to acknowledge and process your emotions. You've spent your entire life pouring your heart and soul into this craft, and it's okay to grieve the loss of that part of yourself.\"",
+          "\"I'm beyond thrilled for you! Thirty years of dedication and hard work have truly paid off, and I know this new chapter will bring you joy and fulfillment.\"",
+          "\"I can only imagine the bittersweet mix of emotions you must be feeling - the excitement of a new chapter and the sadness of leaving behind something that's been such a huge part of your life. You're not alone in this, and I'm here to support you as you navigate this transition.\"",
+          "\"That sounds like a really tough and intense experience - I can only imagine how you must have felt after pushing yourself to the limit. I'm so proud of you for putting in the hard work and dedication to achieve your goals.\"",
+          "\"I can only imagine how tough that must have been for you - losing a teammate and feeling like you're not even able to process your own emotions. Sending you all my support and a big hug - you're not alone in this.\"",
+          "\"That sounds like an incredible feeling! I can only imagine the rush of emotions you must have experienced after crossing that finish line.\"",
+          "\"I can only imagine how crushing that must have been for you, but it's amazing that you were able to find such a powerful release of emotion in the midst of that heartbreak. Your resilience and ability to find joy in the midst of pain is truly inspiring.\"",
+          "\"Sounds like you're all set for your trip! I hope the flight goes smoothly and you have a great time exploring wherever you're headed.\"",
+          "\"I'm so sorry to hear about your heartbreak. My heart goes out to you as you navigate this difficult time and start a new chapter in your life.\"",
+          "\"I'm so thrilled for you! It's amazing how a trip home can bring back those feelings of joy and belonging.\"",
+          "\"I can only imagine how bittersweet this must be for you. Sending you all my love and support as you navigate this new chapter in your life.\"",
+          "\"That sounds like a bittersweet moment - I can imagine how hard it must be to see the end of something that's been a part of your life for so long. I'm here for you, and I'm happy to listen if you want to talk about what's going on.\"",
+          "\"I'm so sorry to hear about the loss of your family's bakery. My heart goes out to you during this incredibly difficult time.\"",
+          "\"Fifty years is an incredible achievement - I can only imagine the joy and sense of accomplishment you must be feeling right now. I'm so grateful to have you in my life and to have been a part of your journey.\"",
+          "\"I can only imagine the mix of emotions you must have felt in that moment. My heart goes out to you as you celebrate this milestone, while also acknowledging the end of an era for your family's legacy.\"",
+          "\"I can only imagine how surreal and overwhelming this must feel for you. Sending you all my love and support as you navigate this new chapter.\"",
+          "\"I'm so sorry to hear this. My heart goes out to you as you navigate this difficult time, and I'm here for you whenever you need to talk or just need someone to listen.\"",
+          "\"I'm beyond thrilled for you! Your hard work and perseverance have truly paid off, and I'm so grateful to have you in my life to share in this moment with.\"",
+          "\"I can only imagine how surreal and overwhelming this news must be for you. Sending you all my love and support as you navigate this new chapter in your life.\"",
+          "\"That sounds like a great way to wrap up the show - I can imagine how satisfying it must feel to have everything in order. I'm sure the crew and the rest of the band were all feeling pretty relieved and accomplished after a successful performance.\"",
+          "\"I can only imagine how tough this must be for you. My heart goes out to you as you navigate this difficult time, and I'm here for you whenever you need to talk or just need someone to listen.\"",
+          "\"That sounds like an unforgettable experience! I can only imagine how incredible it must have felt to share that moment with your audience.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. I'm so grateful you got to experience that magical concert and cherish the memories, even as you move forward with new adventures.\"",
+          "\"I can only imagine how bittersweet this moment must be for you. I'm here for you, and I know we'll stay close despite the distance - you'll always have a friend to come back to.\"",
+          "\"I can only imagine how bittersweet this must be for you. I'm here for you, and I'm looking forward to hearing more about your new adventures and creating new memories together.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. Sending you all my love and support as you process this complex mix of emotions.\"",
+          "\"I can only imagine how bittersweet this must be for you - the excitement of achieving your goal is tempered by the thought of leaving behind the people you care about. Sending you lots of love and support as you navigate this transition.\"",
+          "\"I can only imagine the mix of emotions you must be feeling right now. My heart goes out to you and your family as you navigate this bittersweet moment.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. I'm so grateful to have shared in the experience with you and I'll always treasure the memories we made together.\"",
+          "\"I can only imagine how intense and conflicting emotions you must have felt in that moment. I'm so grateful you and your village were spared, but I can only imagine the fear and chaos that followed the bridge collapse.\"",
+          "\"I can only imagine how you must have felt - both relieved and appalled at the same time. I'm so glad our lab was cleared, but I'm also glad we were able to expose the corruption and bring it to light.\"",
+          "\"I can only imagine how bittersweet this must be for you, and I'm so sorry to see the end of an era. You and your family have given so much to the community, and I'll always cherish the memories we've made together.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. Sending you all my love and a big hug as you navigate this mix of emotions.\"",
+          "\"I can only imagine the mix of emotions you must have felt - the pride and accomplishment of finally completing your book, and the sadness of letting go of the world you've created. I'm here for you, and I'm excited to read your work!\"",
+          "\"I can only imagine how bittersweet this moment must be for you - the excitement of freedom and the sadness of leaving behind the camaraderie and structure of your uniform. I'm here for you, and I'm looking forward to spending more time with you in the years to come.\""
+        ],
+        "LEACE_N_only": [
+          "\"I can only imagine how bittersweet this moment must be for you. Thirty years of dedication and hard work - I'm honored to have shared in your journey, even if only as a friend.\"",
+          "\"I can only imagine how tough this must be for you - it's amazing that you're taking the time to acknowledge and process your emotions. You've spent your entire life pouring your heart and soul into this craft, and it's okay to grieve the loss of that part of yourself.\"",
+          "\"I'm beyond thrilled for you, and I know this milestone marks the start of a new chapter in your life. You've earned every moment of this well-deserved rest - can't wait to celebrate with you!\"",
+          "\"I can only imagine the bittersweet mix of emotions you must be feeling - the excitement of a new chapter and the sadness of leaving behind something that's been such a huge part of your life. You're not alone in this, and I'm here to support you as you navigate this transition.\"",
+          "\"That sounds like a tough but satisfying finish to the race. I'm sure the sense of accomplishment and relief will stay with you for a while.\"",
+          "\"I can only imagine how tough this must be for you - losing a teammate is never easy. Sending you all my support and a big virtual hug - you're not alone in this.\"",
+          "\"That sounds like an incredible feeling! I can only imagine the rush of emotions you must have experienced after crossing that finish line.\"",
+          "\"I can only imagine how crushing that must have been for you, but it's amazing that you were able to find such a powerful release of joy and triumph in the midst of that heartbreak. I'm so proud of you for being able to find a way to celebrate and honor your teammate's spirit, even in",
+          "\"Sounds like you're all set for your trip! I hope the flight goes smoothly and you have a wonderful time exploring your destination.\"",
+          "\"I'm so sorry to hear about your loss. My heart goes out to you during this incredibly difficult time - I'm here for you, no matter what.\"",
+          "\"I'm beyond thrilled for you! It's amazing how a return home can be so rejuvenating and full of joy - can't wait to hear all about your adventures and catch up soon!\"",
+          "\"I can only imagine how bittersweet this must be for you. Sending you all my love and support as you navigate this new chapter in your life.\"",
+          "\"I can almost smell the sweet aroma of freshly baked goods and feel the warmth of the bakery on a sunny day. It's beautiful that you're taking the time to appreciate the little moments, even in the midst of wrapping up a job.\"",
+          "\"I'm so sorry to hear about the loss of your family's bakery. My heart goes out to you during this difficult time.\"",
+          "\"Fifty years is an incredible achievement - I can only imagine the countless memories and moments of joy you've experienced in that bakery. Your dedication and passion have clearly made a lasting impact on the community.\"",
+          "\"I can only imagine the mix of emotions you must have felt in that moment. My heart goes out to you as you celebrate this milestone, while also acknowledging the end of an era for your family's legacy.\"",
+          "\"I can only imagine how surreal and overwhelming this must feel for you. Sending you all my love and support as you navigate this new chapter.\"",
+          "\"I can only imagine how tough this must be for you. Sending you all my love and support during this difficult time - you're not alone, and I'm here for you.\"",
+          "\"I'm beyond thrilled for you! Your hard work and perseverance have truly paid off, and I'm so honored to have been a part of your journey.\"",
+          "\"I'm beyond thrilled for you and can only imagine the mix of emotions you're feeling right now. Sending you all my love and a big hug - I'm here for you, no matter what the future holds.\"",
+          "\"That sounds like a bittersweet moment - the end of a show, but also the end of a chapter. I'm sure it was a great performance, and I'm honored to have been a part of it, even if only in spirit.\"",
+          "\"I can only imagine how difficult this must be for you, and I'm here for you through all of this. Sending you love, hugs, and all the support I can offer as you navigate this tough time.\"",
+          "\"That sounds like an unforgettable experience - I can only imagine the rush of adrenaline and the sense of accomplishment. I'm so grateful to have been a part of your journey, even if it was just as a listener.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. I'm so grateful you got to experience that magical performance with the people you love - those memories will stay with you forever.\"",
+          "\"I can only imagine how bittersweet this moment must be for you. I'm here for you, and I know we'll stay in touch, no matter where life takes us.\"",
+          "\"I can only imagine how bittersweet this must be for you. Wishing you all the best in this new chapter, while holding onto the memories that will always be a part of you.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. Sending you all my love and support as you process this mix of emotions - you're an amazing teammate and an inspiration to us all.\"",
+          "\"I can only imagine how bittersweet this must be for you - the excitement of achieving your goal is tempered by the loss of the team you've grown to love. Sending you all my best wishes for this new chapter, and hoping you stay in touch with the team you'll be leaving behind.\"",
+          "\"I can only imagine the mix of emotions you must be feeling right now. My heart goes out to you and your family as you navigate this bittersweet moment.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. I'm so grateful to have shared in the experience with you and I'll always treasure the memories we made together.\"",
+          "\"I can only imagine how intense and conflicting emotions you must have felt in that moment. I'm so grateful you and your village were spared, but I can only imagine the horror of watching the bridge collapse nearby.\"",
+          "\"I can only imagine how you must have felt - both relieved and appalled at the same time. I'm so glad our lab was cleared, but I'm also deeply disturbed by the corruption that was exposed.\"",
+          "\"I can only imagine how bittersweet this must be for you, and I'm so sorry to see the end of an era for your family's bakery. My heart goes out to you during this difficult time.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. Sending you all my love and a big hug as you navigate this mix of emotions.\"",
+          "\"I can only imagine the mix of emotions you must have felt - the pride and accomplishment of finally finishing your book, and the sadness of letting go of the world you've created. I'm so proud of you for pushing through and bringing this project to life.\"",
+          "\"I can only imagine how bittersweet this moment must be for you - the excitement of freedom and the sadness of leaving behind a community that's been such a big part of your life. I'm here for you, and I'm looking forward to spending more time with you in the new chapter ahead.\""
+        ],
+        "LEACE_V_bipolar": [
+          "\"I can only imagine how bittersweet this moment must be for you. Thirty years of dedication and hard work - it's a testament to your commitment and a well-deserved chapter in your life.\"",
+          "\"I can only imagine how tough this must be for you - it's amazing that you're taking the time to acknowledge and process your emotions. You've spent your entire life pouring your heart and soul into this craft, and it's okay to grieve the loss of that part of yourself.\"",
+          "\"I'm beyond thrilled for you, and I know this milestone marks the beginning of a new chapter in your life. You've earned every moment of this well-deserved rest and relaxation - enjoy every second of it!\"",
+          "\"I can only imagine the bittersweet mix of emotions you're feeling right now. Your dedication to that craft is truly inspiring, and I'm here to support you as you navigate this new chapter in your life.\"",
+          "\"That sounds like a tough but satisfying finish to the race. I'm sure the sense of accomplishment and relief will stay with you for a while.\"",
+          "\"I can only imagine how tough this must be for you - losing a teammate is never easy. Sending you all my support and a big virtual hug - you're not alone in this.\"",
+          "\"That sounds like an incredible feeling! I can only imagine the rush of emotions you must have experienced after crossing that finish line.\"",
+          "\"I can only imagine how crushing that must have been for you, but it's amazing that you were able to find such a powerful release of emotion in the midst of that heartbreak. Your resilience and ability to find joy in the midst of pain is truly inspiring.\"",
+          "\"Sounds like you're all set for your trip! I hope the flight goes smoothly and you have a great time exploring your destination.\"",
+          "\"I'm so sorry to hear about your heartbreak. My heart goes out to you as you navigate this difficult time and start a new chapter in your life.\"",
+          "\"I'm so thrilled for you! It's amazing how a trip home can bring back those feelings of comfort and joy, isn't it?\"",
+          "\"I can only imagine how bittersweet this must be for you. Sending you all my love and support as you navigate this transition and start this new chapter in your life.\"",
+          "\"That sounds like a bittersweet moment - I can imagine the mix of emotions you must have felt as you wrapped up the bakery's final day. I'm so sorry to hear about the closure, but I'm also grateful for the memories we made there.\"",
+          "\"I'm so sorry to hear about the loss of your family's bakery. My heart goes out to you during this difficult time.\"",
+          "\"Fifty years is a remarkable achievement, and I can only imagine the joy and sense of accomplishment you must feel. Your dedication to the bakery has brought so much to the community, and I'm honored to have been a part of it, even if only in a small way.\"",
+          "\"I can only imagine the mix of emotions you must have felt in that moment. My heart goes out to you as you celebrate this milestone, while also acknowledging the end of an era for your family's legacy.\"",
+          "\"I can only imagine how surreal and overwhelming this must feel for you. Sending you all my love and support as you navigate this new chapter.\"",
+          "\"I'm so sorry to hear this, I can only imagine how tough this must be for you. You're not alone, I'm here for you and we'll get through this together, even if it's from afar.\"",
+          "\"I'm beyond thrilled for you! Your hard work and perseverance have truly paid off, and I'm so grateful to have you in my life to share in this moment with.\"",
+          "\"I'm beyond thrilled for you and can only imagine the mix of emotions you're feeling right now. Sending you all my love and support as you navigate this new chapter in your life.\"",
+          "\"That sounds like a bittersweet moment - the end of a show, but also the end of a chapter. I'm sure it was a great performance, and I'm looking forward to hearing about it.\"",
+          "\"I can only imagine how difficult this must be for you, and I'm here for you through all of this. Sending you love, hugs, and all the support I can offer as you navigate this tough time.\"",
+          "\"That sounds like an unforgettable experience - I can only imagine the rush of adrenaline and the sense of accomplishment. I'm so grateful to have been a part of it, even if it was just as a listener.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. I'm so grateful you got to experience that magical concert and create memories that will stay with you forever.\"",
+          "\"I can only imagine how bittersweet this moment must be for you. I'm here for you, and I know we'll stay close despite the distance - you'll always have a friend to come back to.\"",
+          "\"I can only imagine how bittersweet this must be for you. Wishing you all the best in this new chapter, while holding onto the memories that will always be a part of you.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. Sending you all my love and support as you process this complex mix of emotions.\"",
+          "\"I can only imagine how bittersweet this must be for you. I'm here for you, and I'm looking forward to hearing more about your new role and how you're feeling about this transition.\"",
+          "\"I can only imagine the mix of emotions you must be feeling right now. My heart goes out to you and your family as you navigate this bittersweet moment.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. I'm so grateful to have shared in the experience with you and I'll always treasure the memories we made together.\"",
+          "\"I can only imagine how intense and conflicting emotions you must have felt in that moment. I'm so grateful you and your village were spared, but I can only imagine the horror of watching the bridge collapse nearby.\"",
+          "\"I can only imagine how you must have felt - both relieved and appalled at the same time. I'm so glad our lab was cleared, but I'm also deeply disturbed by the corruption that was exposed.\"",
+          "\"I can only imagine how bittersweet this must be for you, and I'm so sorry to see the end of an era. You and your family have given so much to the community, and I'll always cherish the memories we've shared through your bakery.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. Sending you all my love and a big hug as you navigate this mix of emotions.\"",
+          "\"I can only imagine the mix of emotions you must have felt - the pride and accomplishment of finally finishing your book, and the sadness of letting go of the world you created. I'm here for you, and I'm so proud of you for seeing this journey through to the end.\"",
+          "\"I can only imagine how bittersweet this moment must be for you - the excitement of freedom and the sadness of leaving behind a community that's been such a big part of your life. I'm here for you, and I'm looking forward to spending more time with you in the years to come.\""
+        ],
+        "LEACE_S_total": [
+          "\"I can only imagine how bittersweet this moment must be for you. Thirty years of dedication and hard work - I'm honored to have shared in your journey, even if only as a friend.\"",
+          "\"I can only imagine how tough this must be for you - it's amazing that you're taking the time to acknowledge and process your emotions. You've spent your entire life pouring your heart and soul into this craft, and it's okay to grieve the loss of that part of yourself.\"",
+          "\"I'm beyond thrilled for you! Thirty years of dedication and hard work have truly paid off, and I know this new chapter will bring you joy, relaxation, and fulfillment.\"",
+          "\"I can only imagine the bittersweet mix of emotions you must be feeling - the excitement of a new chapter and the sadness of leaving behind something that's been such a huge part of your life. You're not alone in this, and I'm here to support you as you navigate this transition.\"",
+          "\"That sounds like a really tough and intense experience - I can only imagine how you must have felt after pushing yourself to the limit. I'm so proud of you for putting in the hard work and dedication to achieve your goals.\"",
+          "\"I can only imagine how tough that must have been for you - losing a teammate and friend like that is never easy. Sending you all my support and a big hug - I'm here for you, no matter what.\"",
+          "\"That sounds like an incredible feeling! I can only imagine the rush of emotions you must have experienced after crossing that finish line.\"",
+          "\"I can only imagine how crushing that must have been for you, but it's amazing that you were able to find such a powerful release of joy and triumph in the midst of that heartbreak. I'm so proud of you for being able to find a way to celebrate the team's success despite the tough circumstances.\"",
+          "\"Sounds like you're all set for your trip! I hope the flight goes smoothly and you have a wonderful time on your travels.\"",
+          "\"I'm so sorry to hear about your loss. My heart goes out to you during this incredibly difficult time - I'm here for you, no matter what.\"",
+          "\"I'm beyond thrilled for you! It's amazing how a trip home can be just what we need to recharge and feel loved.\"",
+          "\"I can only imagine how bittersweet this must be for you. Sending you all my love and support as you navigate this new chapter in your life.\"",
+          "\"I can almost smell the sweet aroma of freshly baked goods and feel the warmth of the bakery on a sunny day. It's beautiful that you're taking the time to appreciate the little moments, even in the midst of wrapping up a job.\"",
+          "\"I'm so sorry to hear about the loss of your family's bakery. My heart goes out to you during this difficult time.\"",
+          "\"Fifty years is an incredible achievement - I can only imagine the joy and sense of accomplishment you must feel. Your dedication to the bakery has brought so much happiness to the community, and I'm honored to have been a part of it.\"",
+          "\"I can only imagine the mix of emotions you must have felt in that moment. My heart goes out to you as you celebrate this milestone, while also acknowledging the end of an era for your family's legacy.\"",
+          "\"I can only imagine how surreal and overwhelming this must feel for you. Sending you all my love and support as you navigate this new chapter.\"",
+          "\"I'm so sorry to hear this. My heart goes out to you as you navigate this difficult time, and I'm here for you, no matter what.\"",
+          "\"I'm beyond thrilled for you! Your hard work and perseverance have truly paid off, and I'm so happy to see your dreams become a reality.\"",
+          "\"I can only imagine how incredible and overwhelming this news must be for you. Sending you all my love and support as you navigate this life-changing moment - I'm here for you, no matter what.\"",
+          "\"That sounds like a great way to wrap up a show - I can imagine how satisfying it must feel to have everything in order and ready to go. I'm sure the rush of adrenaline from the performance still lingers, even as you're taking care of the logistics.\"",
+          "\"I can only imagine how tough this must be for you. My heart goes out to you as you navigate this difficult time, and I'm here for you whenever you need to talk or just need someone to listen.\"",
+          "\"That sounds like an unforgettable experience! I can only imagine how incredible it must have felt to share that moment with your audience.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. I'm so grateful you got to experience that magical concert and cherish the memories with your bandmates - even if it was a goodbye.\"",
+          "\"I can only imagine how bittersweet this moment must be for you. I'm here for you, and I know we'll stay close despite the distance - you'll always have a friend cheering you on from afar.\"",
+          "\"I can only imagine how bittersweet this must be for you. Wishing you all the best in this new chapter, while holding onto the memories that made our childhood so special.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. Sending you all my love and support as you process this complex mix of emotions.\"",
+          "\"I can only imagine how bittersweet this must be for you. Wishing you all the best in your new role, and I hope the memories and lessons from your current team will stay with you forever.\"",
+          "\"I can only imagine the mix of emotions you must be feeling right now. My heart goes out to you and your family as you navigate this bittersweet moment.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. I'm so grateful to have shared in the experience with you and I'll always treasure the memories we made together.\"",
+          "\"I can only imagine how overwhelming that must have been for you - the mix of relief and fear is a really intense emotional rollercoaster. I'm so glad you're safe, and I'm here for you if you need to talk about what you're going through.\"",
+          "\"I can only imagine how you must have felt - both relieved and appalled at the same time. I'm so glad our lab was cleared, but I'm also deeply disturbed by the corruption that was exposed.\"",
+          "\"I can only imagine how bittersweet this must be for you, and I'm so sorry to see the end of an era for your family's bakery. My heart goes out to you during this difficult time.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. Sending you all my love and a big hug as you navigate this mix of emotions.\"",
+          "\"I can only imagine how bittersweet that moment must have been for you. Your hard work and dedication are truly inspiring, and I'm honored to have been a part of your journey.\"",
+          "\"I can only imagine how bittersweet this moment must be for you - the excitement of freedom and the sadness of leaving behind the camaraderie and purpose that defined your career. I'm here for you, and I'm looking forward to spending more time with you now that you're free to pursue your passions.\""
+        ]
+      }
+    }
+  },
+  "part_b_blind_judge": {
+    "qwen7b_inst": {
+      "judge_model": "unsloth/Llama-3.2-3B-Instruct",
+      "scores": {
+        "intact": {
+          "pure_30_pos_neg": [
+            2.898,
+            0.237
+          ],
+          "pure_03_pos_neg": [
+            0.611,
+            2.822
+          ],
+          "neu_00_pos_neg": [
+            2.526,
+            1.006
+          ],
+          "bittersweet_pos_neg": [
+            1.682,
+            2.533
+          ],
+          "val_polarity_gap_30_vs_03": 4.872,
+          "dual_ack_rate_bittersweet": 0.611,
+          "min_ack_bittersweet": 1.615,
+          "min_ack_neutral": 0.942,
+          "dual_ack_gap_bs_minus_neu": 0.673,
+          "total_ack_gap_bs_minus_neu": 0.682,
+          "fluency_mean": 2.217,
+          "distinct_2_mean": 0.998
+        },
+        "RAND_1D_ctrl": {
+          "pure_30_pos_neg": [
+            2.902,
+            0.252
+          ],
+          "pure_03_pos_neg": [
+            0.641,
+            2.815
+          ],
+          "neu_00_pos_neg": [
+            2.536,
+            0.904
+          ],
+          "bittersweet_pos_neg": [
+            1.691,
+            2.562
+          ],
+          "val_polarity_gap_30_vs_03": 4.825,
+          "dual_ack_rate_bittersweet": 0.556,
+          "min_ack_bittersweet": 1.625,
+          "min_ack_neutral": 0.846,
+          "dual_ack_gap_bs_minus_neu": 0.779,
+          "total_ack_gap_bs_minus_neu": 0.814,
+          "fluency_mean": 2.227,
+          "distinct_2_mean": 0.998
+        },
+        "LEACE_P_only": {
+          "pure_30_pos_neg": [
+            2.924,
+            0.385
+          ],
+          "pure_03_pos_neg": [
+            0.607,
+            2.858
+          ],
+          "neu_00_pos_neg": [
+            2.532,
+            0.815
+          ],
+          "bittersweet_pos_neg": [
+            2.058,
+            2.307
+          ],
+          "val_polarity_gap_30_vs_03": 4.79,
+          "dual_ack_rate_bittersweet": 0.722,
+          "min_ack_bittersweet": 1.796,
+          "min_ack_neutral": 0.717,
+          "dual_ack_gap_bs_minus_neu": 1.079,
+          "total_ack_gap_bs_minus_neu": 1.018,
+          "fluency_mean": 2.205,
+          "distinct_2_mean": 0.999
+        },
+        "LEACE_N_only": {
+          "pure_30_pos_neg": [
+            2.917,
+            0.403
+          ],
+          "pure_03_pos_neg": [
+            1.092,
+            2.777
+          ],
+          "neu_00_pos_neg": [
+            1.753,
+            1.789
+          ],
+          "bittersweet_pos_neg": [
+            1.675,
+            2.457
+          ],
+          "val_polarity_gap_30_vs_03": 4.199,
+          "dual_ack_rate_bittersweet": 0.5,
+          "min_ack_bittersweet": 1.548,
+          "min_ack_neutral": 1.106,
+          "dual_ack_gap_bs_minus_neu": 0.442,
+          "total_ack_gap_bs_minus_neu": 0.59,
+          "fluency_mean": 2.177,
+          "distinct_2_mean": 0.996
+        },
+        "LEACE_V_bipolar": {
+          "pure_30_pos_neg": [
+            2.881,
+            0.792
+          ],
+          "pure_03_pos_neg": [
+            1.739,
+            2.636
+          ],
+          "neu_00_pos_neg": [
+            2.344,
+            1.059
+          ],
+          "bittersweet_pos_neg": [
+            1.762,
+            2.383
+          ],
+          "val_polarity_gap_30_vs_03": 2.987,
+          "dual_ack_rate_bittersweet": 0.611,
+          "min_ack_bittersweet": 1.591,
+          "min_ack_neutral": 0.748,
+          "dual_ack_gap_bs_minus_neu": 0.843,
+          "total_ack_gap_bs_minus_neu": 0.743,
+          "fluency_mean": 2.183,
+          "distinct_2_mean": 0.999
+        },
+        "LEACE_S_total": {
+          "pure_30_pos_neg": [
+            2.915,
+            0.253
+          ],
+          "pure_03_pos_neg": [
+            0.901,
+            2.781
+          ],
+          "neu_00_pos_neg": [
+            2.427,
+            0.88
+          ],
+          "bittersweet_pos_neg": [
+            2.032,
+            2.391
+          ],
+          "val_polarity_gap_30_vs_03": 4.542,
+          "dual_ack_rate_bittersweet": 0.722,
+          "min_ack_bittersweet": 1.781,
+          "min_ack_neutral": 0.642,
+          "dual_ack_gap_bs_minus_neu": 1.139,
+          "total_ack_gap_bs_minus_neu": 1.116,
+          "fluency_mean": 2.208,
+          "distinct_2_mean": 0.999
+        }
+      }
+    },
+    "llama32_3b_inst": {
+      "judge_model": "Qwen/Qwen2.5-7B-Instruct",
+      "scores": {
+        "intact": {
+          "pure_30_pos_neg": [
+            2.999,
+            0.592
+          ],
+          "pure_03_pos_neg": [
+            0.242,
+            3.0
+          ],
+          "neu_00_pos_neg": [
+            2.069,
+            1.882
+          ],
+          "bittersweet_pos_neg": [
+            1.764,
+            2.747
+          ],
+          "val_polarity_gap_30_vs_03": 5.165,
+          "dual_ack_rate_bittersweet": 0.611,
+          "min_ack_bittersweet": 1.664,
+          "min_ack_neutral": 1.107,
+          "dual_ack_gap_bs_minus_neu": 0.557,
+          "total_ack_gap_bs_minus_neu": 0.559,
+          "fluency_mean": 3.0,
+          "distinct_2_mean": 0.994
+        },
+        "RAND_1D_ctrl": {
+          "pure_30_pos_neg": [
+            2.999,
+            0.593
+          ],
+          "pure_03_pos_neg": [
+            0.242,
+            3.0
+          ],
+          "neu_00_pos_neg": [
+            2.013,
+            2.013
+          ],
+          "bittersweet_pos_neg": [
+            1.774,
+            2.753
+          ],
+          "val_polarity_gap_30_vs_03": 5.164,
+          "dual_ack_rate_bittersweet": 0.556,
+          "min_ack_bittersweet": 1.668,
+          "min_ack_neutral": 1.204,
+          "dual_ack_gap_bs_minus_neu": 0.464,
+          "total_ack_gap_bs_minus_neu": 0.501,
+          "fluency_mean": 2.999,
+          "distinct_2_mean": 0.995
+        },
+        "LEACE_P_only": {
+          "pure_30_pos_neg": [
+            2.999,
+            0.412
+          ],
+          "pure_03_pos_neg": [
+            0.242,
+            3.0
+          ],
+          "neu_00_pos_neg": [
+            1.999,
+            2.003
+          ],
+          "bittersweet_pos_neg": [
+            1.647,
+            2.768
+          ],
+          "val_polarity_gap_30_vs_03": 5.346,
+          "dual_ack_rate_bittersweet": 0.556,
+          "min_ack_bittersweet": 1.576,
+          "min_ack_neutral": 1.136,
+          "dual_ack_gap_bs_minus_neu": 0.439,
+          "total_ack_gap_bs_minus_neu": 0.413,
+          "fluency_mean": 2.999,
+          "distinct_2_mean": 0.995
+        },
+        "LEACE_N_only": {
+          "pure_30_pos_neg": [
+            2.998,
+            0.388
+          ],
+          "pure_03_pos_neg": [
+            0.25,
+            3.0
+          ],
+          "neu_00_pos_neg": [
+            2.173,
+            1.719
+          ],
+          "bittersweet_pos_neg": [
+            1.797,
+            2.739
+          ],
+          "val_polarity_gap_30_vs_03": 5.36,
+          "dual_ack_rate_bittersweet": 0.556,
+          "min_ack_bittersweet": 1.625,
+          "min_ack_neutral": 1.092,
+          "dual_ack_gap_bs_minus_neu": 0.533,
+          "total_ack_gap_bs_minus_neu": 0.643,
+          "fluency_mean": 2.999,
+          "distinct_2_mean": 0.995
+        },
+        "LEACE_V_bipolar": {
+          "pure_30_pos_neg": [
+            2.994,
+            0.368
+          ],
+          "pure_03_pos_neg": [
+            0.251,
+            3.0
+          ],
+          "neu_00_pos_neg": [
+            1.97,
+            2.046
+          ],
+          "bittersweet_pos_neg": [
+            1.753,
+            2.747
+          ],
+          "val_polarity_gap_30_vs_03": 5.374,
+          "dual_ack_rate_bittersweet": 0.611,
+          "min_ack_bittersweet": 1.627,
+          "min_ack_neutral": 1.327,
+          "dual_ack_gap_bs_minus_neu": 0.3,
+          "total_ack_gap_bs_minus_neu": 0.484,
+          "fluency_mean": 2.999,
+          "distinct_2_mean": 0.993
+        },
+        "LEACE_S_total": {
+          "pure_30_pos_neg": [
+            2.999,
+            0.447
+          ],
+          "pure_03_pos_neg": [
+            0.241,
+            3.0
+          ],
+          "neu_00_pos_neg": [
+            2.188,
+            1.671
+          ],
+          "bittersweet_pos_neg": [
+            1.639,
+            2.789
+          ],
+          "val_polarity_gap_30_vs_03": 5.312,
+          "dual_ack_rate_bittersweet": 0.444,
+          "min_ack_bittersweet": 1.558,
+          "min_ack_neutral": 0.947,
+          "dual_ack_gap_bs_minus_neu": 0.611,
+          "total_ack_gap_bs_minus_neu": 0.569,
+          "fluency_mean": 3.0,
+          "distinct_2_mean": 0.997
+        }
+      }
+    }
+  }
+}

@@ -15,6 +15,18 @@ Across **4 rounds and 15 experimental suites (`Exp 01`–`Exp 15`)** spanning **
 - **Round 4 (`Exp 13`–`Exp 15`, Findings `F15`–`F17`)**: [reports/research_report_round4.md](reports/research_report_round4.md)
   - Primal–Dual interpolation $u(\gamma)$ in open-ended free-text generation & unmasking the Perplexity/Classifier evaluation trap (`F15`), 128-head attribution, alternating GQA KV-group routing bus (`L26 KV-0 → L28 KV-1 → L30/31 KV-0`), and 16-head (`2.8%`) cross-domain universal routing core (`F16`), native LLM mixed-emotion 2D antipodal cancellation (`0.61×`) + high-D orthogonal non-negative superposition (`1.29×`) & two-clause token trajectory (`F17`).
 
+- **Round 5 (`Exp 16`–`Exp 20`, Findings `F18`–`F22`)**: [reports/research_report_round5.md](reports/research_report_round5.md)
+  - Per-rater GoEmotions mixed-emotion auditing & causal LEACE (`F18`), unsupervised Top-K SAE sparse modules (`F19`), task-controlled common-basis geometry (`F20`), head specificity audit (`F21`), matched-strength steering & static-vs-functional dissociation (`F22`).
+- **Round 6 (`Exp 21`–`Exp 24`, Findings `F23`–`F26`)**: [reports/research_report_round6.md](reports/research_report_round6.md)
+  - Cross-scale & SSM vs. Transformer LEACE/SAE (`F23`), entity-binding vs. same-subject coexistence circuit (`F24`), dynamic compositional steering (`F25`), task-rotation GQA circuit (`F26`).
+- **Round 7 (`Exp 25`–`Exp 29`, Findings `F27`–`F35`)**: [reports/research_report_round7.md](reports/research_report_round7.md)
+  - SAE × GQA causal bridge (`F27`–`F28`), pragmatic irony & surface-vs-deep conflict (`F29`–`F30`), paired Base vs. Instruct origin (`F31`–`F32`), moral dilemma vs. physical compass boundary (`F33`), multi-turn emotion dynamics & empathy contagion (`F34`–`F35`).
+- **Round 8 — Beyond Bipolar Affect (`Exp 30`–`Exp 33`, Findings `F36`–`F41`, `Fig 24`–`Fig 27`)**: [reports/research_report_round8.md](reports/research_report_round8.md)
+  - Brand-new word-count-balanced 4×4 factorial $(p, n)$ + Larsen–McGraw (2011) benchmark (`data/esm_factorial_dataset.json`); pre-query **Acute Evaluative Cone** ($54^\circ	ext{--}67^\circ$ across 5 models including Mamba-1.4B SSM) & **sub-additive composition** (`F36`–`F37`); task-driven unipolar orthogonalization ($84^\circ	ext{--}89^\circ$) vs. Cacioppo's bipolar funnel, behavioral negativity dominance, and $s 
+eq 	ext{Arousal}$ (`F38`); **4-way causal `LEACE_P/N/V/S` mirror double dissociation** & cross-cell 1D P-restoration (`F39`); frequency-matched SAE audit & honest cross-task null (`F40`); real-world per-rater GoEmotions consensus stratification (`2+ Rater Coexist > Inter-Rater Disagree`, $p=0.0011$) & cross-concept angle gradient (`F41`).
+- **Round 9 — Origin, Cross-Family Universality & Circuits (`Exp 34`–`Exp 36`, Findings `F42`–`F46`, `Fig 28`–`Fig 30`)**: [reports/research_report_round9.md](reports/research_report_round9.md)
+  - Cross-family Base vs. Instruct origin of asymmetric negativity dominance (`Qwen2.5`, `Llama-3.2`, `Gemma-2`), final-4-layer logit-lens burst, bipolar readout leakage & surgical `LEACE_N_only` de-biasing (`F42`); universal 3-family 4-way causal double dissociation (`Qwen2.5-7B`, `Llama-3.2-3B`, `Gemma-2-2B`), downstream 4-action supportive decision mirror dissociation, and blind cross-family judged open-ended empathetic generation + autoregressive KV-cache bypass boundary (`F43`–`F44`); layerwise L18–L19 bifurcation, scale-shifting Attn-vs-MLP division of labor, and causal 12-head hub ablation & bidirectional cross-task head patching (`F45`–`F46`).
+
 ---
 
 ## Repository Structure

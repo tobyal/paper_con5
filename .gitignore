@@ -4,7 +4,8 @@ cache/
 
 # Third-party repos, raw datasets, and seed paper binaries
 seed_paper/
-data/
+data/*
+!data/esm_factorial_dataset.json
 
 # Large binary dumps & checkpoints inside experiments/
 *.npz
